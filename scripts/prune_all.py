@@ -149,12 +149,12 @@ def main() -> None:
         json.dump(remaining_items, f, ensure_ascii=False, indent=2)
 
     stats = {
-        "last_run_at": datetime.now(timezone.utc).isoformat(),
-        "mode": "full_scan",
-        "checked_count": checked,
-        "removed_count": removed_count,
-        "total_before": total_before,
-        "total_after": total_after,
+        "Ostatnie_sprawdzanie": datetime.now(timezone.utc).isoformat(),
+        "Tryb": "full_scan",
+        "Sprawdzono": checked,
+        "Usunieto_jako_przejrzane": removed_count,
+        "Bylo": total_before,
+        "Jest": total_after,
     }
     with STATS_FILE.open("w", encoding="utf-8") as f:
         json.dump(stats, f, ensure_ascii=False, indent=2)
