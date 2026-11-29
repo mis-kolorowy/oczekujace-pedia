@@ -50,6 +50,6 @@ jobs:
           fi
 
           git pull --rebase --autostash origin ${{ github.ref_name }}
-          git add strony_oczekujace.json stats.json
+          git add dane.json stats.json
           git commit -m "chore: prune reviewed wiki pages (full scan)"
           git push
