@@ -2,7 +2,7 @@ name: Prune All Reviewed Wiki Pages
 
 on:
   schedule:
-    - cron: "0 1-23/2 * * *"
+    - cron: "40 */1 * * *"
   workflow_dispatch:
 
 permissions:
