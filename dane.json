@@ -3275,20 +3275,6 @@
     "revid": 80948218
   },
   {
-    "title": "Ekspedycja 1",
-    "oldest": "2026-05-22T14:24:17Z",
-    "edits": 1,
-    "users": [
-      "Banana22100"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": 596,
-    "links": 81,
-    "oldid": 68131071,
-    "revid": 79822515
-  },
-  {
     "title": "Województwo łódzkie",
     "oldest": "2026-05-22T14:28:34Z",
     "edits": 5,
@@ -3352,91 +3338,6 @@
     "revid": 79935669
   },
   {
-    "title": "155 Samodzielna Brygada Zmechanizowana",
-    "oldest": "2026-05-22T16:37:02Z",
-    "edits": 1,
-    "users": [
-      "FaboVonDestory"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -7,
-    "links": 0,
-    "oldid": 79770449,
-    "revid": 79823103
-  },
-  {
-    "title": "Leszek Chybowski",
-    "oldest": "2026-05-22T16:39:38Z",
-    "edits": 5,
-    "users": [
-      "Mechanotronic"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 2160,
-    "links": 1,
-    "oldid": 79028553,
-    "revid": 81178669
-  },
-  {
-    "title": "Prilleux (francuski gimnastyk)",
-    "oldest": "2026-05-22T17:16:12Z",
-    "edits": 2,
-    "users": [
-      "PBbot",
-      "~2026-30797-67"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 139,
-    "links": 1,
-    "oldid": 79473426,
-    "revid": 80566170
-  },
-  {
-    "title": "Karel Nedvěd",
-    "oldest": "2026-05-22T17:36:51Z",
-    "edits": 1,
-    "users": [
-      "~2026-30797-67"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": 290,
-    "links": 3,
-    "oldid": 79431434,
-    "revid": 79823393
-  },
-  {
-    "title": "Marcin Tomaka",
-    "oldest": "2026-05-22T17:45:12Z",
-    "edits": 1,
-    "users": [
-      "~2026-30713-94"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 465,
-    "links": 12,
-    "oldid": 79376209,
-    "revid": 79823436
-  },
-  {
-    "title": "Górka (województwo warmińsko-mazurskie)",
-    "oldest": "2026-05-22T18:10:53Z",
-    "edits": 2,
-    "users": [
-      "~2026-29095-89"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -6,
-    "links": 97,
-    "oldid": 72559890,
-    "revid": 79823541
-  },
-  {
     "title": "Lavoûte-Chilhac",
     "oldest": "2026-05-22T19:15:06Z",
     "edits": 6,
@@ -3452,78 +3353,6 @@
     "links": 115,
     "oldid": 70607795,
     "revid": 81326284
-  },
-  {
-    "title": "Człowiek Roku „Gazety Wyborczej”",
-    "oldest": "2026-05-22T19:19:36Z",
-    "edits": 2,
-    "users": [
-      "Krisraski",
-      "Michalg95"
-    ],
-    "diff": 10,
-    "diff_html": "",
-    "byte_diff": 589,
-    "links": 35,
-    "oldid": 76818078,
-    "revid": 79906606
-  },
-  {
-    "title": "London Bullion Market Association",
-    "oldest": "2026-05-22T19:20:25Z",
-    "edits": 1,
-    "users": [
-      "Ivolskiy"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 12,
-    "links": 5,
-    "oldid": 77202162,
-    "revid": 79823974
-  },
-  {
-    "title": "Formowanie lotnictwa wojskowego II RP",
-    "oldest": "2026-05-22T19:34:35Z",
-    "edits": 1,
-    "users": [
-      "~2026-28427-00"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 17,
-    "links": 199,
-    "oldid": 78218876,
-    "revid": 79824066
-  },
-  {
-    "title": "Ił-62",
-    "oldest": "2026-05-22T19:47:39Z",
-    "edits": 2,
-    "users": [
-      "SW680",
-      "~2026-47357-10"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 436,
-    "links": 133,
-    "oldid": 79254662,
-    "revid": 80698661
-  },
-  {
-    "title": "Joanna Kupińska",
-    "oldest": "2026-05-22T19:48:49Z",
-    "edits": 1,
-    "users": [
-      "Al20s3k"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 39,
-    "links": 17,
-    "oldid": 76055497,
-    "revid": 79824157
   },
   {
     "title": "Solid Base",
@@ -88178,21 +88007,6 @@
     "revid": 80585547
   },
   {
-    "title": "Nauka jazdy (program telewizyjny)",
-    "oldest": "2026-08-29T12:00:21Z",
-    "edits": 2,
-    "users": [
-      "MSImicro",
-      "~2026-47087-09"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": -9,
-    "links": 4,
-    "oldid": 80162309,
-    "revid": 81363963
-  },
-  {
     "title": "Polskie Radio Program I",
     "oldest": "2026-08-29T12:12:39Z",
     "edits": 1,
@@ -121958,21 +121772,6 @@
     "revid": 80841770
   },
   {
-    "title": "Caitlyn Jenner",
-    "oldest": "2026-09-28T05:29:18Z",
-    "edits": 2,
-    "users": [
-      "MalarzBOT",
-      "~2026-51876-30"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": -8,
-    "links": 242,
-    "oldid": 80797472,
-    "revid": 80985880
-  },
-  {
     "title": "Przemysław Sypniewski",
     "oldest": "2026-09-28T06:06:34Z",
     "edits": 4,
@@ -148515,20 +148314,6 @@
     "links": 68,
     "oldid": 80923207,
     "revid": 81020985
-  },
-  {
-    "title": "Wyższe Seminarium Duchowne we Włocławku",
-    "oldest": "2026-10-21T07:22:11Z",
-    "edits": 1,
-    "users": [
-      "Andrzej zet zet"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 42,
-    "links": 233,
-    "oldid": 80999892,
-    "revid": 81021015
   },
   {
     "title": "Dziennik Kijowski (od 1992)",
@@ -202044,20 +201829,6 @@
     "revid": 81271809
   },
   {
-    "title": "Powstanie Chmielnickiego",
-    "oldest": "2026-11-19T10:40:23Z",
-    "edits": 1,
-    "users": [
-      "~2026-59392-41"
-    ],
-    "diff": 136,
-    "diff_html": "",
-    "byte_diff": 16216,
-    "links": 1505,
-    "oldid": 81201936,
-    "revid": 81271417
-  },
-  {
     "title": "Nowa Wieś Lęborska (gmina)",
     "oldest": "2026-11-19T10:41:04Z",
     "edits": 6,
@@ -219482,20 +219253,6 @@
     "links": 14,
     "oldid": 81079360,
     "revid": 81363901
-  },
-  {
-    "title": "Usterka",
-    "oldest": "2026-11-24T18:22:27Z",
-    "edits": 1,
-    "users": [
-      "MSImicro"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 8,
-    "oldid": 80582854,
-    "revid": 81363968
   },
   {
     "title": "Jeleniów (województwo świętokrzyskie)",
