@@ -3217,48 +3217,6 @@
     "revid": 79820263
   },
   {
-    "title": "Telewizja naziemna",
-    "oldest": "2026-05-22T05:44:00Z",
-    "edits": 1,
-    "users": [
-      "Łukasz Grodek"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 218,
-    "links": 69,
-    "oldid": 79527015,
-    "revid": 79820301
-  },
-  {
-    "title": "Stanton Griffis",
-    "oldest": "2026-05-22T06:35:37Z",
-    "edits": 1,
-    "users": [
-      "Nowak1282"
-    ],
-    "diff": 31,
-    "diff_html": "",
-    "byte_diff": -105,
-    "links": 26,
-    "oldid": 79269747,
-    "revid": 79820414
-  },
-  {
-    "title": "Krzysztof Gawlik",
-    "oldest": "2026-05-22T07:17:57Z",
-    "edits": 1,
-    "users": [
-      "Kacperski04"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 194,
-    "links": 5,
-    "oldid": 79498438,
-    "revid": 79820577
-  },
-  {
     "title": "Potoczek (powiat zamojski)",
     "oldest": "2026-05-22T07:47:29Z",
     "edits": 1,
@@ -3271,91 +3229,6 @@
     "links": 41,
     "oldid": 78535391,
     "revid": 79820709
-  },
-  {
-    "title": "Ministerstwo Bezpieczeństwa Wewnętrznego",
-    "oldest": "2026-05-22T08:04:08Z",
-    "edits": 1,
-    "users": [
-      "~2026-18506-60"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 99,
-    "links": 60,
-    "oldid": 77659208,
-    "revid": 79820767
-  },
-  {
-    "title": "Kamienica (wieś w powiecie tucholskim)",
-    "oldest": "2026-05-22T08:07:22Z",
-    "edits": 1,
-    "users": [
-      "~2026-22527-62"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -106,
-    "links": 27,
-    "oldid": 77137616,
-    "revid": 79820781
-  },
-  {
-    "title": "Synerise",
-    "oldest": "2026-05-22T09:16:11Z",
-    "edits": 2,
-    "users": [
-      "Joadob",
-      "Wcalenieja"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 511,
-    "links": 6,
-    "oldid": 79309211,
-    "revid": 80973812
-  },
-  {
-    "title": "FTPS",
-    "oldest": "2026-05-22T09:27:01Z",
-    "edits": 1,
-    "users": [
-      "Kapsel22"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -61,
-    "links": 10,
-    "oldid": 74501913,
-    "revid": 79821236
-  },
-  {
-    "title": "Kronika (TVP3 Szczecin)",
-    "oldest": "2026-05-22T09:38:48Z",
-    "edits": 1,
-    "users": [
-      "~2026-29764-25"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 24,
-    "links": 52,
-    "oldid": 79306665,
-    "revid": 79821338
-  },
-  {
-    "title": "Celestynów (stacja kolejowa)",
-    "oldest": "2026-05-22T09:43:21Z",
-    "edits": 1,
-    "users": [
-      "Kacper.malarz"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": -79,
-    "links": 35,
-    "oldid": 78930276,
-    "revid": 79821353
   },
   {
     "title": "Moskity",
@@ -3371,35 +3244,6 @@
     "links": 20,
     "oldid": 72159035,
     "revid": 80211179
-  },
-  {
-    "title": "Igła krawiecka",
-    "oldest": "2026-05-22T09:45:14Z",
-    "edits": 1,
-    "users": [
-      "~2026-30653-47"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": -350,
-    "links": 37,
-    "oldid": 76245295,
-    "revid": 79821358
-  },
-  {
-    "title": "Michał Szulim",
-    "oldest": "2026-05-22T10:00:22Z",
-    "edits": 2,
-    "users": [
-      "Andrzei111",
-      "~2026-30646-37"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 47,
-    "links": 8,
-    "oldid": 79513086,
-    "revid": 81111728
   },
   {
     "title": "Ferd",
@@ -3431,152 +3275,6 @@
     "revid": 80948218
   },
   {
-    "title": "Supa Strikas: Piłkarskie rozgrywki",
-    "oldest": "2026-05-22T10:56:08Z",
-    "edits": 4,
-    "users": [
-      "MalarzBOT",
-      "~2026-30706-52",
-      "~2026-58244-80"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 140,
-    "links": 57,
-    "oldid": 79427168,
-    "revid": 81109373
-  },
-  {
-    "title": "Michał Szpinda",
-    "oldest": "2026-05-22T11:03:07Z",
-    "edits": 2,
-    "users": [
-      "~2026-30546-75"
-    ],
-    "diff": 10,
-    "diff_html": "",
-    "byte_diff": 2211,
-    "links": 1,
-    "oldid": 79802475,
-    "revid": 79821689
-  },
-  {
-    "title": "Zielony szlak turystyczny Skarżysko Zachodnie – Wykus",
-    "oldest": "2026-05-22T11:12:43Z",
-    "edits": 2,
-    "users": [
-      "Katya7473",
-      "MalarzBOT"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": 633,
-    "links": 6,
-    "oldid": 78036614,
-    "revid": 79827923
-  },
-  {
-    "title": "Zielony szlak spacerowy Kielce, ul. Zamkowa – Bukówka",
-    "oldest": "2026-05-22T11:24:21Z",
-    "edits": 2,
-    "users": [
-      "Katya7473",
-      "MalarzBOT"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 743,
-    "links": 12,
-    "oldid": 78036598,
-    "revid": 79827922
-  },
-  {
-    "title": "Neuroshima Hex!",
-    "oldest": "2026-05-22T12:27:01Z",
-    "edits": 4,
-    "users": [
-      "4114d",
-      "EmptyBot",
-      "~2026-44775-56"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": -15,
-    "links": 16,
-    "oldid": 79819512,
-    "revid": 81181973
-  },
-  {
-    "title": "Mądra Książka Roku",
-    "oldest": "2026-05-22T12:29:49Z",
-    "edits": 3,
-    "users": [
-      "~2026-30675-44"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 1431,
-    "links": 4,
-    "oldid": 77611450,
-    "revid": 79822028
-  },
-  {
-    "title": "Muhammad Ata",
-    "oldest": "2026-05-22T12:56:15Z",
-    "edits": 1,
-    "users": [
-      "~2026-30632-63"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -25,
-    "links": 46,
-    "oldid": 79017081,
-    "revid": 79822111
-  },
-  {
-    "title": "Simon Preston",
-    "oldest": "2026-05-22T13:25:12Z",
-    "edits": 1,
-    "users": [
-      "Enemyy09"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 174,
-    "links": 7,
-    "oldid": 78440868,
-    "revid": 79822255
-  },
-  {
-    "title": "Rocca di Papa",
-    "oldest": "2026-05-22T13:58:30Z",
-    "edits": 1,
-    "users": [
-      "~2026-30714-69"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 20,
-    "links": 137,
-    "oldid": 70672281,
-    "revid": 79822368
-  },
-  {
-    "title": "Piotr Dunajski",
-    "oldest": "2026-05-22T14:12:41Z",
-    "edits": 2,
-    "users": [
-      "Kzm18"
-    ],
-    "diff": 8,
-    "diff_html": "",
-    "byte_diff": 208,
-    "links": 5,
-    "oldid": 79788218,
-    "revid": 79822462
-  },
-  {
     "title": "Ekspedycja 1",
     "oldest": "2026-05-22T14:24:17Z",
     "edits": 1,
@@ -3606,22 +3304,6 @@
     "links": 12265,
     "oldid": 79689626,
     "revid": 80291282
-  },
-  {
-    "title": "Piotr Grzegorzewski",
-    "oldest": "2026-05-22T15:13:24Z",
-    "edits": 4,
-    "users": [
-      "MemicznyJanusz",
-      "MirekWiśniewski63",
-      "~2026-30770-29"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 16,
-    "links": 3,
-    "oldid": 79650487,
-    "revid": 79822789
   },
   {
     "title": "Instytut Filozofii i Socjologii Uniwersytetu Pedagogicznego im. KEN w Krakowie",
@@ -3668,21 +3350,6 @@
     "links": 1,
     "oldid": 76229925,
     "revid": 79935669
-  },
-  {
-    "title": "Szwedzka Socjaldemokratyczna Partia Robotnicza",
-    "oldest": "2026-05-22T16:04:11Z",
-    "edits": 2,
-    "users": [
-      "Esscitaxin",
-      "Olejekgozdzikowy"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 2,
-    "links": 288,
-    "oldid": 77548652,
-    "revid": 80837246
   },
   {
     "title": "155 Samodzielna Brygada Zmechanizowana",
@@ -11622,20 +11289,6 @@
     "links": 3,
     "oldid": 79777505,
     "revid": 79934587
-  },
-  {
-    "title": "Barcragujn chumb",
-    "oldest": "2026-06-04T21:07:39Z",
-    "edits": 1,
-    "users": [
-      "Fabiano001111"
-    ],
-    "diff": 24,
-    "diff_html": "",
-    "byte_diff": 60,
-    "links": 241,
-    "oldid": 78366020,
-    "revid": 79934661
   },
   {
     "title": "GU50",
@@ -21446,20 +21099,6 @@
     "links": 12,
     "oldid": 77740260,
     "revid": 80031411
-  },
-  {
-    "title": "Ciśnienie atmosferyczne",
-    "oldest": "2026-06-20T18:02:22Z",
-    "edits": 2,
-    "users": [
-      "~2026-22872-76"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 28,
-    "links": 350,
-    "oldid": 77675257,
-    "revid": 80031596
   },
   {
     "title": "Sopocka Akademia Nauk Stosowanych",
@@ -64497,20 +64136,6 @@
     "revid": 81353045
   },
   {
-    "title": "Horrorcore",
-    "oldest": "2026-08-04T17:06:27Z",
-    "edits": 2,
-    "users": [
-      "Silmarill Dorsz"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 13,
-    "links": 183,
-    "oldid": 79976072,
-    "revid": 80333801
-  },
-  {
     "title": "August II Mocny",
     "oldest": "2026-08-04T17:10:38Z",
     "edits": 2,
@@ -72365,20 +71990,6 @@
     "links": 77,
     "oldid": 78374432,
     "revid": 80426249
-  },
-  {
-    "title": "Azərbaycan Premyer Liqası",
-    "oldest": "2026-08-12T18:38:23Z",
-    "edits": 4,
-    "users": [
-      "Tonba123"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 28,
-    "links": 292,
-    "oldid": 77195786,
-    "revid": 80426471
   },
   {
     "title": "Tadej Pogačar",
@@ -136548,30 +136159,6 @@
     "revid": 80943184
   },
   {
-    "title": "Janusz Wituch",
-    "oldest": "2026-10-10T17:20:04Z",
-    "edits": 69,
-    "users": [
-      "~2026-52418-70",
-      "~2026-53759-67",
-      "~2026-54288-90",
-      "~2026-55750-39",
-      "~2026-57085-04",
-      "~2026-58247-43",
-      "~2026-58725-26",
-      "~2026-60215-03",
-      "~2026-60317-88",
-      "~2026-60384-52",
-      "~2026-62180-22"
-    ],
-    "diff": 103,
-    "diff_html": "",
-    "byte_diff": 4494,
-    "links": 598,
-    "oldid": 80303430,
-    "revid": 81381739
-  },
-  {
     "title": "Agnieszka Oryńska-Lesicka",
     "oldest": "2026-10-10T17:25:32Z",
     "edits": 1,
@@ -150145,21 +149732,6 @@
     "revid": 81026901
   },
   {
-    "title": "Komes",
-    "oldest": "2026-10-21T21:43:59Z",
-    "edits": 2,
-    "users": [
-      "Jad5wiga",
-      "~2026-56271-45"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -1,
-    "links": 302,
-    "oldid": 79795706,
-    "revid": 81027220
-  },
-  {
     "title": "Cmentarz Komunalny w Płocku",
     "oldest": "2026-10-21T21:44:27Z",
     "edits": 1,
@@ -155575,20 +155147,6 @@
     "revid": 81051146
   },
   {
-    "title": "Polska Zjednoczona Partia Robotnicza",
-    "oldest": "2026-10-25T08:52:17Z",
-    "edits": 2,
-    "users": [
-      "Maksuuuuuuuuuu"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": -54,
-    "links": 7118,
-    "oldid": 80919809,
-    "revid": 81051787
-  },
-  {
     "title": "Nagroda Ursuli K. Le Guin",
     "oldest": "2026-10-25T08:58:40Z",
     "edits": 1,
@@ -155793,20 +155351,6 @@
     "revid": 81077790
   },
   {
-    "title": "Mikkelin Palloilijat",
-    "oldest": "2026-10-25T10:52:59Z",
-    "edits": 1,
-    "users": [
-      "Morcio1"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -1,
-    "links": 174,
-    "oldid": 78802480,
-    "revid": 81052091
-  },
-  {
     "title": "Biłka Szlachecka (gmina)",
     "oldest": "2026-10-25T10:57:36Z",
     "edits": 1,
@@ -155819,20 +155363,6 @@
     "links": 68,
     "oldid": 78377051,
     "revid": 81052129
-  },
-  {
-    "title": "Kamjanycia (obwód zakarpacki)",
-    "oldest": "2026-10-25T10:57:47Z",
-    "edits": 1,
-    "users": [
-      "~2026-56901-66"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -1,
-    "links": 6,
-    "oldid": 79810476,
-    "revid": 81052130
   },
   {
     "title": "Mistrzostwa Polski w Łyżwiarstwie Szybkim na Dystansach 2027",
@@ -170532,20 +170062,6 @@
     "links": 36,
     "oldid": 80500634,
     "revid": 81118625
-  },
-  {
-    "title": "Wieliczka",
-    "oldest": "2026-11-03T14:24:42Z",
-    "edits": 2,
-    "users": [
-      "~2026-58423-36"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 121,
-    "links": 1107,
-    "oldid": 80983087,
-    "revid": 81120845
   },
   {
     "title": "Tomasz Górawski",
@@ -186330,20 +185846,6 @@
     "revid": 81189424
   },
   {
-    "title": "Instytut Wydawniczy Związków Zawodowych",
-    "oldest": "2026-11-12T04:41:34Z",
-    "edits": 1,
-    "users": [
-      "~2026-59941-22"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 24,
-    "links": 12,
-    "oldid": 81157846,
-    "revid": 81189442
-  },
-  {
     "title": "Monaster Narodzenia Przenajświętszej Bogurodzicy w Zwierkach",
     "oldest": "2026-11-12T05:08:39Z",
     "edits": 1,
@@ -191126,20 +190628,6 @@
     "revid": 81216047
   },
   {
-    "title": "Autoportret w jakuckiej czapce",
-    "oldest": "2026-11-14T13:11:05Z",
-    "edits": 2,
-    "users": [
-      "MaciejGrygo"
-    ],
-    "diff": 16,
-    "diff_html": "",
-    "byte_diff": 1215,
-    "links": 1,
-    "oldid": 66220401,
-    "revid": 81365804
-  },
-  {
     "title": "Paraśurama",
     "oldest": "2026-11-14T13:12:06Z",
     "edits": 1,
@@ -191362,20 +190850,6 @@
     "links": 5,
     "oldid": 80039267,
     "revid": 81216512
-  },
-  {
-    "title": "Telewizja Polsat",
-    "oldest": "2026-11-14T14:13:11Z",
-    "edits": 1,
-    "users": [
-      "La197"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 165,
-    "links": 363,
-    "oldid": 81056631,
-    "revid": 81216533
   },
   {
     "title": "Miejskie Przedsiębiorstwo Komunikacyjne we Włocławku",
@@ -196980,20 +196454,6 @@
     "links": 6,
     "oldid": 78127739,
     "revid": 81239916
-  },
-  {
-    "title": "Droga krajowa nr 46 (Polska)",
-    "oldest": "2026-11-16T15:27:42Z",
-    "edits": 1,
-    "users": [
-      "~2026-60844-17"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 575,
-    "links": 261,
-    "oldid": 81149045,
-    "revid": 81239919
   },
   {
     "title": "Skrętność (fizyka cząstek elementarnych)",
@@ -207835,20 +207295,6 @@
     "revid": 81365370
   },
   {
-    "title": "Moko (tatuaż)",
-    "oldest": "2026-11-20T23:06:26Z",
-    "edits": 2,
-    "users": [
-      "MaciejGrygo"
-    ],
-    "diff": 14,
-    "diff_html": "",
-    "byte_diff": 556,
-    "links": 10,
-    "oldid": 80732491,
-    "revid": 81365956
-  },
-  {
     "title": "Cabaret Voltaire (klub)",
     "oldest": "2026-11-20T23:06:28Z",
     "edits": 2,
@@ -215325,21 +214771,6 @@
     "revid": 81352594
   },
   {
-    "title": "Reprezentacja Niemiec U-19 w piłce nożnej kobiet",
-    "oldest": "2026-11-23T12:40:03Z",
-    "edits": 3,
-    "users": [
-      "Eremonov",
-      "~2026-62402-34"
-    ],
-    "diff": 107,
-    "diff_html": "",
-    "byte_diff": 2123,
-    "links": 138,
-    "oldid": 70778111,
-    "revid": 81387996
-  },
-  {
     "title": "Kazimierz Lipiński",
     "oldest": "2026-11-23T12:43:42Z",
     "edits": 4,
@@ -217522,21 +216953,6 @@
     "revid": 81358109
   },
   {
-    "title": "Reprezentacja Austrii U-19 w piłce nożnej kobiet",
-    "oldest": "2026-11-24T02:58:18Z",
-    "edits": 3,
-    "users": [
-      "Eremonov",
-      "~2026-62402-34"
-    ],
-    "diff": 90,
-    "diff_html": "",
-    "byte_diff": 949,
-    "links": 93,
-    "oldid": 72291573,
-    "revid": 81387868
-  },
-  {
     "title": "Jan Aleksandrowicz-Krasko",
     "oldest": "2026-11-24T02:58:47Z",
     "edits": 1,
@@ -217694,22 +217110,6 @@
     "links": 52,
     "oldid": 75272526,
     "revid": 81359861
-  },
-  {
-    "title": "Mistrzostwa Europy U-19 w Piłce Nożnej Kobiet 2007",
-    "oldest": "2026-11-24T03:38:01Z",
-    "edits": 4,
-    "users": [
-      "Eremonov",
-      "MalarzBOT",
-      "~2026-62402-34"
-    ],
-    "diff": 493,
-    "diff_html": "",
-    "byte_diff": 10272,
-    "links": 48,
-    "oldid": 76303772,
-    "revid": 81388084
   },
   {
     "title": "Mistrzostwa Europy U-18 w Piłce Nożnej Kobiet 1998",
@@ -220210,20 +219610,6 @@
     "revid": 81364184
   },
   {
-    "title": "Barnevernet",
-    "oldest": "2026-11-24T19:01:48Z",
-    "edits": 1,
-    "users": [
-      "Sulima Mikołaj"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 39,
-    "links": 0,
-    "oldid": 78801162,
-    "revid": 81364195
-  },
-  {
     "title": "Strzelanina na Uniwersytecie Karola w Pradze",
     "oldest": "2026-11-24T19:12:22Z",
     "edits": 1,
@@ -221603,20 +220989,6 @@
     "links": 4,
     "oldid": 81142628,
     "revid": 81366839
-  },
-  {
-    "title": "To, co najważniejsze",
-    "oldest": "2026-11-25T05:11:44Z",
-    "edits": 1,
-    "users": [
-      "DimiDimi"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -5,
-    "links": 18,
-    "oldid": 81346712,
-    "revid": 81366850
   },
   {
     "title": "Terry Kilburn",
@@ -228025,21 +227397,6 @@
     "revid": 81382290
   },
   {
-    "title": "Jan Michalski (wydawca)",
-    "oldest": "2026-11-27T07:03:28Z",
-    "edits": 7,
-    "users": [
-      "MalarzBOT",
-      "Piotr Grajnert"
-    ],
-    "diff": 26,
-    "diff_html": "",
-    "byte_diff": 1169,
-    "links": 6,
-    "oldid": 81210531,
-    "revid": 81388920
-  },
-  {
     "title": "Dariusz Domański",
     "oldest": "2026-11-27T07:08:31Z",
     "edits": 1,
@@ -230554,20 +229911,6 @@
     "revid": 81386546
   },
   {
-    "title": "Miejsce (województwo opolskie)",
-    "oldest": "2026-11-27T19:57:51Z",
-    "edits": 1,
-    "users": [
-      "SzerszaQ"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": 2065,
-    "links": 35,
-    "oldid": 78523013,
-    "revid": 81386553
-  },
-  {
     "title": "Polscy Sprawiedliwi – Przywracanie pamięci",
     "oldest": "2026-11-27T19:58:01Z",
     "edits": 1,
@@ -231115,48 +230458,6 @@
     "revid": 81387891
   },
   {
-    "title": "Reprezentacja Bośni i Hercegowiny U-19 w piłce nożnej kobiet",
-    "oldest": "2026-11-28T00:46:54Z",
-    "edits": 1,
-    "users": [
-      "~2026-62402-34"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": -26,
-    "links": 91,
-    "oldid": 81361785,
-    "revid": 81387897
-  },
-  {
-    "title": "Reprezentacja Hiszpanii U-19 w piłce nożnej kobiet",
-    "oldest": "2026-11-28T00:57:24Z",
-    "edits": 1,
-    "users": [
-      "~2026-62402-34"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": -1,
-    "links": 137,
-    "oldid": 81361936,
-    "revid": 81387934
-  },
-  {
-    "title": "Reprezentacja Holandii U-19 w piłce nożnej kobiet",
-    "oldest": "2026-11-28T00:58:48Z",
-    "edits": 1,
-    "users": [
-      "~2026-62402-34"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": -1,
-    "links": 78,
-    "oldid": 81362107,
-    "revid": 81387942
-  },
-  {
     "title": "Parafia św. Marii Magdaleny w Rabce-Zdroju",
     "oldest": "2026-11-28T00:59:53Z",
     "edits": 1,
@@ -231169,34 +230470,6 @@
     "links": 18,
     "oldid": 80086909,
     "revid": 81387948
-  },
-  {
-    "title": "Reprezentacja Irlandii U-19 w piłce nożnej kobiet",
-    "oldest": "2026-11-28T01:01:15Z",
-    "edits": 1,
-    "users": [
-      "~2026-62402-34"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": -1,
-    "links": 107,
-    "oldid": 81367075,
-    "revid": 81387953
-  },
-  {
-    "title": "Reprezentacja Islandii U-19 w piłce nożnej kobiet",
-    "oldest": "2026-11-28T01:07:00Z",
-    "edits": 1,
-    "users": [
-      "~2026-62402-34"
-    ],
-    "diff": 20,
-    "diff_html": "",
-    "byte_diff": 118,
-    "links": 66,
-    "oldid": 81361886,
-    "revid": 81387969
   },
   {
     "title": "Ludność Poznania",
@@ -231213,34 +230486,6 @@
     "revid": 81387987
   },
   {
-    "title": "Reprezentacja Litwy U-19 w piłce nożnej kobiet",
-    "oldest": "2026-11-28T01:13:22Z",
-    "edits": 1,
-    "users": [
-      "~2026-62402-34"
-    ],
-    "diff": 21,
-    "diff_html": "",
-    "byte_diff": 162,
-    "links": 58,
-    "oldid": 81367052,
-    "revid": 81387988
-  },
-  {
-    "title": "Reprezentacja Portugalii U-19 w piłce nożnej kobiet",
-    "oldest": "2026-11-28T01:19:45Z",
-    "edits": 1,
-    "users": [
-      "~2026-62402-34"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": -2,
-    "links": 99,
-    "oldid": 81362300,
-    "revid": 81388017
-  },
-  {
     "title": "Reprezentacja Serbii U-19 w piłce nożnej kobiet",
     "oldest": "2026-11-28T01:21:43Z",
     "edits": 1,
@@ -231253,34 +230498,6 @@
     "links": 107,
     "oldid": 81368396,
     "revid": 81388023
-  },
-  {
-    "title": "Reprezentacja Szkocji U-19 w piłce nożnej kobiet",
-    "oldest": "2026-11-28T01:27:17Z",
-    "edits": 2,
-    "users": [
-      "~2026-62402-34"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": 30,
-    "links": 66,
-    "oldid": 81367098,
-    "revid": 81388036
-  },
-  {
-    "title": "Reprezentacja Szwajcarii U-19 w piłce nożnej kobiet",
-    "oldest": "2026-11-28T01:30:11Z",
-    "edits": 1,
-    "users": [
-      "~2026-62402-34"
-    ],
-    "diff": 20,
-    "diff_html": "",
-    "byte_diff": 127,
-    "links": 100,
-    "oldid": 81361834,
-    "revid": 81388038
   },
   {
     "title": "Poznań",
