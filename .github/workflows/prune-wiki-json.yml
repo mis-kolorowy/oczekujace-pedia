@@ -1,0 +1,55 @@
+name: Prune All Reviewed Wiki Pages
+
+on:
+  schedule:
+    - cron: "0 1-23/2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wiki-pending-json
+  cancel-in-progress: false
+
+jobs:
+  prune-all:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check all pages in batches and update JSON
+        env:
+          DATA_FILE: "dane.json"
+          STATS_FILE: "stats.json"
+          BATCH_SIZE: "50"
+          DELAY_SECONDS: "0.75"
+          MAX_RETRIES: "5"
+          USER_AGENT: "WikiPendingFullPruner/1.0 (https://github.com/${{ github.repository }})"
+        run: python scripts/prune_all.py
+
+      - name: Commit and push updated JSON files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git diff --quiet; then
+            echo "Brak zmian w plikach JSON — pomijam commit."
+            exit 0
+          fi
+
+          git pull --rebase --autostash origin ${{ github.ref_name }}
+          git add strony_oczekujace.json stats.json
+          git commit -m "chore: prune reviewed wiki pages (full scan)"
+          git push
