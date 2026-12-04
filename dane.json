@@ -1,24 +1,5 @@
 [
   {
-    "title": "Skolnity Ski & Bike w Wiśle",
-    "oldest": "2026-04-30T08:06:19Z",
-    "edits": 15,
-    "users": [
-      "A2905agii",
-      "Ignasiak",
-      "MBi",
-      "Malarz pl",
-      "MalarzBOT",
-      "Pacynka malarza"
-    ],
-    "diff": 253,
-    "diff_html": "",
-    "byte_diff": 4544,
-    "links": 1,
-    "oldid": 79230312,
-    "revid": 79986685
-  },
-  {
     "title": "Jamał",
     "oldest": "2026-04-30T08:07:14Z",
     "edits": 4,
@@ -1541,51 +1522,6 @@
     "revid": 80875832
   },
   {
-    "title": "Sprzątanie Świata",
-    "oldest": "2026-05-18T12:50:52Z",
-    "edits": 4,
-    "users": [
-      "Ktulu0818",
-      "Wojciech Zgoła"
-    ],
-    "diff": 34,
-    "diff_html": "",
-    "byte_diff": 1769,
-    "links": 12,
-    "oldid": 68513580,
-    "revid": 80087926
-  },
-  {
-    "title": "Disco Gramy",
-    "oldest": "2026-05-18T12:56:39Z",
-    "edits": 3,
-    "users": [
-      "Bmne2026",
-      "EmptyBot",
-      "~2026-29063-17"
-    ],
-    "diff": 14,
-    "diff_html": "",
-    "byte_diff": 235,
-    "links": 5,
-    "oldid": 77673404,
-    "revid": 80082826
-  },
-  {
-    "title": "Przybysław (Niwnice)",
-    "oldest": "2026-05-18T13:17:26Z",
-    "edits": 1,
-    "users": [
-      "Cogskyoto"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 282,
-    "links": 58,
-    "oldid": 79176522,
-    "revid": 79796695
-  },
-  {
     "title": "Bukowy Las",
     "oldest": "2026-05-18T14:40:19Z",
     "edits": 3,
@@ -1614,20 +1550,6 @@
     "links": 20,
     "oldid": 77022876,
     "revid": 81174988
-  },
-  {
-    "title": "Andrzej Biegun",
-    "oldest": "2026-05-18T19:07:42Z",
-    "edits": 1,
-    "users": [
-      "Jakubimagine"
-    ],
-    "diff": 14,
-    "diff_html": "",
-    "byte_diff": 3064,
-    "links": 15,
-    "oldid": 79597480,
-    "revid": 79799512
   },
   {
     "title": "Alfred Cortot",
@@ -3097,20 +3019,6 @@
     "links": 62,
     "oldid": 69094441,
     "revid": 79843375
-  },
-  {
-    "title": "Mury Obronne w Lwówku Śląskim",
-    "oldest": "2026-05-25T12:53:24Z",
-    "edits": 3,
-    "users": [
-      "Cogskyoto"
-    ],
-    "diff": 139,
-    "diff_html": "",
-    "byte_diff": 4251,
-    "links": 52,
-    "oldid": 79843707,
-    "revid": 79997016
   },
   {
     "title": "Filip IV Piękny",
@@ -21421,23 +21329,6 @@
     "revid": 80073215
   },
   {
-    "title": "Murat Gassijew",
-    "oldest": "2026-06-27T10:58:42Z",
-    "edits": 4,
-    "users": [
-      "Sliwma",
-      "~2026-22367-47",
-      "~2026-39418-01",
-      "~2026-47739-58"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": 990,
-    "links": 11,
-    "oldid": 79918496,
-    "revid": 80620857
-  },
-  {
     "title": "Inwazja na Albanię",
     "oldest": "2026-06-27T11:00:53Z",
     "edits": 1,
@@ -26653,21 +26544,6 @@
     "links": 807,
     "oldid": 79791191,
     "revid": 80218147
-  },
-  {
-    "title": "Le Figaro",
-    "oldest": "2026-07-04T11:41:08Z",
-    "edits": 2,
-    "users": [
-      "Kent Wang",
-      "Wikicapitaineben"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 149,
-    "links": 241,
-    "oldid": 78380388,
-    "revid": 81154916
   },
   {
     "title": "John Wall",
@@ -34167,22 +34043,6 @@
     "revid": 81292533
   },
   {
-    "title": "Rząd Rzeczypospolitej Polskiej na uchodźstwie",
-    "oldest": "2026-07-11T16:04:51Z",
-    "edits": 3,
-    "users": [
-      "EmptyBot",
-      "Kubahgsl",
-      "NiktWażny"
-    ],
-    "diff": 17,
-    "diff_html": "",
-    "byte_diff": 34,
-    "links": 1401,
-    "oldid": 79758941,
-    "revid": 81010784
-  },
-  {
     "title": "Fryderyk August Rutowski",
     "oldest": "2026-07-11T16:09:59Z",
     "edits": 2,
@@ -39649,20 +39509,6 @@
     "links": 36,
     "oldid": 79286959,
     "revid": 80406159
-  },
-  {
-    "title": "Mistrzostwa Europy w układaniu Kostki Rubika 2026",
-    "oldest": "2026-07-18T16:16:30Z",
-    "edits": 6,
-    "users": [
-      "Markro1101"
-    ],
-    "diff": 360,
-    "diff_html": "",
-    "byte_diff": 3771,
-    "links": 2,
-    "oldid": 80209010,
-    "revid": 80217128
   },
   {
     "title": "MKS Będzin",
@@ -55699,21 +55545,6 @@
     "revid": 80309935
   },
   {
-    "title": "Mistrzostwa Europy w Wioślarstwie 2026",
-    "oldest": "2026-08-01T08:48:46Z",
-    "edits": 17,
-    "users": [
-      "MalarzBOT",
-      "Markro1101"
-    ],
-    "diff": 346,
-    "diff_html": "",
-    "byte_diff": 9782,
-    "links": 5,
-    "oldid": 80309354,
-    "revid": 80341755
-  },
-  {
     "title": "Planty im. Józefa Jakubowskiego w Tarnowie",
     "oldest": "2026-08-01T09:41:47Z",
     "edits": 3,
@@ -56063,20 +55894,6 @@
     "revid": 81384223
   },
   {
-    "title": "Jakub Hanecki",
-    "oldest": "2026-08-01T16:42:56Z",
-    "edits": 1,
-    "users": [
-      "~2026-41377-10"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 169,
-    "links": 11,
-    "oldid": 79577495,
-    "revid": 80312302
-  },
-  {
     "title": "Jeremiasz",
     "oldest": "2026-08-01T16:43:13Z",
     "edits": 1,
@@ -56119,23 +55936,6 @@
     "revid": 80312645
   },
   {
-    "title": "Adolf Warski",
-    "oldest": "2026-08-01T17:00:08Z",
-    "edits": 9,
-    "users": [
-      "DaftArtem",
-      "EmptyBot",
-      "~2026-41377-10",
-      "~2026-58181-53"
-    ],
-    "diff": 8,
-    "diff_html": "",
-    "byte_diff": 2298,
-    "links": 61,
-    "oldid": 80297742,
-    "revid": 81219905
-  },
-  {
     "title": "Anna Duńska",
     "oldest": "2026-08-01T17:02:17Z",
     "edits": 1,
@@ -56162,20 +55962,6 @@
     "links": 54,
     "oldid": 79454635,
     "revid": 80312502
-  },
-  {
-    "title": "Henryk Stein-Domski",
-    "oldest": "2026-08-01T17:17:29Z",
-    "edits": 1,
-    "users": [
-      "~2026-41377-10"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 171,
-    "links": 8,
-    "oldid": 77924261,
-    "revid": 80312644
   },
   {
     "title": "Maksymilian Horwitz",
@@ -58189,21 +57975,6 @@
     "links": 2,
     "oldid": 65483179,
     "revid": 80323074
-  },
-  {
-    "title": "Mistrzostwa Europy w kolarstwie górskim",
-    "oldest": "2026-08-03T08:57:09Z",
-    "edits": 2,
-    "users": [
-      "MalarzBOT",
-      "Markro1101"
-    ],
-    "diff": 138,
-    "diff_html": "",
-    "byte_diff": 4482,
-    "links": 218,
-    "oldid": 79225923,
-    "revid": 80332294
   },
   {
     "title": "Kacper Olszewski",
@@ -60327,21 +60098,6 @@
     "links": 178,
     "oldid": 79986272,
     "revid": 80341696
-  },
-  {
-    "title": "Mistrzostwa Europy w pływaniu",
-    "oldest": "2026-08-05T08:31:23Z",
-    "edits": 4,
-    "users": [
-      "Malarz pl",
-      "Markro1101"
-    ],
-    "diff": 347,
-    "diff_html": "",
-    "byte_diff": -4205,
-    "links": 1022,
-    "oldid": 77959187,
-    "revid": 80415220
   },
   {
     "title": "Kuka (przedsiębiorstwo)",
@@ -72848,20 +72604,6 @@
     "revid": 80471805
   },
   {
-    "title": "Mistrzostwa Europy w gimnastyce sportowej",
-    "oldest": "2026-08-19T08:04:50Z",
-    "edits": 1,
-    "users": [
-      "Markro1101"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": 1294,
-    "links": 156,
-    "oldid": 79905581,
-    "revid": 80471809
-  },
-  {
     "title": "Puchar Europy Mistrzyń Krajowych siatkarek (1960/1961)",
     "oldest": "2026-08-19T08:29:00Z",
     "edits": 1,
@@ -80882,20 +80624,6 @@
     "revid": 80558672
   },
   {
-    "title": "PKS Gdańsk-Oliwa",
-    "oldest": "2026-08-27T10:53:15Z",
-    "edits": 1,
-    "users": [
-      "~2026-46520-71"
-    ],
-    "diff": 97,
-    "diff_html": "",
-    "byte_diff": 5662,
-    "links": 3,
-    "oldid": 65927340,
-    "revid": 80552599
-  },
-  {
     "title": "Ebrar Karakurt",
     "oldest": "2026-08-27T10:54:31Z",
     "edits": 1,
@@ -84984,20 +84712,6 @@
     "revid": 80865714
   },
   {
-    "title": "Jan Henryk XI Hochberg",
-    "oldest": "2026-08-30T17:10:13Z",
-    "edits": 1,
-    "users": [
-      "~2026-47149-59"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 9,
-    "links": 75,
-    "oldid": 79615586,
-    "revid": 80594331
-  },
-  {
     "title": "Younan Nowzaradan",
     "oldest": "2026-08-30T17:19:04Z",
     "edits": 3,
@@ -85027,20 +84741,6 @@
     "revid": 80594400
   },
   {
-    "title": "Mauzoleum Hochbergów w Wałbrzychu",
-    "oldest": "2026-08-30T17:20:52Z",
-    "edits": 1,
-    "users": [
-      "~2026-47149-59"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 264,
-    "links": 4,
-    "oldid": 79843720,
-    "revid": 80594405
-  },
-  {
     "title": "Wyszków (województwo dolnośląskie)",
     "oldest": "2026-08-30T17:21:21Z",
     "edits": 1,
@@ -85053,21 +84753,6 @@
     "links": 20,
     "oldid": 72567160,
     "revid": 80594408
-  },
-  {
-    "title": "Bolko Hochberg von Pless",
-    "oldest": "2026-08-30T17:24:09Z",
-    "edits": 3,
-    "users": [
-      "Andrzei111",
-      "~2026-47149-59"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 59,
-    "links": 16,
-    "oldid": 76696035,
-    "revid": 81024838
   },
   {
     "title": "Rada Stanu (Królestwo Polskie 1918)",
@@ -120479,21 +120164,6 @@
     "revid": 80883242
   },
   {
-    "title": "Nõva",
-    "oldest": "2026-10-02T16:52:43Z",
-    "edits": 2,
-    "users": [
-      "Cukrzyk2000",
-      "~2026-53075-49"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 95,
-    "links": 10,
-    "oldid": 74949797,
-    "revid": 80997044
-  },
-  {
     "title": "Jaakna",
     "oldest": "2026-10-02T16:53:14Z",
     "edits": 1,
@@ -120550,90 +120220,6 @@
     "revid": 80883333
   },
   {
-    "title": "Nõmmemaa",
-    "oldest": "2026-10-02T16:55:03Z",
-    "edits": 1,
-    "users": [
-      "~2026-53075-49"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 9,
-    "links": 8,
-    "oldid": 72497311,
-    "revid": 80883337
-  },
-  {
-    "title": "Peraküla (Nõva)",
-    "oldest": "2026-10-02T16:55:30Z",
-    "edits": 1,
-    "users": [
-      "~2026-53075-49"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 9,
-    "links": 9,
-    "oldid": 72497310,
-    "revid": 80883339
-  },
-  {
-    "title": "Rannaküla (Nõva)",
-    "oldest": "2026-10-02T16:55:53Z",
-    "edits": 1,
-    "users": [
-      "~2026-53075-49"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 9,
-    "links": 9,
-    "oldid": 72497298,
-    "revid": 80883342
-  },
-  {
-    "title": "Tusari",
-    "oldest": "2026-10-02T16:56:16Z",
-    "edits": 1,
-    "users": [
-      "~2026-53075-49"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 9,
-    "links": 8,
-    "oldid": 72497304,
-    "revid": 80883347
-  },
-  {
-    "title": "Variku",
-    "oldest": "2026-10-02T16:56:39Z",
-    "edits": 1,
-    "users": [
-      "~2026-53075-49"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 9,
-    "links": 8,
-    "oldid": 72497307,
-    "revid": 80883350
-  },
-  {
-    "title": "Vaisi",
-    "oldest": "2026-10-02T16:57:01Z",
-    "edits": 1,
-    "users": [
-      "~2026-53075-49"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 9,
-    "links": 8,
-    "oldid": 72497296,
-    "revid": 80883353
-  },
-  {
     "title": "Allikmaa",
     "oldest": "2026-10-02T16:57:50Z",
     "edits": 1,
@@ -120646,20 +120232,6 @@
     "links": 16,
     "oldid": 52646276,
     "revid": 80883359
-  },
-  {
-    "title": "Enivere",
-    "oldest": "2026-10-02T16:58:39Z",
-    "edits": 1,
-    "users": [
-      "~2026-53075-49"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 2,
-    "oldid": 52646119,
-    "revid": 80883365
   },
   {
     "title": "Auaste",
@@ -122275,90 +121847,6 @@
     "links": 141,
     "oldid": 80214761,
     "revid": 80940778
-  },
-  {
-    "title": "Telise",
-    "oldest": "2026-10-03T12:32:06Z",
-    "edits": 1,
-    "users": [
-      "~2026-53171-83"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 5,
-    "links": 21,
-    "oldid": 72497430,
-    "revid": 80887667
-  },
-  {
-    "title": "Tahu",
-    "oldest": "2026-10-03T12:32:28Z",
-    "edits": 1,
-    "users": [
-      "~2026-53171-83"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 5,
-    "links": 22,
-    "oldid": 77775055,
-    "revid": 80887669
-  },
-  {
-    "title": "Spithami",
-    "oldest": "2026-10-03T12:32:54Z",
-    "edits": 1,
-    "users": [
-      "~2026-53171-83"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 5,
-    "links": 21,
-    "oldid": 72497455,
-    "revid": 80887671
-  },
-  {
-    "title": "Saare (Läänemaa)",
-    "oldest": "2026-10-03T12:33:20Z",
-    "edits": 1,
-    "users": [
-      "~2026-53171-83"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 5,
-    "links": 22,
-    "oldid": 77751635,
-    "revid": 80887672
-  },
-  {
-    "title": "Ohtla",
-    "oldest": "2026-10-03T12:34:02Z",
-    "edits": 1,
-    "users": [
-      "~2026-53171-83"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 2,
-    "oldid": 52646145,
-    "revid": 80887679
-  },
-  {
-    "title": "Nõmme (Martna)",
-    "oldest": "2026-10-03T12:34:31Z",
-    "edits": 1,
-    "users": [
-      "~2026-53171-83"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 3,
-    "oldid": 52646146,
-    "revid": 80887680
   },
   {
     "title": "Niinja",
@@ -132696,20 +132184,6 @@
     "revid": 80970049
   },
   {
-    "title": "Folia ochronna PPF",
-    "oldest": "2026-10-13T10:47:36Z",
-    "edits": 1,
-    "users": [
-      "~2026-54988-34"
-    ],
-    "diff": 47,
-    "diff_html": "",
-    "byte_diff": 899,
-    "links": 5,
-    "oldid": 80906580,
-    "revid": 80963893
-  },
-  {
     "title": "Chór Kameralny „Dysonans”",
     "oldest": "2026-10-13T10:49:10Z",
     "edits": 1,
@@ -142683,20 +142157,6 @@
     "links": 252,
     "oldid": 80915472,
     "revid": 81020511
-  },
-  {
-    "title": "Bank (zespół muzyczny)",
-    "oldest": "2026-10-21T05:37:48Z",
-    "edits": 1,
-    "users": [
-      "~2026-56468-02"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 431,
-    "links": 48,
-    "oldid": 81017702,
-    "revid": 81020614
   },
   {
     "title": "Damian Lewis",
@@ -153121,21 +152581,6 @@
     "links": 37,
     "oldid": 78511236,
     "revid": 81071556
-  },
-  {
-    "title": "Patrycja",
-    "oldest": "2026-10-27T21:58:02Z",
-    "edits": 2,
-    "users": [
-      "EmptyBot",
-      "~2026-57401-94"
-    ],
-    "diff": 8,
-    "diff_html": "",
-    "byte_diff": 795,
-    "links": 10,
-    "oldid": 80575114,
-    "revid": 81350845
   },
   {
     "title": "Byłgarska nacionałna telewizija",
@@ -167214,20 +166659,6 @@
     "revid": 81159414
   },
   {
-    "title": "Giovanni Battista Gaulli",
-    "oldest": "2026-11-05T22:15:20Z",
-    "edits": 1,
-    "users": [
-      "~2026-59119-77"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 115,
-    "links": 16,
-    "oldid": 79287087,
-    "revid": 81136262
-  },
-  {
     "title": "Fundacja Avalon",
     "oldest": "2026-11-05T22:21:30Z",
     "edits": 1,
@@ -168006,20 +167437,6 @@
     "links": 13,
     "oldid": 80824373,
     "revid": 81137879
-  },
-  {
-    "title": "Ada (imię)",
-    "oldest": "2026-11-06T09:07:31Z",
-    "edits": 1,
-    "users": [
-      "~2026-58916-04"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 13,
-    "links": 7,
-    "oldid": 79239001,
-    "revid": 81137881
   },
   {
     "title": "Klemens Pierzchała",
@@ -176795,21 +176212,6 @@
     "revid": 81176855
   },
   {
-    "title": "Terminator 2 (gra 8-bitowa)",
-    "oldest": "2026-11-10T23:02:41Z",
-    "edits": 2,
-    "users": [
-      "Agonia09",
-      "~2026-59700-73"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 229,
-    "links": 29,
-    "oldid": 81172817,
-    "revid": 81187763
-  },
-  {
     "title": "Aerobiz",
     "oldest": "2026-11-10T23:24:48Z",
     "edits": 1,
@@ -178141,26 +177543,6 @@
     "links": 298,
     "oldid": 68088333,
     "revid": 81184552
-  },
-  {
-    "title": "Paweł Tucholski",
-    "oldest": "2026-11-11T18:59:19Z",
-    "edits": 11,
-    "users": [
-      "Balmina",
-      "Karol Wenig",
-      "MalarzBOT",
-      "PBbot",
-      "Rzeszolog",
-      "~2026-59715-77",
-      "~2026-61623-95"
-    ],
-    "diff": 0,
-    "diff_html": "",
-    "byte_diff": 0,
-    "links": 26,
-    "oldid": 81184481,
-    "revid": 81346207
   },
   {
     "title": "Historia kolei w Wielkiej Brytanii",
@@ -187343,20 +186725,6 @@
     "revid": 81226401
   },
   {
-    "title": "Igor",
-    "oldest": "2026-11-15T14:12:11Z",
-    "edits": 1,
-    "users": [
-      "~2026-60212-40"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 22,
-    "links": 9,
-    "oldid": 80210223,
-    "revid": 81226445
-  },
-  {
     "title": "Epistemologia świadectwa",
     "oldest": "2026-11-15T14:25:02Z",
     "edits": 1,
@@ -188655,22 +188023,6 @@
     "revid": 81231273
   },
   {
-    "title": "Wilga (wieś)",
-    "oldest": "2026-11-15T23:15:56Z",
-    "edits": 3,
-    "users": [
-      "Goliat931",
-      "MalarzBOT",
-      "Userski"
-    ],
-    "diff": 15,
-    "diff_html": "",
-    "byte_diff": 1035,
-    "links": 74,
-    "oldid": 76496147,
-    "revid": 81347331
-  },
-  {
     "title": "Wilga (gmina)",
     "oldest": "2026-11-15T23:17:17Z",
     "edits": 1,
@@ -188956,20 +188308,6 @@
     "links": 3,
     "oldid": 69254087,
     "revid": 81237086
-  },
-  {
-    "title": "Wydział Filologiczny Uniwersytetu Rzeszowskiego",
-    "oldest": "2026-11-16T10:57:00Z",
-    "edits": 1,
-    "users": [
-      "OskKa"
-    ],
-    "diff": 13,
-    "diff_html": "",
-    "byte_diff": -492,
-    "links": 34,
-    "oldid": 76008226,
-    "revid": 81237154
   },
   {
     "title": "Bhutan w Azjatyckim Konkursie Piosenki Eurowizji",
@@ -190269,20 +189607,6 @@
     "links": 12,
     "oldid": 65683349,
     "revid": 81248606
-  },
-  {
-    "title": "Wydział Nauk o Zdrowiu i Psychologii Uniwersytetu Rzeszowskiego",
-    "oldest": "2026-11-17T12:33:35Z",
-    "edits": 1,
-    "users": [
-      "Souask"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 33,
-    "links": 26,
-    "oldid": 81236758,
-    "revid": 81248693
   },
   {
     "title": "Plac Pamięci Narodowej w Częstochowie",
@@ -192255,20 +191579,6 @@
     "revid": 81260126
   },
   {
-    "title": "Wydział Nauk Społecznych Uniwersytetu Rzeszowskiego",
-    "oldest": "2026-11-18T12:14:26Z",
-    "edits": 1,
-    "users": [
-      "OskKa"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": -3,
-    "links": 25,
-    "oldid": 76022297,
-    "revid": 81260229
-  },
-  {
     "title": "Obědovice",
     "oldest": "2026-11-18T12:28:04Z",
     "edits": 1,
@@ -192281,20 +191591,6 @@
     "links": 104,
     "oldid": 70409343,
     "revid": 81260296
-  },
-  {
-    "title": "Wydział Medyczny Uniwersytetu Rzeszowskiego",
-    "oldest": "2026-11-18T12:29:23Z",
-    "edits": 2,
-    "users": [
-      "OskKa"
-    ],
-    "diff": 21,
-    "diff_html": "",
-    "byte_diff": -695,
-    "links": 31,
-    "oldid": 76925658,
-    "revid": 81260321
   },
   {
     "title": "Linia kolejowa 125 Mezőtúr – Orosháza – Mezőhegyes",
@@ -192337,20 +191633,6 @@
     "links": 763,
     "oldid": 80884711,
     "revid": 81260346
-  },
-  {
-    "title": "Wydział Biotechnologii Uniwersytetu Rzeszowskiego",
-    "oldest": "2026-11-18T12:39:48Z",
-    "edits": 1,
-    "users": [
-      "OskKa"
-    ],
-    "diff": 36,
-    "diff_html": "",
-    "byte_diff": 891,
-    "links": 24,
-    "oldid": 76018054,
-    "revid": 81260350
   },
   {
     "title": "Alto Boa Vista",
@@ -196679,21 +195961,6 @@
     "links": 656,
     "oldid": 81141196,
     "revid": 81274629
-  },
-  {
-    "title": "Miasta Maroka",
-    "oldest": "2026-11-11T16:40:48Z",
-    "edits": 2,
-    "users": [
-      "Kolejarz999",
-      "Siabolągi"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -4,
-    "links": 58,
-    "oldid": 81182972,
-    "revid": 81274645
   },
   {
     "title": "Giuseppe Zais",
@@ -206337,20 +205604,6 @@
     "revid": 81352099
   },
   {
-    "title": "Piotr Li Quanhui",
-    "oldest": "2026-11-23T11:25:21Z",
-    "edits": 1,
-    "users": [
-      "Grusker"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 26,
-    "links": 8,
-    "oldid": 79840256,
-    "revid": 81352142
-  },
-  {
     "title": "Wacław Kobyliński",
     "oldest": "2026-11-23T11:39:03Z",
     "edits": 1,
@@ -209556,20 +208809,6 @@
     "revid": 81361138
   },
   {
-    "title": "Bożena Płonka-Syroka",
-    "oldest": "2026-11-24T10:59:56Z",
-    "edits": 1,
-    "users": [
-      "Gulosus"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 33,
-    "links": 19,
-    "oldid": 80972920,
-    "revid": 81361147
-  },
-  {
     "title": "Flaga Prezydenta Czech",
     "oldest": "2026-11-24T11:03:30Z",
     "edits": 1,
@@ -212613,20 +211852,6 @@
     "revid": 81370096
   },
   {
-    "title": "Wydział Technologiczno-Przyrodniczy Uniwersytetu Rzeszowskiego",
-    "oldest": "2026-11-25T08:54:41Z",
-    "edits": 1,
-    "users": [
-      "OskKa"
-    ],
-    "diff": 36,
-    "diff_html": "",
-    "byte_diff": 303,
-    "links": 25,
-    "oldid": 80994517,
-    "revid": 81367561
-  },
-  {
     "title": "Łęcze",
     "oldest": "2026-11-25T08:57:44Z",
     "edits": 1,
@@ -212639,20 +211864,6 @@
     "links": 37,
     "oldid": 79891882,
     "revid": 81367571
-  },
-  {
-    "title": "Wydział Pedagogiki i Filozofii Uniwersytetu Rzeszowskiego",
-    "oldest": "2026-11-25T09:46:00Z",
-    "edits": 1,
-    "users": [
-      "OskKa"
-    ],
-    "diff": 20,
-    "diff_html": "",
-    "byte_diff": -141,
-    "links": 23,
-    "oldid": 77825697,
-    "revid": 81367769
   },
   {
     "title": "Rūdolfs Gaitars",
@@ -219223,20 +218434,6 @@
     "links": 4,
     "oldid": 66566745,
     "revid": 81385194
-  },
-  {
-    "title": "Michael Hollick",
-    "oldest": "2026-11-27T16:00:26Z",
-    "edits": 1,
-    "users": [
-      "~2026-62481-88"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 1,
-    "links": 4,
-    "oldid": 81333556,
-    "revid": 81385215
   },
   {
     "title": "Anna Zatorska-Goldstein",
