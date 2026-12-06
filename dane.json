@@ -1,33 +1,5 @@
 [
   {
-    "title": "Kościół Najświętszego Zbawiciela Świata i Matki Bożej Szkaplerznej w Strzegomiu",
-    "oldest": "2026-05-05T08:33:21Z",
-    "edits": 1,
-    "users": [
-      "Aledab"
-    ],
-    "diff": 26,
-    "diff_html": "",
-    "byte_diff": 2954,
-    "links": 5,
-    "oldid": 78424849,
-    "revid": 79675687
-  },
-  {
-    "title": "Małopolska Szkoła Administracji Publicznej Uniwersytetu Ekonomicznego w Krakowie",
-    "oldest": "2026-05-06T08:55:08Z",
-    "edits": 1,
-    "users": [
-      "~2026-27511-91"
-    ],
-    "diff": 27,
-    "diff_html": "",
-    "byte_diff": -2206,
-    "links": 3,
-    "oldid": 74764645,
-    "revid": 79681153
-  },
-  {
     "title": "Mikałaj Dziadok",
     "oldest": "2026-05-08T07:51:07Z",
     "edits": 5,
@@ -90,20 +62,6 @@
     "revid": 79718022
   },
   {
-    "title": "Kiła wrodzona",
-    "oldest": "2026-05-08T17:27:40Z",
-    "edits": 1,
-    "users": [
-      "~2026-28047-98"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 16,
-    "links": 15,
-    "oldid": 78709432,
-    "revid": 79718044
-  },
-  {
     "title": "NKGB",
     "oldest": "2026-05-08T18:35:17Z",
     "edits": 2,
@@ -135,21 +93,6 @@
     "revid": 80918054
   },
   {
-    "title": "James Hagan (biskup)",
-    "oldest": "2026-05-10T16:45:04Z",
-    "edits": 4,
-    "users": [
-      "Peter James",
-      "~2026-38115-44"
-    ],
-    "diff": 21,
-    "diff_html": "",
-    "byte_diff": -223,
-    "links": 1,
-    "oldid": 77818301,
-    "revid": 80124725
-  },
-  {
     "title": "Mistrzostwa Świata w Piłce Nożnej 1986 (eliminacje strefy CAF)",
     "oldest": "2026-05-10T17:24:34Z",
     "edits": 1,
@@ -162,40 +105,6 @@
     "links": 232,
     "oldid": 72175879,
     "revid": 79731032
-  },
-  {
-    "title": "Mateusz Murański",
-    "oldest": "2026-05-10T18:49:31Z",
-    "edits": 6,
-    "users": [
-      "Maksymilian Rokatański",
-      "~2026-28198-80",
-      "~2026-32241-54",
-      "~2026-33997-02",
-      "~2026-34998-71",
-      "~2026-39462-17"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 326,
-    "links": 17,
-    "oldid": 79679516,
-    "revid": 80176650
-  },
-  {
-    "title": "Harry Duda",
-    "oldest": "2026-05-10T20:18:05Z",
-    "edits": 2,
-    "users": [
-      "Jakubimagine",
-      "~2026-46169-80"
-    ],
-    "diff": 59,
-    "diff_html": "",
-    "byte_diff": 4356,
-    "links": 10,
-    "oldid": 78991222,
-    "revid": 80509502
   },
   {
     "title": "Cranbrook (Australia Zachodnia)",
@@ -213,20 +122,6 @@
     "revid": 79744223
   },
   {
-    "title": "Sławomir Sztobryn",
-    "oldest": "2026-05-11T16:21:28Z",
-    "edits": 2,
-    "users": [
-      "Sztobryn"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 523,
-    "links": 8,
-    "oldid": 79122482,
-    "revid": 79739923
-  },
-  {
     "title": "Edyta Świętek",
     "oldest": "2026-05-12T05:50:14Z",
     "edits": 3,
@@ -240,97 +135,6 @@
     "links": 3,
     "oldid": 78220387,
     "revid": 81075625
-  },
-  {
-    "title": "Suzuki Grand Vitara",
-    "oldest": "2026-05-12T07:08:38Z",
-    "edits": 1,
-    "users": [
-      "~2026-28544-03"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 992,
-    "links": 24,
-    "oldid": 76970147,
-    "revid": 79744581
-  },
-  {
-    "title": "Zamek w Kurzętniku",
-    "oldest": "2026-05-12T10:37:10Z",
-    "edits": 2,
-    "users": [
-      "Daniel Gosk"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -125,
-    "links": 152,
-    "oldid": 79458033,
-    "revid": 79745708
-  },
-  {
-    "title": "Helena Anna Jędrzejczak",
-    "oldest": "2026-05-12T22:11:25Z",
-    "edits": 2,
-    "users": [
-      "Hella 23"
-    ],
-    "diff": 14,
-    "diff_html": "",
-    "byte_diff": 664,
-    "links": 4,
-    "oldid": 78218872,
-    "revid": 79750304
-  },
-  {
-    "title": "János Kádár",
-    "oldest": "2026-05-12T22:44:12Z",
-    "edits": 7,
-    "users": [
-      "CommonsDelinker",
-      "~2026-28852-53",
-      "~2026-28954-12",
-      "~2026-30592-49",
-      "~2026-32875-53",
-      "~2026-34273-91"
-    ],
-    "diff": 33,
-    "diff_html": "",
-    "byte_diff": 314,
-    "links": 130,
-    "oldid": 79728168,
-    "revid": 79964695
-  },
-  {
-    "title": "Toyota Auris",
-    "oldest": "2026-05-12T23:18:19Z",
-    "edits": 5,
-    "users": [
-      "EmptyBot",
-      "~2026-28812-49",
-      "~2026-31404-24"
-    ],
-    "diff": 71,
-    "diff_html": "",
-    "byte_diff": 1046,
-    "links": 154,
-    "oldid": 77452403,
-    "revid": 79854009
-  },
-  {
-    "title": "Roman Polak",
-    "oldest": "2026-05-13T16:06:41Z",
-    "edits": 2,
-    "users": [
-      "~2026-28887-09"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 184,
-    "links": 8,
-    "oldid": 79709131,
-    "revid": 79755045
   },
   {
     "title": "L’Orient (1791)",
@@ -554,21 +358,6 @@
     "revid": 80774860
   },
   {
-    "title": "Witold Walter",
-    "oldest": "2026-05-15T10:37:37Z",
-    "edits": 3,
-    "users": [
-      "Kzm18",
-      "~2026-27581-37"
-    ],
-    "diff": 46,
-    "diff_html": "",
-    "byte_diff": 2164,
-    "links": 4,
-    "oldid": 76122054,
-    "revid": 80318979
-  },
-  {
     "title": "Marcin Papior",
     "oldest": "2026-05-15T12:06:20Z",
     "edits": 1,
@@ -597,21 +386,6 @@
     "revid": 79771986
   },
   {
-    "title": "ReTo",
-    "oldest": "2026-05-15T13:51:37Z",
-    "edits": 2,
-    "users": [
-      "~2026-29392-55",
-      "~2026-34171-28"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 13,
-    "links": 106,
-    "oldid": 79766154,
-    "revid": 79960022
-  },
-  {
     "title": "Protonaród",
     "oldest": "2026-05-15T14:36:11Z",
     "edits": 7,
@@ -628,22 +402,6 @@
     "revid": 81147920
   },
   {
-    "title": "Dobór płciowy",
-    "oldest": "2026-05-15T14:51:47Z",
-    "edits": 3,
-    "users": [
-      "EmptyBot",
-      "Oblikerg",
-      "Prej77"
-    ],
-    "diff": 38,
-    "diff_html": "",
-    "byte_diff": 3497,
-    "links": 128,
-    "oldid": 79670076,
-    "revid": 80664163
-  },
-  {
     "title": "Lubin",
     "oldest": "2026-05-15T16:18:07Z",
     "edits": 4,
@@ -658,21 +416,6 @@
     "links": 1426,
     "oldid": 79753532,
     "revid": 80495622
-  },
-  {
-    "title": "Herb powiatu krośnieńskiego (województwo lubuskie)",
-    "oldest": "2026-05-15T16:53:19Z",
-    "edits": 2,
-    "users": [
-      "EmptyBot",
-      "Messyna"
-    ],
-    "diff": 42,
-    "diff_html": "",
-    "byte_diff": 6373,
-    "links": 16,
-    "oldid": 79685078,
-    "revid": 79859654
   },
   {
     "title": "Powiat krośnieński (województwo lubuskie)",
@@ -852,23 +595,6 @@
     "revid": 80018359
   },
   {
-    "title": "Stara Russa",
-    "oldest": "2026-05-16T22:08:25Z",
-    "edits": 8,
-    "users": [
-      "MalarzBOT",
-      "Profesor Ludowy",
-      "~2026-28954-12",
-      "~2026-36548-31"
-    ],
-    "diff": 14,
-    "diff_html": "",
-    "byte_diff": 1559,
-    "links": 90,
-    "oldid": 75727609,
-    "revid": 80058068
-  },
-  {
     "title": "Silesia Cup w piłce siatkowej mężczyzn",
     "oldest": "2026-05-16T22:38:06Z",
     "edits": 5,
@@ -900,20 +626,6 @@
     "revid": 80950309
   },
   {
-    "title": "Wybory parlamentarne na Węgrzech w 2006 roku",
-    "oldest": "2026-05-16T23:23:56Z",
-    "edits": 1,
-    "users": [
-      "JagodaJahoda"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 78,
-    "links": 41,
-    "oldid": 73734573,
-    "revid": 79783948
-  },
-  {
     "title": "Etanim",
     "oldest": "2026-05-17T10:58:26Z",
     "edits": 1,
@@ -942,50 +654,6 @@
     "revid": 79786761
   },
   {
-    "title": "Pelkosenniemi",
-    "oldest": "2026-05-17T16:34:34Z",
-    "edits": 1,
-    "users": [
-      "CatoZiut"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": -96,
-    "links": 32,
-    "oldid": 78351634,
-    "revid": 79790054
-  },
-  {
-    "title": "Keminmaa",
-    "oldest": "2026-05-17T16:43:15Z",
-    "edits": 1,
-    "users": [
-      "CatoZiut"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 45,
-    "links": 41,
-    "oldid": 79487838,
-    "revid": 79790127
-  },
-  {
-    "title": "Saint-Claude (Jura)",
-    "oldest": "2026-05-17T19:58:19Z",
-    "edits": 3,
-    "users": [
-      "MalarzBOT",
-      "MastiBot",
-      "Wikipedro"
-    ],
-    "diff": 21,
-    "diff_html": "",
-    "byte_diff": 1748,
-    "links": 98,
-    "oldid": 75651675,
-    "revid": 81284648
-  },
-  {
     "title": "Solaris Urbino 18",
     "oldest": "2026-05-17T22:08:12Z",
     "edits": 3,
@@ -1000,40 +668,6 @@
     "links": 104,
     "oldid": 79688737,
     "revid": 80504494
-  },
-  {
-    "title": "San H100",
-    "oldest": "2026-05-18T03:14:54Z",
-    "edits": 5,
-    "users": [
-      "Artur Andrzej",
-      "KarolJakubiec",
-      "MalarzBOT",
-      "~2026-29824-42",
-      "~2026-38922-48"
-    ],
-    "diff": 22,
-    "diff_html": "",
-    "byte_diff": 1146,
-    "links": 83,
-    "oldid": 76803944,
-    "revid": 80585582
-  },
-  {
-    "title": "Zakon Krzyżowców z Czerwoną Gwiazdą",
-    "oldest": "2026-05-18T09:07:04Z",
-    "edits": 3,
-    "users": [
-      "MalarzBOT",
-      "~2026-29688-75",
-      "~2026-51651-54"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": 148,
-    "links": 195,
-    "oldid": 79144565,
-    "revid": 80824950
   },
   {
     "title": "Polichno (powiat piotrkowski)",
@@ -1078,20 +712,6 @@
     "links": 4,
     "oldid": 78384008,
     "revid": 79795735
-  },
-  {
-    "title": "Katarzyna Brzyska",
-    "oldest": "2026-05-18T10:15:56Z",
-    "edits": 1,
-    "users": [
-      "Ares222"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 647,
-    "links": 2,
-    "oldid": 79580345,
-    "revid": 79795758
   },
   {
     "title": "Ogólny kalendarz rzymski",
@@ -1183,23 +803,6 @@
     "links": 49,
     "oldid": 79685318,
     "revid": 79800567
-  },
-  {
-    "title": "Lista posiadaczek WWE Women’s Tag Team Championship",
-    "oldest": "2026-05-18T22:03:26Z",
-    "edits": 11,
-    "users": [
-      "EmptyBot",
-      "Kzagiel",
-      "MastiBot",
-      "Ziv"
-    ],
-    "diff": 145,
-    "diff_html": "",
-    "byte_diff": 4086,
-    "links": 83,
-    "oldid": 79538071,
-    "revid": 81163769
   },
   {
     "title": "Autobusy miejskie w Gdańsku",
@@ -1561,21 +1164,6 @@
     "revid": 79814470
   },
   {
-    "title": "Marzena Zofia Bernatowicz",
-    "oldest": "2026-05-20T18:21:57Z",
-    "edits": 3,
-    "users": [
-      "EmptyBot",
-      "~2026-30365-99"
-    ],
-    "diff": 45,
-    "diff_html": "",
-    "byte_diff": 5764,
-    "links": 0,
-    "oldid": 79515497,
-    "revid": 80416387
-  },
-  {
     "title": "Doradztwo podatkowe w Polsce",
     "oldest": "2026-05-20T19:26:36Z",
     "edits": 3,
@@ -1603,20 +1191,6 @@
     "links": 109,
     "oldid": 79717405,
     "revid": 79812322
-  },
-  {
-    "title": "Mirosław Wieprzewski",
-    "oldest": "2026-05-20T20:36:33Z",
-    "edits": 1,
-    "users": [
-      "~2026-25307-15"
-    ],
-    "diff": 34,
-    "diff_html": "",
-    "byte_diff": 2048,
-    "links": 224,
-    "oldid": 76398216,
-    "revid": 79812668
   },
   {
     "title": "Z dala od zgiełku (film 2015)",
@@ -3543,20 +3117,6 @@
     "revid": 79873915
   },
   {
-    "title": "Komety odkryte przez Polaków",
-    "oldest": "2026-05-29T14:51:22Z",
-    "edits": 1,
-    "users": [
-      "~2026-31835-58"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 2669,
-    "links": 96,
-    "oldid": 79694296,
-    "revid": 79869215
-  },
-  {
     "title": "Gajos",
     "oldest": "2026-05-29T15:14:35Z",
     "edits": 1,
@@ -3660,64 +3220,6 @@
     "revid": 79870986
   },
   {
-    "title": "Myślęcin (województwo zachodniopomorskie)",
-    "oldest": "2026-05-29T21:27:38Z",
-    "edits": 1,
-    "users": [
-      "Flourre"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 44,
-    "links": 82,
-    "oldid": 72581907,
-    "revid": 79871131
-  },
-  {
-    "title": "HCP 302D",
-    "oldest": "2026-05-29T21:39:35Z",
-    "edits": 2,
-    "users": [
-      "~2026-32064-37",
-      "~2026-59200-11"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 15,
-    "links": 261,
-    "oldid": 71410791,
-    "revid": 81151082
-  },
-  {
-    "title": "(3619) Nash",
-    "oldest": "2026-05-29T22:40:18Z",
-    "edits": 3,
-    "users": [
-      "Klajok",
-      "MalarzBOT"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 875,
-    "links": 3,
-    "oldid": 79079951,
-    "revid": 79873911
-  },
-  {
-    "title": "Kościół św. Anny w Wałbrzychu",
-    "oldest": "2026-05-29T23:50:12Z",
-    "edits": 1,
-    "users": [
-      "~2026-28467-85"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 67,
-    "links": 7,
-    "oldid": 71683914,
-    "revid": 79871632
-  },
-  {
     "title": "Szpital (serial telewizyjny)",
     "oldest": "2026-05-30T00:09:15Z",
     "edits": 7,
@@ -3735,48 +3237,6 @@
     "links": 23,
     "oldid": 79557879,
     "revid": 81085503
-  },
-  {
-    "title": "Kościół św. Józefa Oblubieńca w Starych Bogaczowicach",
-    "oldest": "2026-05-30T00:10:25Z",
-    "edits": 1,
-    "users": [
-      "~2026-28467-85"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 309,
-    "links": 6,
-    "oldid": 79393011,
-    "revid": 79871655
-  },
-  {
-    "title": "Kościół Matki Bożej Bolesnej w Strudze",
-    "oldest": "2026-05-30T00:12:57Z",
-    "edits": 1,
-    "users": [
-      "~2026-28467-85"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 62,
-    "links": 5,
-    "oldid": 79393071,
-    "revid": 79871660
-  },
-  {
-    "title": "I Am (minialbum)",
-    "oldest": "2026-05-30T02:36:04Z",
-    "edits": 1,
-    "users": [
-      "Baji"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 11,
-    "links": 19,
-    "oldid": 79679061,
-    "revid": 79871903
   },
   {
     "title": "Elektrownia Rybnik",
@@ -3806,20 +3266,6 @@
     "links": 40,
     "oldid": 76027010,
     "revid": 79875649
-  },
-  {
-    "title": "Marcin Sołtyk",
-    "oldest": "2026-05-30T07:41:33Z",
-    "edits": 1,
-    "users": [
-      "~2026-32129-27"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 59,
-    "links": 7,
-    "oldid": 77569830,
-    "revid": 79872652
   },
   {
     "title": "Język galicyjski",
@@ -17331,20 +16777,6 @@
     "revid": 80049337
   },
   {
-    "title": "Bitwa koło przylądka Ésperance",
-    "oldest": "2026-06-23T00:10:13Z",
-    "edits": 1,
-    "users": [
-      "~2026-24330-82"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -31,
-    "links": 186,
-    "oldid": 79958256,
-    "revid": 80049428
-  },
-  {
     "title": "Nagoja",
     "oldest": "2026-06-23T04:18:52Z",
     "edits": 1,
@@ -28628,20 +28060,6 @@
     "links": 203,
     "oldid": 78936091,
     "revid": 80137052
-  },
-  {
-    "title": "Dynamo (towarzystwo sportowe)",
-    "oldest": "2026-07-07T02:39:59Z",
-    "edits": 1,
-    "users": [
-      "~2026-38538-94"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 33,
-    "links": 3,
-    "oldid": 77172992,
-    "revid": 80137185
   },
   {
     "title": "Puchar Narodów Oceanii 2000",
@@ -60492,21 +59910,6 @@
     "revid": 80354425
   },
   {
-    "title": "Werona",
-    "oldest": "2026-08-06T19:28:46Z",
-    "edits": 2,
-    "users": [
-      "FK2014POL",
-      "MalarzBOT"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 68,
-    "links": 1658,
-    "oldid": 79438254,
-    "revid": 81271228
-  },
-  {
     "title": "Łokot´",
     "oldest": "2026-08-06T19:30:37Z",
     "edits": 1,
@@ -64340,23 +63743,6 @@
     "links": 10,
     "oldid": 78781325,
     "revid": 81092599
-  },
-  {
-    "title": "Stray Kids",
-    "oldest": "2026-08-10T15:42:40Z",
-    "edits": 4,
-    "users": [
-      "Andrzei111",
-      "Wikttor007",
-      "XxxPocxxx",
-      "~2026-54729-72"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 136,
-    "links": 74,
-    "oldid": 79606838,
-    "revid": 81378552
   },
   {
     "title": "Wróblin (Opole)",
@@ -73668,20 +73054,6 @@
     "revid": 80487216
   },
   {
-    "title": "Olivia Borlée",
-    "oldest": "2026-08-21T10:25:34Z",
-    "edits": 3,
-    "users": [
-      "~2026-45593-26"
-    ],
-    "diff": 38,
-    "diff_html": "",
-    "byte_diff": 243,
-    "links": 116,
-    "oldid": 79292000,
-    "revid": 80487390
-  },
-  {
     "title": "Odżibwejowie",
     "oldest": "2026-08-21T10:27:07Z",
     "edits": 1,
@@ -76394,20 +75766,6 @@
     "links": 319,
     "oldid": 80355527,
     "revid": 80779078
-  },
-  {
-    "title": "Narządy okołokomorowe",
-    "oldest": "2026-08-24T10:52:19Z",
-    "edits": 1,
-    "users": [
-      "Chrystian123"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 190,
-    "links": 2,
-    "oldid": 51781329,
-    "revid": 80508466
   },
   {
     "title": "Pelagial",
@@ -99253,21 +98611,6 @@
     "revid": 80711248
   },
   {
-    "title": "Ľudovít Štúr",
-    "oldest": "2026-09-13T07:50:03Z",
-    "edits": 2,
-    "users": [
-      "Petrus Yaniopoulos",
-      "~2026-49345-43"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 602,
-    "links": 76,
-    "oldid": 78802625,
-    "revid": 80789095
-  },
-  {
     "title": "Bitwa pod Ewiną",
     "oldest": "2026-09-13T08:03:31Z",
     "edits": 1,
@@ -106749,20 +106092,6 @@
     "revid": 80854213
   },
   {
-    "title": "Teqball",
-    "oldest": "2026-09-21T13:46:18Z",
-    "edits": 1,
-    "users": [
-      "~2026-50943-94"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 39,
-    "links": 11,
-    "oldid": 76725657,
-    "revid": 80788765
-  },
-  {
     "title": "Browar Piotrków",
     "oldest": "2026-09-21T13:47:37Z",
     "edits": 1,
@@ -106791,21 +106120,6 @@
     "links": 98,
     "oldid": 78618849,
     "revid": 80888832
-  },
-  {
-    "title": "Julius Evola",
-    "oldest": "2026-09-21T14:48:11Z",
-    "edits": 2,
-    "users": [
-      "Nazwa1234",
-      "~2026-50905-74"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 2,
-    "links": 78,
-    "oldid": 80705707,
-    "revid": 81162757
   },
   {
     "title": "Polska na Letnich Igrzyskach Paraolimpijskich 1980",
@@ -107526,20 +106840,6 @@
     "links": 28,
     "oldid": 80722728,
     "revid": 81354236
-  },
-  {
-    "title": "Stanisław Przybyszewski",
-    "oldest": "2026-09-21T20:27:43Z",
-    "edits": 3,
-    "users": [
-      "Nazwa1234"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 16,
-    "links": 243,
-    "oldid": 80310385,
-    "revid": 81387025
   },
   {
     "title": "Telewizyjne Biuro Śledcze",
@@ -111793,20 +111093,6 @@
     "revid": 80816029
   },
   {
-    "title": "Młodzież Wszechpolska",
-    "oldest": "2026-09-24T20:19:51Z",
-    "edits": 1,
-    "users": [
-      "~2026-43951-02"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 1720,
-    "links": 129,
-    "oldid": 80763860,
-    "revid": 80816041
-  },
-  {
     "title": "Kabaret Czwarta Fala",
     "oldest": "2026-09-24T20:24:32Z",
     "edits": 2,
@@ -113963,20 +113249,6 @@
     "links": 163,
     "oldid": 79362285,
     "revid": 80834439
-  },
-  {
-    "title": "Ewa Rynarzewska",
-    "oldest": "2026-09-27T09:11:46Z",
-    "edits": 1,
-    "users": [
-      "~2026-52104-25"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 39,
-    "links": 1,
-    "oldid": 72302247,
-    "revid": 80834586
   },
   {
     "title": "Seikon no Qwaser",
@@ -120497,34 +119769,6 @@
     "revid": 81235715
   },
   {
-    "title": "Kaasiku (Martna)",
-    "oldest": "2026-10-03T12:39:06Z",
-    "edits": 1,
-    "users": [
-      "~2026-53171-83"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 3,
-    "oldid": 52646123,
-    "revid": 80887712
-  },
-  {
-    "title": "Kabeli",
-    "oldest": "2026-10-03T12:39:29Z",
-    "edits": 1,
-    "users": [
-      "~2026-53171-83"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 2,
-    "oldid": 72835459,
-    "revid": 80887715
-  },
-  {
     "title": "Kasari",
     "oldest": "2026-10-03T12:39:55Z",
     "edits": 1,
@@ -121487,20 +120731,6 @@
     "links": 12,
     "oldid": 80277573,
     "revid": 80893352
-  },
-  {
-    "title": "Marta Cywińska",
-    "oldest": "2026-10-04T10:28:19Z",
-    "edits": 3,
-    "users": [
-      "Gdatczew"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 1083,
-    "links": 11,
-    "oldid": 79449648,
-    "revid": 81108196
   },
   {
     "title": "Władysław Kotkowski",
@@ -123058,20 +122288,6 @@
     "links": 21,
     "oldid": 78752458,
     "revid": 80901726
-  },
-  {
-    "title": "German Football League",
-    "oldest": "2026-10-05T09:15:52Z",
-    "edits": 1,
-    "users": [
-      "GregorBungensheim"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": 115,
-    "links": 59,
-    "oldid": 79501373,
-    "revid": 80901764
   },
   {
     "title": "Kartuzy (Legnica)",
@@ -125737,20 +124953,6 @@
     "links": 3,
     "oldid": 80838035,
     "revid": 80919793
-  },
-  {
-    "title": "Nagroda „Literatury na Świecie”",
-    "oldest": "2026-10-07T09:07:35Z",
-    "edits": 1,
-    "users": [
-      "~2026-53988-35"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 648,
-    "links": 73,
-    "oldid": 77703790,
-    "revid": 80919829
   },
   {
     "title": "4 Wojskowy Szpital Kliniczny z Polikliniką we Wrocławiu",
@@ -133165,20 +132367,6 @@
     "revid": 80980885
   },
   {
-    "title": "Chrześcijańska eschatologia sakramentu małżeństwa",
-    "oldest": "2026-10-15T21:08:58Z",
-    "edits": 1,
-    "users": [
-      "Sernikbezrodzynek"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 82,
-    "links": 10,
-    "oldid": 77513790,
-    "revid": 80981046
-  },
-  {
     "title": "Serock",
     "oldest": "2026-10-15T21:12:57Z",
     "edits": 4,
@@ -135038,20 +134226,6 @@
     "links": 39,
     "oldid": 80964153,
     "revid": 81264773
-  },
-  {
-    "title": "Pojazd z wodorowym ogniwem paliwowym",
-    "oldest": "2026-10-17T05:59:49Z",
-    "edits": 1,
-    "users": [
-      "Homer Citywide"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -16,
-    "links": 6,
-    "oldid": 80748108,
-    "revid": 80990671
   },
   {
     "title": "Życie Duchowe",
@@ -137236,20 +136410,6 @@
     "links": 38,
     "oldid": 80152915,
     "revid": 81006672
-  },
-  {
-    "title": "Michał Kopczyński",
-    "oldest": "2026-10-19T08:30:49Z",
-    "edits": 1,
-    "users": [
-      "Chcll"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 110,
-    "links": 16,
-    "oldid": 79134544,
-    "revid": 81006723
   },
   {
     "title": "Narodowe Centrum Kultury",
@@ -142315,20 +141475,6 @@
     "revid": 81030841
   },
   {
-    "title": "Tom Hardy",
-    "oldest": "2026-10-22T09:13:17Z",
-    "edits": 1,
-    "users": [
-      "Wojciech Koper"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 5,
-    "links": 145,
-    "oldid": 80596282,
-    "revid": 81029095
-  },
-  {
     "title": "Taylor Beck",
     "oldest": "2026-10-22T09:38:22Z",
     "edits": 3,
@@ -143842,20 +142988,6 @@
     "revid": 81036338
   },
   {
-    "title": "Szeregowiec Ryan",
-    "oldest": "2026-10-23T06:36:11Z",
-    "edits": 1,
-    "users": [
-      "~2026-55960-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 0,
-    "links": 302,
-    "oldid": 80289427,
-    "revid": 81036373
-  },
-  {
     "title": "Kina we Wrocławiu",
     "oldest": "2026-10-23T06:39:34Z",
     "edits": 1,
@@ -144734,20 +143866,6 @@
     "links": 7,
     "oldid": 81033602,
     "revid": 81379018
-  },
-  {
-    "title": "Monaster Przemienienia Pańskiego w Dziatłowiczach",
-    "oldest": "2026-10-23T19:19:51Z",
-    "edits": 14,
-    "users": [
-      "Go6rbI"
-    ],
-    "diff": 139,
-    "diff_html": "",
-    "byte_diff": 37861,
-    "links": 5,
-    "oldid": 72158226,
-    "revid": 81374717
   },
   {
     "title": "Sosnowiec Porąbka",
@@ -146714,20 +145832,6 @@
     "links": 150,
     "oldid": 78347511,
     "revid": 81049996
-  },
-  {
-    "title": "Kaljo Kiisk",
-    "oldest": "2026-10-25T04:53:21Z",
-    "edits": 1,
-    "users": [
-      "~2026-56852-69"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 47,
-    "links": 4,
-    "oldid": 80920971,
-    "revid": 81050219
   },
   {
     "title": "Neokolonializm",
@@ -150607,20 +149711,6 @@
     "revid": 81070279
   },
   {
-    "title": "Roman Wilhelmi",
-    "oldest": "2026-10-27T18:02:40Z",
-    "edits": 1,
-    "users": [
-      "Makaron77"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 307,
-    "links": 147,
-    "oldid": 80616117,
-    "revid": 81070282
-  },
-  {
     "title": "Bolesław Czarkowski",
     "oldest": "2026-10-27T18:03:59Z",
     "edits": 2,
@@ -151711,20 +150801,6 @@
     "links": 188,
     "oldid": 80137943,
     "revid": 81138836
-  },
-  {
-    "title": "Rekombinacja (fizyka)",
-    "oldest": "2026-10-28T12:35:58Z",
-    "edits": 1,
-    "users": [
-      "PRZYTOCKI"
-    ],
-    "diff": 24,
-    "diff_html": "",
-    "byte_diff": 4435,
-    "links": 35,
-    "oldid": 69051242,
-    "revid": 81074999
   },
   {
     "title": "Państwo wschodniofrankijskie",
@@ -153848,21 +152924,6 @@
     "links": 14,
     "oldid": 75021629,
     "revid": 81080456
-  },
-  {
-    "title": "Prawo wzajemności reszt kwadratowych",
-    "oldest": "2026-10-29T11:53:33Z",
-    "edits": 72,
-    "users": [
-      "Knaf49",
-      "MalarzBOT"
-    ],
-    "diff": 238,
-    "diff_html": "",
-    "byte_diff": 13336,
-    "links": 16,
-    "oldid": 74823589,
-    "revid": 81366831
   },
   {
     "title": "Euvic",
@@ -159009,26 +158070,6 @@
     "revid": 81110159
   },
   {
-    "title": "Lista mistrzów świata kierowców Formuły 1",
-    "oldest": "2026-11-01T22:39:34Z",
-    "edits": 7,
-    "users": [
-      "Czikss",
-      "Masti",
-      "~2026-57969-00",
-      "~2026-58136-01",
-      "~2026-58272-64",
-      "~2026-59812-54",
-      "~2026-60998-51"
-    ],
-    "diff": 60,
-    "diff_html": "",
-    "byte_diff": 910,
-    "links": 366,
-    "oldid": 81016895,
-    "revid": 81260541
-  },
-  {
     "title": "Yuriko Yamaguchi",
     "oldest": "2026-11-01T22:41:53Z",
     "edits": 1,
@@ -160681,20 +159722,6 @@
     "links": 1,
     "oldid": 80229124,
     "revid": 81117607
-  },
-  {
-    "title": "Ireneusz Staroń",
-    "oldest": "2026-11-03T11:45:51Z",
-    "edits": 2,
-    "users": [
-      "Tomislaf"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 308,
-    "links": 9,
-    "oldid": 80021305,
-    "revid": 81361465
   },
   {
     "title": "Piotr Maślak",
@@ -166664,20 +165691,6 @@
     "revid": 81151439
   },
   {
-    "title": "Naomi Ackie",
-    "oldest": "2026-11-07T01:10:51Z",
-    "edits": 1,
-    "users": [
-      "~2026-58835-70"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 12,
-    "links": 8,
-    "oldid": 81112702,
-    "revid": 81142501
-  },
-  {
     "title": "ISDM Ziemledielije",
     "oldest": "2026-11-07T01:34:35Z",
     "edits": 1,
@@ -169832,20 +168845,6 @@
     "links": 4,
     "oldid": 81137971,
     "revid": 81154429
-  },
-  {
-    "title": "Lista mistrzów świata konstruktorów Formuły 1",
-    "oldest": "2026-11-08T19:29:26Z",
-    "edits": 1,
-    "users": [
-      "~2026-59334-94"
-    ],
-    "diff": 8,
-    "diff_html": "",
-    "byte_diff": 36,
-    "links": 279,
-    "oldid": 81016896,
-    "revid": 81154164
   },
   {
     "title": "Układ UTM",
@@ -176684,20 +175683,6 @@
     "links": 1,
     "oldid": 81017422,
     "revid": 81193663
-  },
-  {
-    "title": "Krzyk (obraz)",
-    "oldest": "2026-11-12T14:33:39Z",
-    "edits": 1,
-    "users": [
-      "Nazwa1234"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -98,
-    "links": 28,
-    "oldid": 79630222,
-    "revid": 81193664
   },
   {
     "title": "Refrakcja (translatoryka)",
@@ -188581,21 +187566,6 @@
     "revid": 81254686
   },
   {
-    "title": "Twierdzenie o odwzorowaniu otwartym",
-    "oldest": "2026-11-17T22:19:32Z",
-    "edits": 44,
-    "users": [
-      "Knaf49",
-      "MalarzBOT"
-    ],
-    "diff": 264,
-    "diff_html": "",
-    "byte_diff": 18867,
-    "links": 15,
-    "oldid": 81244575,
-    "revid": 81367053
-  },
-  {
     "title": "Reprezentacja Słowenii w piłce siatkowej mężczyzn",
     "oldest": "2026-11-17T22:22:36Z",
     "edits": 2,
@@ -188736,20 +187706,6 @@
     "links": 173,
     "oldid": 78927562,
     "revid": 81256460
-  },
-  {
-    "title": "Twierdzenie Banacha-Steinhausa",
-    "oldest": "2026-11-18T01:17:05Z",
-    "edits": 30,
-    "users": [
-      "Knaf49"
-    ],
-    "diff": 128,
-    "diff_html": "",
-    "byte_diff": 9938,
-    "links": 20,
-    "oldid": 81094121,
-    "revid": 81328303
   },
   {
     "title": "Reprezentacja Włoch w piłce siatkowej mężczyzn",
@@ -189547,21 +188503,6 @@
     "links": 107,
     "oldid": 79072370,
     "revid": 81261308
-  },
-  {
-    "title": "Twierdzenie o wykresie domkniętym",
-    "oldest": "2026-11-18T15:40:26Z",
-    "edits": 7,
-    "users": [
-      "Knaf49",
-      "MalarzBOT"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": 707,
-    "links": 9,
-    "oldid": 81249507,
-    "revid": 81343462
   },
   {
     "title": "EA Sports",
@@ -193805,20 +192746,6 @@
     "revid": 81275495
   },
   {
-    "title": "Konopskyy",
-    "oldest": "2026-11-19T20:49:18Z",
-    "edits": 1,
-    "users": [
-      "~2026-61410-57"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 16,
-    "links": 10,
-    "oldid": 80913650,
-    "revid": 81275545
-  },
-  {
     "title": "Burmistrzowie i prezydenci Gdańska",
     "oldest": "2026-11-19T20:53:23Z",
     "edits": 4,
@@ -195145,20 +194072,6 @@
     "revid": 81282088
   },
   {
-    "title": "Slavoj Žižek",
-    "oldest": "2026-11-20T13:00:21Z",
-    "edits": 1,
-    "users": [
-      "Newpictures11"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": -10,
-    "links": 226,
-    "oldid": 80798367,
-    "revid": 81282123
-  },
-  {
     "title": "Start 1954 Gniezno",
     "oldest": "2026-11-20T13:07:15Z",
     "edits": 1,
@@ -196131,21 +195044,6 @@
     "links": 88,
     "oldid": 81292561,
     "revid": 81298512
-  },
-  {
-    "title": "Własność Baire’a",
-    "oldest": "2026-11-20T20:16:26Z",
-    "edits": 9,
-    "users": [
-      "Knaf49",
-      "MalarzBOT"
-    ],
-    "diff": 18,
-    "diff_html": "",
-    "byte_diff": 276,
-    "links": 22,
-    "oldid": 80624519,
-    "revid": 81330854
   },
   {
     "title": "Gra w marynarza",
@@ -201765,20 +200663,6 @@
     "revid": 81344852
   },
   {
-    "title": "Zamek Karpień",
-    "oldest": "2026-11-22T16:58:51Z",
-    "edits": 1,
-    "users": [
-      "Balmina"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 37,
-    "links": 967,
-    "oldid": 81194042,
-    "revid": 81344869
-  },
-  {
     "title": "Diecezja Vitoria",
     "oldest": "2026-11-22T17:12:31Z",
     "edits": 1,
@@ -203843,20 +202727,6 @@
     "links": 87,
     "oldid": 80207229,
     "revid": 81353643
-  },
-  {
-    "title": "Selbstschutz Oberschlesien",
-    "oldest": "2026-11-23T14:40:50Z",
-    "edits": 5,
-    "users": [
-      "Berlios777"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 823,
-    "links": 36,
-    "oldid": 79752987,
-    "revid": 81353678
   },
   {
     "title": "Tom Kane",
@@ -207929,21 +206799,6 @@
     "revid": 81365119
   },
   {
-    "title": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Radzionkowie",
-    "oldest": "2025-05-12T21:06:00Z",
-    "edits": 2,
-    "users": [
-      "Balmina",
-      "Nikodem Jagieła"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 60,
-    "links": 14,
-    "oldid": 76779970,
-    "revid": 81365123
-  },
-  {
     "title": "1 Warszawska Brygada Zmotoryzowana im. Czwartaków AL",
     "oldest": "2026-11-24T20:51:24Z",
     "edits": 1,
@@ -209621,20 +208476,6 @@
     "revid": 81369933
   },
   {
-    "title": "Dźajmini",
-    "oldest": "2026-11-25T14:02:20Z",
-    "edits": 1,
-    "users": [
-      "MaciejGrygo"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 257,
-    "links": 19,
-    "oldid": 81205681,
-    "revid": 81369740
-  },
-  {
     "title": "Asanga",
     "oldest": "2026-11-25T14:09:58Z",
     "edits": 1,
@@ -209915,20 +208756,6 @@
     "links": 12,
     "oldid": 77907813,
     "revid": 81370385
-  },
-  {
-    "title": "Zamek-Pałac w Alaquàs",
-    "oldest": "2026-11-25T15:39:29Z",
-    "edits": 2,
-    "users": [
-      "Wikttor007"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 51,
-    "links": 3,
-    "oldid": 78311476,
-    "revid": 81370402
   },
   {
     "title": "Polityka językowa na Słowacji",
@@ -210579,62 +209406,6 @@
     "links": 0,
     "oldid": 58379303,
     "revid": 81372089
-  },
-  {
-    "title": "Mieszkanie senioralne",
-    "oldest": "2026-11-25T20:13:35Z",
-    "edits": 1,
-    "users": [
-      "Murgrabia"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 53,
-    "links": 7,
-    "oldid": 80147484,
-    "revid": 81372096
-  },
-  {
-    "title": "Tomasz Sobecki",
-    "oldest": "2026-11-25T20:14:09Z",
-    "edits": 1,
-    "users": [
-      "Murgrabia"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 104,
-    "links": 1,
-    "oldid": 79692009,
-    "revid": 81372102
-  },
-  {
-    "title": "Fundacja „Wieś Kościuszkowska”",
-    "oldest": "2026-11-25T20:16:05Z",
-    "edits": 1,
-    "users": [
-      "Murgrabia"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 31,
-    "links": 0,
-    "oldid": 73112896,
-    "revid": 81372113
-  },
-  {
-    "title": "Fundacja Kultury Bez Barier",
-    "oldest": "2026-11-25T20:16:31Z",
-    "edits": 1,
-    "users": [
-      "Murgrabia"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 86,
-    "links": 2,
-    "oldid": 78105075,
-    "revid": 81372115
   },
   {
     "title": "Pierwszy lot samolotu nad Krakowem",
@@ -211522,20 +210293,6 @@
     "links": 1,
     "oldid": 75196964,
     "revid": 81374277
-  },
-  {
-    "title": "Witold Modelski",
-    "oldest": "2026-11-26T02:25:31Z",
-    "edits": 1,
-    "users": [
-      "Tom5551"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 7,
-    "links": 8,
-    "oldid": 80455024,
-    "revid": 81374301
   },
   {
     "title": "Mértola",
@@ -214364,20 +213121,6 @@
     "revid": 81381611
   },
   {
-    "title": "Stanisław Bala",
-    "oldest": "2026-11-27T02:06:02Z",
-    "edits": 2,
-    "users": [
-      "Tom5551"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 223,
-    "links": 8,
-    "oldid": 81376948,
-    "revid": 81381713
-  },
-  {
     "title": "Józef Rychlicki",
     "oldest": "2026-11-27T03:46:39Z",
     "edits": 2,
@@ -214432,20 +213175,6 @@
     "links": 13,
     "oldid": 78304834,
     "revid": 81381904
-  },
-  {
-    "title": "Waloddi Weibull",
-    "oldest": "2026-11-27T04:13:27Z",
-    "edits": 1,
-    "users": [
-      "Balmina"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 9,
-    "links": 3,
-    "oldid": 75345482,
-    "revid": 81381909
   },
   {
     "title": "Dobroszów Mały",
@@ -215135,20 +213864,6 @@
     "links": 125,
     "oldid": 81182865,
     "revid": 81383748
-  },
-  {
-    "title": "Koniński Batalion Obrony Terytorialnej",
-    "oldest": "2026-11-27T11:30:50Z",
-    "edits": 2,
-    "users": [
-      "Balmina"
-    ],
-    "diff": 8,
-    "diff_html": "",
-    "byte_diff": -37,
-    "links": 2,
-    "oldid": 81379513,
-    "revid": 81383759
   },
   {
     "title": "Jan Vermeer",
@@ -216762,20 +215477,6 @@
     "links": 7,
     "oldid": 79900645,
     "revid": 81387679
-  },
-  {
-    "title": "Bazylika Katedralna Narodzenia Najświętszej Maryi Panny w Tarnowie",
-    "oldest": "2026-11-28T00:35:30Z",
-    "edits": 1,
-    "users": [
-      "Jojoslaw1"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 967,
-    "links": 187,
-    "oldid": 81351954,
-    "revid": 81387863
   },
   {
     "title": "Parafia św. Marii Magdaleny w Rabce-Zdroju",
