@@ -122,21 +122,6 @@
     "revid": 79744223
   },
   {
-    "title": "Edyta Świętek",
-    "oldest": "2026-05-12T05:50:14Z",
-    "edits": 3,
-    "users": [
-      "Edyta Świętek",
-      "~2026-28682-18"
-    ],
-    "diff": 8,
-    "diff_html": "",
-    "byte_diff": 222,
-    "links": 3,
-    "oldid": 78220387,
-    "revid": 81075625
-  },
-  {
     "title": "L’Orient (1791)",
     "oldest": "2026-05-13T17:48:46Z",
     "edits": 2,
@@ -3299,65 +3284,6 @@
     "links": 257,
     "oldid": 79721368,
     "revid": 80887807
-  },
-  {
-    "title": "Katarzyna Szyngiera",
-    "oldest": "2026-05-30T10:41:19Z",
-    "edits": 1,
-    "users": [
-      "~2026-32064-75"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 50,
-    "links": 15,
-    "oldid": 79465376,
-    "revid": 79873496
-  },
-  {
-    "title": "Narodowy Uniwersytet Biozasobów i Zarządzania Naturą Ukrainy",
-    "oldest": "2026-05-30T11:20:16Z",
-    "edits": 1,
-    "users": [
-      "Osman505"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": -4,
-    "links": 16,
-    "oldid": 76469842,
-    "revid": 79873668
-  },
-  {
-    "title": "Psyclon Nine",
-    "oldest": "2026-05-30T11:28:27Z",
-    "edits": 1,
-    "users": [
-      "~2026-32115-10"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 144,
-    "links": 14,
-    "oldid": 76353785,
-    "revid": 79873708
-  },
-  {
-    "title": "Joanna Okuniewska",
-    "oldest": "2026-05-30T12:11:21Z",
-    "edits": 4,
-    "users": [
-      "Falkaaa",
-      "Wanilka",
-      "~2026-32294-92",
-      "~2026-40358-40"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 15,
-    "links": 3,
-    "oldid": 79848480,
-    "revid": 81051104
   },
   {
     "title": "Lavina (zespół muzyczny)",
@@ -102955,21 +102881,6 @@
     "revid": 80754954
   },
   {
-    "title": "Stanisław Chróściel",
-    "oldest": "2026-09-17T19:44:46Z",
-    "edits": 3,
-    "users": [
-      "~2026-50472-57",
-      "~2026-54216-75"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 774,
-    "links": 3,
-    "oldid": 80430162,
-    "revid": 80936088
-  },
-  {
     "title": "Dekanat Gdańsk-Siedlce",
     "oldest": "2026-09-17T20:00:35Z",
     "edits": 1,
@@ -137421,20 +137332,6 @@
     "links": 3,
     "oldid": 80984116,
     "revid": 81010460
-  },
-  {
-    "title": "Marcin Sasal",
-    "oldest": "2026-10-19T18:52:19Z",
-    "edits": 1,
-    "users": [
-      "~2026-54688-67"
-    ],
-    "diff": 41,
-    "diff_html": "",
-    "byte_diff": 329,
-    "links": 156,
-    "oldid": 80462160,
-    "revid": 81010481
   },
   {
     "title": "Bogurodzica (pieśń)",
@@ -204797,20 +204694,6 @@
     "links": 5,
     "oldid": 81272284,
     "revid": 81360288
-  },
-  {
-    "title": "Magnes Media",
-    "oldest": "2026-11-24T09:04:38Z",
-    "edits": 1,
-    "users": [
-      "CFEB4"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 28,
-    "links": 0,
-    "oldid": 79876576,
-    "revid": 81360313
   },
   {
     "title": "Iron Rail Book Collective",
