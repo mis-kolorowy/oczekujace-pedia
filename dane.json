@@ -60,38 +60,6 @@
     "revid": 79770521
   },
   {
-    "title": "Witalis Walter",
-    "oldest": "2026-05-15T09:46:45Z",
-    "edits": 5,
-    "users": [
-      "Kzm18",
-      "MalarzBOT",
-      "~2026-27581-37"
-    ],
-    "diff": 25,
-    "diff_html": "",
-    "byte_diff": 1517,
-    "links": 5,
-    "oldid": 75318326,
-    "revid": 80318989
-  },
-  {
-    "title": "Lubin",
-    "oldest": "2026-05-15T16:18:07Z",
-    "edits": 4,
-    "users": [
-      "LegoFCB",
-      "~2026-27701-53",
-      "~2026-45969-65"
-    ],
-    "diff": 8,
-    "diff_html": "",
-    "byte_diff": 51,
-    "links": 1426,
-    "oldid": 79753532,
-    "revid": 80495622
-  },
-  {
     "title": "Powiat krośnieński (województwo lubuskie)",
     "oldest": "2026-05-15T17:27:51Z",
     "edits": 2,
@@ -118,34 +86,6 @@
     "links": 2,
     "oldid": 79628361,
     "revid": 79774609
-  },
-  {
-    "title": "NUR-31",
-    "oldest": "2026-05-15T21:28:11Z",
-    "edits": 1,
-    "users": [
-      "~2026-29209-50"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 14,
-    "oldid": 79775247,
-    "revid": 79775329
-  },
-  {
-    "title": "Anna Radziwiłłówna (1476–1522)",
-    "oldest": "2026-05-15T22:12:28Z",
-    "edits": 1,
-    "users": [
-      "De Mont Salvy"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 883,
-    "links": 20,
-    "oldid": 78940451,
-    "revid": 79775514
   },
   {
     "title": "Herb Osjakowa",
@@ -197,20 +137,6 @@
     "revid": 81207419
   },
   {
-    "title": "FitTV",
-    "oldest": "2026-05-16T11:59:58Z",
-    "edits": 2,
-    "users": [
-      "~2026-29435-49"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 202,
-    "links": 59,
-    "oldid": 68147380,
-    "revid": 79778404
-  },
-  {
     "title": "Żagle",
     "oldest": "2026-05-16T16:38:22Z",
     "edits": 2,
@@ -254,21 +180,6 @@
     "links": 2,
     "oldid": 76976536,
     "revid": 80957715
-  },
-  {
-    "title": "Aleksander Potocki (1756–1812)",
-    "oldest": "2026-05-16T23:19:52Z",
-    "edits": 2,
-    "users": [
-      "Mizur77",
-      "NiktWażny"
-    ],
-    "diff": 13,
-    "diff_html": "",
-    "byte_diff": 702,
-    "links": 42,
-    "oldid": 79762839,
-    "revid": 80950309
   },
   {
     "title": "Etanim",
@@ -328,20 +239,6 @@
     "links": 66,
     "oldid": 78466688,
     "revid": 79988121
-  },
-  {
-    "title": "Jozef van Wissem",
-    "oldest": "2026-05-18T10:09:59Z",
-    "edits": 1,
-    "users": [
-      "~2026-29854-39"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 198,
-    "links": 4,
-    "oldid": 78384008,
-    "revid": 79795735
   },
   {
     "title": "Zbór ewangelicko-augsburski w Wierzchucinie",
@@ -2657,21 +2554,6 @@
     "revid": 80615833
   },
   {
-    "title": "Stadion Miejski w Głogowie",
-    "oldest": "2026-05-30T07:07:04Z",
-    "edits": 2,
-    "users": [
-      "Jank 233",
-      "~2026-32198-47"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 203,
-    "links": 40,
-    "oldid": 76027010,
-    "revid": 79875649
-  },
-  {
     "title": "Język galicyjski",
     "oldest": "2026-05-30T09:14:05Z",
     "edits": 5,
@@ -3071,21 +2953,6 @@
     "links": 38,
     "oldid": 79079289,
     "revid": 80007703
-  },
-  {
-    "title": "Reprezentacja Stanów Zjednoczonych w koszykówce mężczyzn",
-    "oldest": "2026-06-01T14:00:34Z",
-    "edits": 3,
-    "users": [
-      "Kuba nawrot",
-      "Stok"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 39,
-    "links": 700,
-    "oldid": 79300421,
-    "revid": 80377077
   },
   {
     "title": "Osiedle Pyrzyckie",
@@ -3801,20 +3668,6 @@
     "revid": 81274383
   },
   {
-    "title": "Kolonia (dramat)",
-    "oldest": "2026-06-03T04:37:20Z",
-    "edits": 2,
-    "users": [
-      "William C. Minor"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 1601,
-    "links": 25,
-    "oldid": 78604305,
-    "revid": 79919295
-  },
-  {
     "title": "Edeka",
     "oldest": "2026-06-03T06:52:03Z",
     "edits": 9,
@@ -3891,20 +3744,6 @@
     "revid": 79921020
   },
   {
-    "title": "Drużykowa",
-    "oldest": "2026-06-03T08:23:28Z",
-    "edits": 1,
-    "users": [
-      "~2026-32856-15"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -3,
-    "links": 28,
-    "oldid": 74384329,
-    "revid": 79921453
-  },
-  {
     "title": "Kasza",
     "oldest": "2026-06-03T08:32:41Z",
     "edits": 2,
@@ -3963,20 +3802,6 @@
     "links": 3,
     "oldid": 77466150,
     "revid": 79924256
-  },
-  {
-    "title": "Jak zdobywano Dziki Zachód (serial telewizyjny)",
-    "oldest": "2026-06-03T09:30:54Z",
-    "edits": 2,
-    "users": [
-      "~2026-31148-83"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 39,
-    "links": 27,
-    "oldid": 78176799,
-    "revid": 79924301
   },
   {
     "title": "Wacław Szybalski",
@@ -8943,20 +8768,6 @@
     "links": 0,
     "oldid": 75859973,
     "revid": 79971392
-  },
-  {
-    "title": "Wola Załężna",
-    "oldest": "2026-06-11T14:55:08Z",
-    "edits": 1,
-    "users": [
-      "~2026-34370-63"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -13,
-    "links": 61,
-    "oldid": 79948266,
-    "revid": 79971681
   },
   {
     "title": "Pawło Wasyńczuk",
@@ -14458,20 +14269,6 @@
     "revid": 80763834
   },
   {
-    "title": "Stadion Miejski w Jaworznie",
-    "oldest": "2026-06-21T09:31:41Z",
-    "edits": 2,
-    "users": [
-      "Jank 233"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": -62,
-    "links": 40,
-    "oldid": 78112965,
-    "revid": 80034562
-  },
-  {
     "title": "Piasta II",
     "oldest": "2026-06-21T10:29:50Z",
     "edits": 1,
@@ -15405,20 +15202,6 @@
     "links": 23,
     "oldid": 79229833,
     "revid": 80051233
-  },
-  {
-    "title": "Nowostawy Górne",
-    "oldest": "2026-06-23T09:28:36Z",
-    "edits": 1,
-    "users": [
-      "~2026-36384-92"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -23,
-    "links": 55,
-    "oldid": 72546161,
-    "revid": 80051456
   },
   {
     "title": "Maciej Marcinkiewicz",
@@ -19920,20 +19703,6 @@
     "revid": 80881766
   },
   {
-    "title": "Katarzyna Pierścionek",
-    "oldest": "2026-06-29T17:53:10Z",
-    "edits": 1,
-    "users": [
-      "Jank 233"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 0,
-    "links": 7,
-    "oldid": 69765156,
-    "revid": 80088077
-  },
-  {
     "title": "Polacy na Dolnym Śląsku do 1945 roku",
     "oldest": "2026-06-29T18:06:13Z",
     "edits": 2,
@@ -20475,21 +20244,6 @@
     "links": 3,
     "oldid": 71504849,
     "revid": 80093667
-  },
-  {
-    "title": "Forty w Piątnicy",
-    "oldest": "2026-06-30T15:55:41Z",
-    "edits": 2,
-    "users": [
-      "Kociszp",
-      "~2026-37296-60"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 533,
-    "links": 8,
-    "oldid": 79071275,
-    "revid": 80094178
   },
   {
     "title": "Jan Chrzciciel",
@@ -25932,20 +25686,6 @@
     "links": 1,
     "oldid": 79705288,
     "revid": 80906488
-  },
-  {
-    "title": "Sebastian Szymański (kompozytor)",
-    "oldest": "2026-07-06T13:10:46Z",
-    "edits": 1,
-    "users": [
-      "~2026-38298-45"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 49,
-    "links": 6,
-    "oldid": 79572468,
-    "revid": 80132670
   },
   {
     "title": "Dyskografia Guns N’ Roses",
@@ -66756,21 +66496,6 @@
     "revid": 80458898
   },
   {
-    "title": "Ian Machado Garry",
-    "oldest": "2026-08-17T07:42:44Z",
-    "edits": 2,
-    "users": [
-      "Igortos",
-      "NiktWażny"
-    ],
-    "diff": 21,
-    "diff_html": "",
-    "byte_diff": 1239,
-    "links": 11,
-    "oldid": 80453661,
-    "revid": 80743810
-  },
-  {
     "title": "SR52",
     "oldest": "2026-08-17T07:57:19Z",
     "edits": 1,
@@ -76682,20 +76407,6 @@
     "links": 20,
     "oldid": 80524104,
     "revid": 80552621
-  },
-  {
-    "title": "Władysław Żeleński",
-    "oldest": "2026-08-27T11:08:25Z",
-    "edits": 1,
-    "users": [
-      "Contrebassiste"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 161,
-    "links": 207,
-    "oldid": 80068009,
-    "revid": 80552856
   },
   {
     "title": "Bruschghorn",
@@ -98400,22 +98111,6 @@
     "revid": 80729534
   },
   {
-    "title": "Michał Cieślak (bokser)",
-    "oldest": "2026-09-14T22:49:49Z",
-    "edits": 4,
-    "users": [
-      "Markoowq",
-      "RafaEl030794",
-      "~2026-49772-06"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 372,
-    "links": 17,
-    "oldid": 77242887,
-    "revid": 81050423
-  },
-  {
     "title": "Liptowski Mikułasz",
     "oldest": "2026-09-14T22:57:12Z",
     "edits": 1,
@@ -107776,21 +107471,6 @@
     "revid": 80806376
   },
   {
-    "title": "Lista lokomotyw elektrycznych eksploatowanych w Polsce",
-    "oldest": "2026-09-23T18:06:50Z",
-    "edits": 2,
-    "users": [
-      "~2026-51344-46",
-      "~2026-60667-38"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 1,
-    "links": 248,
-    "oldid": 79679244,
-    "revid": 81252171
-  },
-  {
     "title": "Lubim",
     "oldest": "2026-09-23T18:09:12Z",
     "edits": 2,
@@ -116604,34 +116284,6 @@
     "revid": 80885728
   },
   {
-    "title": "Väike-Lähtru",
-    "oldest": "2026-10-03T02:51:29Z",
-    "edits": 1,
-    "users": [
-      "~2026-53217-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 2,
-    "oldid": 52646133,
-    "revid": 80885729
-  },
-  {
-    "title": "Uusküla (Martna)",
-    "oldest": "2026-10-03T02:52:02Z",
-    "edits": 1,
-    "users": [
-      "~2026-53217-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 3,
-    "oldid": 52646128,
-    "revid": 80885731
-  },
-  {
     "title": "Vedra",
     "oldest": "2026-10-03T02:52:30Z",
     "edits": 1,
@@ -116658,34 +116310,6 @@
     "links": 17,
     "oldid": 52646201,
     "revid": 80885733
-  },
-  {
-    "title": "Tammiku (Martna)",
-    "oldest": "2026-10-03T02:53:32Z",
-    "edits": 1,
-    "users": [
-      "~2026-53217-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 3,
-    "oldid": 52646149,
-    "revid": 80885734
-  },
-  {
-    "title": "Tuka",
-    "oldest": "2026-10-03T02:54:03Z",
-    "edits": 1,
-    "users": [
-      "~2026-53217-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 2,
-    "oldid": 52646144,
-    "revid": 80885735
   },
   {
     "title": "Suure-Lähtru",
@@ -116868,160 +116492,6 @@
     "links": 16,
     "oldid": 52646194,
     "revid": 80885751
-  },
-  {
-    "title": "Jõesse",
-    "oldest": "2026-10-03T03:00:31Z",
-    "edits": 1,
-    "users": [
-      "~2026-53217-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 2,
-    "oldid": 80121420,
-    "revid": 80885753
-  },
-  {
-    "title": "Väike-Nõmmküla",
-    "oldest": "2026-10-03T03:01:02Z",
-    "edits": 1,
-    "users": [
-      "~2026-53217-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 5,
-    "links": 22,
-    "oldid": 77775058,
-    "revid": 80885754
-  },
-  {
-    "title": "Suur-Nõmmküla",
-    "oldest": "2026-10-03T03:01:27Z",
-    "edits": 1,
-    "users": [
-      "~2026-53217-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 5,
-    "links": 22,
-    "oldid": 72497464,
-    "revid": 80885756
-  },
-  {
-    "title": "Soo-otsa",
-    "oldest": "2026-10-03T03:02:28Z",
-    "edits": 1,
-    "users": [
-      "~2026-53217-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 3,
-    "oldid": 52646151,
-    "revid": 80885758
-  },
-  {
-    "title": "Rõude",
-    "oldest": "2026-10-03T03:02:59Z",
-    "edits": 1,
-    "users": [
-      "~2026-53217-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 2,
-    "oldid": 52646136,
-    "revid": 80885760
-  },
-  {
-    "title": "Rannajõe",
-    "oldest": "2026-10-03T03:03:26Z",
-    "edits": 1,
-    "users": [
-      "~2026-53217-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 2,
-    "oldid": 63229879,
-    "revid": 80885762
-  },
-  {
-    "title": "Putkaste",
-    "oldest": "2026-10-03T03:04:03Z",
-    "edits": 1,
-    "users": [
-      "~2026-53217-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 2,
-    "oldid": 52646127,
-    "revid": 80885763
-  },
-  {
-    "title": "Oonga",
-    "oldest": "2026-10-03T03:04:30Z",
-    "edits": 1,
-    "users": [
-      "~2026-53217-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 2,
-    "oldid": 52646143,
-    "revid": 80885764
-  },
-  {
-    "title": "Kaare",
-    "oldest": "2026-10-03T03:06:10Z",
-    "edits": 1,
-    "users": [
-      "~2026-53217-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 2,
-    "oldid": 52646122,
-    "revid": 80885768
-  },
-  {
-    "title": "Vanaküla (Noarootsi)",
-    "oldest": "2026-10-03T03:06:40Z",
-    "edits": 1,
-    "users": [
-      "~2026-53217-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 5,
-    "links": 22,
-    "oldid": 77775060,
-    "revid": 80885769
-  },
-  {
-    "title": "Tuksi",
-    "oldest": "2026-10-03T03:07:19Z",
-    "edits": 1,
-    "users": [
-      "~2026-53217-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 5,
-    "links": 21,
-    "oldid": 77775061,
-    "revid": 80885771
   },
   {
     "title": "Grand Prix Malezji 2013",
@@ -126428,20 +125898,6 @@
     "links": 7,
     "oldid": 79935880,
     "revid": 80955962
-  },
-  {
-    "title": "Nagroda im. Marcina Króla",
-    "oldest": "2026-10-12T08:48:03Z",
-    "edits": 1,
-    "users": [
-      "~2026-54731-04"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": 1154,
-    "links": 8,
-    "oldid": 77365944,
-    "revid": 80955979
   },
   {
     "title": "Konflikt polsko-litewski",
@@ -160306,20 +159762,6 @@
     "revid": 81135208
   },
   {
-    "title": "Kamil Borkowski",
-    "oldest": "2026-11-05T19:47:06Z",
-    "edits": 2,
-    "users": [
-      "~2026-59164-12"
-    ],
-    "diff": 24,
-    "diff_html": "",
-    "byte_diff": 16,
-    "links": 1,
-    "oldid": 79172385,
-    "revid": 81135280
-  },
-  {
     "title": "Wierzchowiny (powiat krasnostawski)",
     "oldest": "2026-11-05T19:50:36Z",
     "edits": 1,
@@ -165167,22 +164609,6 @@
     "revid": 81151578
   },
   {
-    "title": "Chińskie twierdzenie o resztach",
-    "oldest": "2026-06-23T15:17:53Z",
-    "edits": 20,
-    "users": [
-      "GolDreamer",
-      "Knaf49",
-      "~2026-59186-76"
-    ],
-    "diff": 56,
-    "diff_html": "",
-    "byte_diff": 301,
-    "links": 90,
-    "oldid": 80053361,
-    "revid": 81382782
-  },
-  {
     "title": "Lista szkół w Łomży",
     "oldest": "2026-11-08T13:58:39Z",
     "edits": 1,
@@ -166982,22 +166408,6 @@
     "links": 54,
     "oldid": 78436957,
     "revid": 81159148
-  },
-  {
-    "title": "PKP Intercity",
-    "oldest": "2026-11-09T11:14:07Z",
-    "edits": 6,
-    "users": [
-      "7Jamata7",
-      "Antosiekk",
-      "~2026-59958-95"
-    ],
-    "diff": 24,
-    "diff_html": "",
-    "byte_diff": 47,
-    "links": 546,
-    "oldid": 81131595,
-    "revid": 81191589
   },
   {
     "title": "Historia Polski (1945–1989)",
