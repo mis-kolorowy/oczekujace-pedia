@@ -567,8 +567,8 @@
 		</div>
 	</div>
 
-	<details class="solo-panel" id="soloEditorsPanel">
-		<summary>Top 40 edytorów jako jedyny autor</summary>
+	<details class="solo-panel" id="soloEditorsPanel" open>
+		<summary>Top 40 edytorów jako jedyny autor [zwiń/rozwiń]</summary>
 		<p class="solo-desc">
 			Zestawienie loginów, które przy danym haśle figurują jako jedyny edytor. Kliknięcie loginu filtruje tabelę; ponowne kliknięcie tego samego loginu anuluje filtrowanie.
 		</p>
@@ -767,17 +767,20 @@
 			const grid = document.getElementById('soloEditorsGrid');
 			if (!grid) return;
 
-			// Mapowanie: lowercaseUser -> { displayName, count }
 			const soloMap = new Map();
 
 			rawData.forEach(item => {
 				if (!Array.isArray(item.users) || item.users.length === 0) return;
 
-				const uniqueLower = new Set(item.users.map(u => String(u || '').trim().toLowerCase()).filter(Boolean));
+				const uniqueLower = new Set(
+					item.users.map(u => String(u || '').trim().toLowerCase()).filter(Boolean)
+				);
+
 				if (uniqueLower.size === 1) {
 					const [onlyLower] = uniqueLower;
-					const displayName = String(item.users.find(u => String(u || '').trim().toLowerCase() === onlyLower) || onlyLower).trim();
-					if (isIpOrTempAccount(displayName)) return;
+					const displayName = String(
+						item.users.find(u => String(u || '').trim().toLowerCase() === onlyLower) || onlyLower
+					).trim();
 
 					const current = soloMap.get(onlyLower) || { displayName, count: 0 };
 					current.count += 1;
