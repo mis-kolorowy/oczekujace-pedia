@@ -934,7 +934,11 @@
 			filteredData = rawData.filter(item => {
 				const usersList = Array.isArray(item.users) ? item.users : [];
 
-				if (selectedUsers.length > 0) {
+				if (activeSoloUser) {
+					const normalizedUsers = usersList.map(u => String(u || '').trim().toLowerCase()).filter(Boolean);
+					const isOnlyThatUser = normalizedUsers.length > 0 && normalizedUsers.every(u => u === activeSoloUser);
+					if (!isOnlyThatUser) return false;
+				} else if (selectedUsers.length > 0) {
 					const hasIpKey = selectedUsers.includes(IP_OR_TEMP_KEY);
 					const namedSelected = selectedUsers.filter(u => u !== IP_OR_TEMP_KEY);
 
