@@ -1,19 +1,5 @@
 [
   {
-    "title": "Dwór Rodziny Chomentowskich w Rabie Niżnej",
-    "oldest": "2026-05-15T19:59:47Z",
-    "edits": 1,
-    "users": [
-      "Jan Majer Palikot"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 1024,
-    "links": 2,
-    "oldid": 79628361,
-    "revid": 79774609
-  },
-  {
     "title": "Zbór ewangelicko-augsburski w Wierzchucinie",
     "oldest": "2026-05-18T11:15:13Z",
     "edits": 3,
@@ -138,20 +124,6 @@
     "links": 4,
     "oldid": 79451017,
     "revid": 80640361
-  },
-  {
-    "title": "Oleszkiewicz",
-    "oldest": "2026-05-20T09:22:39Z",
-    "edits": 1,
-    "users": [
-      "Altenmann"
-    ],
-    "diff": 10,
-    "diff_html": "",
-    "byte_diff": 227,
-    "links": 0,
-    "oldid": 58454498,
-    "revid": 79809520
   },
   {
     "title": "Filip Skoraczewski",
@@ -2060,21 +2032,6 @@
     "revid": 81022387
   },
   {
-    "title": "Mikołaj Getka-Kenig",
-    "oldest": "2026-05-31T16:18:12Z",
-    "edits": 4,
-    "users": [
-      "Ignasiak",
-      "Malgo61"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": 492,
-    "links": 4,
-    "oldid": 79092493,
-    "revid": 80631140
-  },
-  {
     "title": "Operacja Wieczna Ciemność",
     "oldest": "2026-05-31T18:18:06Z",
     "edits": 3,
@@ -3059,48 +3016,6 @@
     "links": 55,
     "oldid": 79746692,
     "revid": 79938455
-  },
-  {
-    "title": "Gesaffelstein",
-    "oldest": "2026-06-05T17:13:48Z",
-    "edits": 1,
-    "users": [
-      "Sonar24"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 384,
-    "links": 25,
-    "oldid": 77573949,
-    "revid": 79938637
-  },
-  {
-    "title": "Powiat limanowski",
-    "oldest": "2026-06-05T17:33:46Z",
-    "edits": 1,
-    "users": [
-      "Solarmake3456"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -1,
-    "links": 1182,
-    "oldid": 79065931,
-    "revid": 79938756
-  },
-  {
-    "title": "Mardoniusz",
-    "oldest": "2026-06-05T17:44:08Z",
-    "edits": 1,
-    "users": [
-      "~2026-33204-30"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 55,
-    "links": 21,
-    "oldid": 79238269,
-    "revid": 79938824
   },
   {
     "title": "Józef Zielonka",
@@ -6292,22 +6207,6 @@
     "links": 8,
     "oldid": 71798807,
     "revid": 80571817
-  },
-  {
-    "title": "Geopolityka",
-    "oldest": "2026-06-11T12:14:56Z",
-    "edits": 13,
-    "users": [
-      "EmptyBot",
-      "Pacynka malarza",
-      "Shiro Mizuki"
-    ],
-    "diff": 44,
-    "diff_html": "",
-    "byte_diff": 28135,
-    "links": 127,
-    "oldid": 79517806,
-    "revid": 81096961
   },
   {
     "title": "Malwina Kusior",
@@ -14759,21 +14658,6 @@
     "revid": 81425654
   },
   {
-    "title": "Gagauzja",
-    "oldest": "2026-06-26T07:47:50Z",
-    "edits": 2,
-    "users": [
-      "Franz JosepI",
-      "Szeryf PL"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 50,
-    "links": 103,
-    "oldid": 79319780,
-    "revid": 80975224
-  },
-  {
     "title": "Kōbō Abe",
     "oldest": "2026-06-26T07:47:53Z",
     "edits": 2,
@@ -17793,20 +17677,6 @@
     "revid": 80151472
   },
   {
-    "title": "Miasta we Włoszech",
-    "oldest": "2026-06-30T16:20:49Z",
-    "edits": 1,
-    "users": [
-      "~2026-37545-64"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": -11,
-    "links": 56,
-    "oldid": 79731746,
-    "revid": 80094248
-  },
-  {
     "title": "Cosmó",
     "oldest": "2026-06-30T16:21:25Z",
     "edits": 2,
@@ -19293,20 +19163,6 @@
     "links": 33,
     "oldid": 71700980,
     "revid": 80106152
-  },
-  {
-    "title": "Pałac w Dobrocinie",
-    "oldest": "2026-07-02T15:46:16Z",
-    "edits": 1,
-    "users": [
-      "~2026-37778-60"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -379,
-    "links": 929,
-    "oldid": 79715554,
-    "revid": 80106315
   },
   {
     "title": "Podziemny front",
@@ -25878,28 +25734,6 @@
     "revid": 80148301
   },
   {
-    "title": "Leszno",
-    "oldest": "2026-07-09T00:00:47Z",
-    "edits": 13,
-    "users": [
-      "74Ryszard",
-      "Blakocha",
-      "EmptyBot",
-      "KasiaDomy",
-      "LegoFCB",
-      "Lesnydzban",
-      "Mi.smd",
-      "Polska Kolej",
-      "~2026-43144-29"
-    ],
-    "diff": 35,
-    "diff_html": "",
-    "byte_diff": 2306,
-    "links": 1990,
-    "oldid": 80109572,
-    "revid": 81259174
-  },
-  {
     "title": "Osiedle Przyjaźni (Leszno)",
     "oldest": "2026-07-09T00:05:23Z",
     "edits": 1,
@@ -26281,20 +26115,6 @@
     "links": 8,
     "oldid": 79171653,
     "revid": 81273447
-  },
-  {
-    "title": "Dmitrij Szostakowicz",
-    "oldest": "2026-07-09T14:50:43Z",
-    "edits": 1,
-    "users": [
-      "~2026-39113-07"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -12,
-    "links": 334,
-    "oldid": 79679809,
-    "revid": 80152204
   },
   {
     "title": "Ferdynand Habsburg (1754–1806)",
@@ -31023,24 +30843,6 @@
     "links": 145,
     "oldid": 79216380,
     "revid": 80186445
-  },
-  {
-    "title": "Bitwa pod Mątwami",
-    "oldest": "2026-07-14T19:49:24Z",
-    "edits": 5,
-    "users": [
-      "MalarzBOT",
-      "~2026-39745-26",
-      "~2026-56777-16",
-      "~2026-58918-42",
-      "~2026-59392-41"
-    ],
-    "diff": 13,
-    "diff_html": "",
-    "byte_diff": 956,
-    "links": 31,
-    "oldid": 79429116,
-    "revid": 81262564
   },
   {
     "title": "Gablonzer Hütte",
@@ -49980,20 +49782,6 @@
     "revid": 80314190
   },
   {
-    "title": "Wanstead",
-    "oldest": "2026-08-01T21:23:24Z",
-    "edits": 1,
-    "users": [
-      "~2026-42505-73"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -5,
-    "links": 8,
-    "oldid": 79193478,
-    "revid": 80314194
-  },
-  {
     "title": "Amalia del Pilar de Borbón",
     "oldest": "2026-08-01T21:23:32Z",
     "edits": 1,
@@ -60685,21 +60473,6 @@
     "links": 1,
     "oldid": 80422056,
     "revid": 80430079
-  },
-  {
-    "title": "Aleksandra Klepaczka",
-    "oldest": "2026-08-12T21:12:58Z",
-    "edits": 2,
-    "users": [
-      "MaximusPL",
-      "~2026-44440-62"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": -492,
-    "links": 26,
-    "oldid": 80331941,
-    "revid": 80550862
   },
   {
     "title": "Avro 504",
@@ -77060,20 +76833,6 @@
     "links": 73,
     "oldid": 77055045,
     "revid": 80591257
-  },
-  {
-    "title": "SpeedCrunch",
-    "oldest": "2026-08-30T10:32:45Z",
-    "edits": 1,
-    "users": [
-      "~2026-47131-48"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 58,
-    "links": 1,
-    "oldid": 72940950,
-    "revid": 80591432
   },
   {
     "title": "Hank Mann",
@@ -94655,22 +94414,6 @@
     "links": 2,
     "oldid": 72868075,
     "revid": 80893241
-  },
-  {
-    "title": "Vkie",
-    "oldest": "2026-09-14T15:41:29Z",
-    "edits": 3,
-    "users": [
-      "~2026-49791-19",
-      "~2026-53923-50",
-      "~2026-62705-85"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 333,
-    "links": 20,
-    "oldid": 80491136,
-    "revid": 81404869
   },
   {
     "title": "Lista Amerykanów w polskiej lidze żużlowej",
@@ -140511,20 +140254,6 @@
     "revid": 81057475
   },
   {
-    "title": "Bitwa pod Aljubarrota",
-    "oldest": "2026-10-26T00:40:02Z",
-    "edits": 1,
-    "users": [
-      "Kent Wang"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -1,
-    "links": 23,
-    "oldid": 73599312,
-    "revid": 81057636
-  },
-  {
     "title": "Klasztor w Batalha",
     "oldest": "2026-10-26T00:42:01Z",
     "edits": 2,
@@ -150026,20 +149755,6 @@
     "revid": 81098323
   },
   {
-    "title": "Murzyn polski",
-    "oldest": "2026-10-31T23:46:25Z",
-    "edits": 1,
-    "users": [
-      "Samslak"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 16,
-    "links": 2,
-    "oldid": 79907485,
-    "revid": 81098391
-  },
-  {
     "title": "UKS Anilana Łódź",
     "oldest": "2026-10-31T23:53:30Z",
     "edits": 2,
@@ -156321,20 +156036,6 @@
     "revid": 81137134
   },
   {
-    "title": "Ricardo Blázquez",
-    "oldest": "2026-11-06T04:41:43Z",
-    "edits": 1,
-    "users": [
-      "Alexsandroclaudino92"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": -50,
-    "links": 306,
-    "oldid": 79729527,
-    "revid": 81137145
-  },
-  {
     "title": "Księży Młyn",
     "oldest": "2026-11-06T04:51:27Z",
     "edits": 1,
@@ -157015,20 +156716,6 @@
     "links": 3,
     "oldid": 78656291,
     "revid": 81138977
-  },
-  {
-    "title": "SCADA",
-    "oldest": "2026-11-06T12:28:24Z",
-    "edits": 1,
-    "users": [
-      "Vixvixvix"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": -11,
-    "links": 32,
-    "oldid": 79333176,
-    "revid": 81138988
   },
   {
     "title": "Michael Locke",
@@ -181997,20 +181684,6 @@
     "revid": 81268839
   },
   {
-    "title": "Hogwart",
-    "oldest": "2026-11-19T08:23:35Z",
-    "edits": 1,
-    "users": [
-      "Miał miał"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -44,
-    "links": 152,
-    "oldid": 81230059,
-    "revid": 81268843
-  },
-  {
     "title": "Jx (dwuznak)",
     "oldest": "2026-11-19T08:29:55Z",
     "edits": 1,
@@ -183970,20 +183643,6 @@
     "links": 1,
     "oldid": 79240021,
     "revid": 81274626
-  },
-  {
-    "title": "Mieszko I",
-    "oldest": "2026-11-19T18:41:59Z",
-    "edits": 1,
-    "users": [
-      "Stereotester"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": -72,
-    "links": 657,
-    "oldid": 81141196,
-    "revid": 81274629
   },
   {
     "title": "Giuseppe Zais",
@@ -189183,20 +188842,6 @@
     "links": 57,
     "oldid": 79011086,
     "revid": 81333014
-  },
-  {
-    "title": "Matrix",
-    "oldest": "2026-11-21T18:26:15Z",
-    "edits": 1,
-    "users": [
-      "~2026-52942-21"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -9,
-    "links": 296,
-    "oldid": 81078873,
-    "revid": 81333055
   },
   {
     "title": "Szczawno-Zdrój",
@@ -201880,20 +201525,6 @@
     "revid": 81376786
   },
   {
-    "title": "Luis Cabrera Herrera",
-    "oldest": "2026-11-26T12:42:05Z",
-    "edits": 1,
-    "users": [
-      "Alexsandroclaudino92"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 23,
-    "links": 266,
-    "oldid": 78376277,
-    "revid": 81376791
-  },
-  {
     "title": "Metropolia Edmonton",
     "oldest": "2026-11-26T12:44:50Z",
     "edits": 1,
@@ -209626,20 +209257,6 @@
     "revid": 81399955
   },
   {
-    "title": "Paragrafy wendyjskie",
-    "oldest": "2026-11-29T17:56:20Z",
-    "edits": 1,
-    "users": [
-      "Mj038556"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 250,
-    "links": 3,
-    "oldid": 81398087,
-    "revid": 81400076
-  },
-  {
     "title": "Wendowie",
     "oldest": "2026-11-29T18:18:08Z",
     "edits": 1,
@@ -214490,20 +214107,6 @@
     "links": 0,
     "oldid": 68430521,
     "revid": 81423094
-  },
-  {
-    "title": "Real Madryt",
-    "oldest": "2026-12-02T13:09:03Z",
-    "edits": 1,
-    "users": [
-      "~2026-62929-50"
-    ],
-    "diff": 16,
-    "diff_html": "",
-    "byte_diff": 88,
-    "links": 2162,
-    "oldid": 80939936,
-    "revid": 81423141
   },
   {
     "title": "Katastrofa lotu Aerolinee Itavia 870",
@@ -222664,21 +222267,6 @@
     "revid": 81460496
   },
   {
-    "title": "Kąpieluszki",
-    "oldest": "2026-12-07T10:05:53Z",
-    "edits": 3,
-    "users": [
-      "MalarzBOT",
-      "Realdoe"
-    ],
-    "diff": 70,
-    "diff_html": "",
-    "byte_diff": 5465,
-    "links": 4,
-    "oldid": 80340122,
-    "revid": 81469875
-  },
-  {
     "title": "Krążownik lekki",
     "oldest": "2026-12-07T10:25:53Z",
     "edits": 1,
@@ -226024,21 +225612,6 @@
     "links": 3,
     "oldid": 77325203,
     "revid": 81484126
-  },
-  {
-    "title": "Józef Bagiński",
-    "oldest": "2026-12-08T19:11:19Z",
-    "edits": 2,
-    "users": [
-      "MalarzBOT",
-      "~2026-64100-13"
-    ],
-    "diff": 23,
-    "diff_html": "",
-    "byte_diff": 1295,
-    "links": 1,
-    "oldid": 79405259,
-    "revid": 81476061
   },
   {
     "title": "Jarosław Lindenberg",
@@ -229605,20 +229178,6 @@
     "revid": 81479113
   },
   {
-    "title": "Tabela stratygraficzna",
-    "oldest": "2026-12-09T21:42:15Z",
-    "edits": 1,
-    "users": [
-      "~2026-64254-47"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 81,
-    "links": 246,
-    "oldid": 81436678,
-    "revid": 81479128
-  },
-  {
     "title": "Artur Seidel",
     "oldest": "2026-12-09T21:43:38Z",
     "edits": 1,
@@ -230081,20 +229640,6 @@
     "links": 2,
     "oldid": 80992657,
     "revid": 81480732
-  },
-  {
-    "title": "Maju Mantilla",
-    "oldest": "2026-12-10T06:23:03Z",
-    "edits": 1,
-    "users": [
-      "Eremonov"
-    ],
-    "diff": 0,
-    "diff_html": "",
-    "byte_diff": 0,
-    "links": 2,
-    "oldid": 71333003,
-    "revid": 81480775
   },
   {
     "title": "Korolow (miasto)",
@@ -231393,20 +230938,6 @@
     "revid": 81484871
   },
   {
-    "title": "Tadeusz Lutak",
-    "oldest": "2026-12-10T19:55:04Z",
-    "edits": 1,
-    "users": [
-      "~2026-64414-68"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 6,
-    "links": 8,
-    "oldid": 81232478,
-    "revid": 81484887
-  },
-  {
     "title": "Ratusz w Brodnicy",
     "oldest": "2026-12-10T20:28:39Z",
     "edits": 1,
@@ -231517,20 +231048,6 @@
     "links": 3,
     "oldid": 78346031,
     "revid": 81485445
-  },
-  {
-    "title": "Gargamel (youtuber)",
-    "oldest": "2026-12-10T21:27:04Z",
-    "edits": 1,
-    "users": [
-      "Yutyo77764"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 5,
-    "links": 17,
-    "oldid": 80307456,
-    "revid": 81485467
   },
   {
     "title": "Jan Włodek",
@@ -231700,20 +231217,6 @@
     "links": 2,
     "oldid": 80051143,
     "revid": 81486021
-  },
-  {
-    "title": "Blanchardstown",
-    "oldest": "2026-12-10T23:20:44Z",
-    "edits": 1,
-    "users": [
-      "Skyeman05"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 61,
-    "links": 57,
-    "oldid": 79019919,
-    "revid": 81486174
   },
   {
     "title": "Szczecin Pomorzany (przystanek kolejowy)",
