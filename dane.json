@@ -759,34 +759,6 @@
     "revid": 79845361
   },
   {
-    "title": "Leon Witan-Dubiejkowski",
-    "oldest": "2026-05-25T19:25:25Z",
-    "edits": 1,
-    "users": [
-      "Jarash"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 25,
-    "links": 8,
-    "oldid": 79611441,
-    "revid": 79845873
-  },
-  {
-    "title": "Klaudiusz Duż-Duszewski",
-    "oldest": "2026-05-25T19:30:13Z",
-    "edits": 1,
-    "users": [
-      "Jarash"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 14,
-    "links": 8,
-    "oldid": 77491469,
-    "revid": 79845910
-  },
-  {
     "title": "Power Rangers",
     "oldest": "2026-05-25T19:57:46Z",
     "edits": 6,
@@ -832,71 +804,6 @@
     "links": 10,
     "oldid": 78070224,
     "revid": 80420690
-  },
-  {
-    "title": "Eustachy Rylski (pisarz)",
-    "oldest": "2026-05-25T22:29:51Z",
-    "edits": 2,
-    "users": [
-      "Bambaryla2",
-      "MarMi wiki"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 468,
-    "links": 93,
-    "oldid": 78540828,
-    "revid": 79955627
-  },
-  {
-    "title": "Libreboot",
-    "oldest": "2026-05-25T23:34:46Z",
-    "edits": 13,
-    "users": [
-      "Masti",
-      "~2026-31289-14",
-      "~2026-31353-86",
-      "~2026-31410-27",
-      "~2026-34517-55",
-      "~2026-34597-43",
-      "~2026-34636-57"
-    ],
-    "diff": 45,
-    "diff_html": "",
-    "byte_diff": 1933,
-    "links": 1,
-    "oldid": 79663760,
-    "revid": 79981258
-  },
-  {
-    "title": "Piotr Bełczowski",
-    "oldest": "2026-05-26T03:39:35Z",
-    "edits": 5,
-    "users": [
-      "Alekbel",
-      "Dressrehearsal"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 1078,
-    "links": 1,
-    "oldid": 79846253,
-    "revid": 80555721
-  },
-  {
-    "title": "Jan Bulas",
-    "oldest": "2026-05-26T05:20:13Z",
-    "edits": 2,
-    "users": [
-      "Grzes1966",
-      "~2026-31380-56"
-    ],
-    "diff": 28,
-    "diff_html": "",
-    "byte_diff": 127,
-    "links": 5,
-    "oldid": 79006361,
-    "revid": 80952349
   },
   {
     "title": "Przemysław Kapsa",
@@ -2704,20 +2611,6 @@
     "links": 24,
     "oldid": 79924177,
     "revid": 79943141
-  },
-  {
-    "title": "II Liceum Ogólnokształcące im. Marii Konopnickiej w Inowrocławiu",
-    "oldest": "2026-06-03T21:35:22Z",
-    "edits": 2,
-    "users": [
-      "KefAbs"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 45,
-    "links": 37,
-    "oldid": 77593421,
-    "revid": 79928212
   },
   {
     "title": "Chełmskie Linie Autobusowe",
@@ -6478,20 +6371,6 @@
     "links": 169,
     "oldid": 79686094,
     "revid": 80433003
-  },
-  {
-    "title": "Urad",
-    "oldest": "2026-06-11T17:42:32Z",
-    "edits": 2,
-    "users": [
-      "FabianOTTO2005"
-    ],
-    "diff": 14,
-    "diff_html": "",
-    "byte_diff": 741,
-    "links": 45,
-    "oldid": 77996864,
-    "revid": 79972818
   },
   {
     "title": "Bombardowanie Scarborough, Hartlepool i Whitby",
@@ -61484,20 +61363,6 @@
     "revid": 80437512
   },
   {
-    "title": "Kościół Świętego Michała Archanioła w Kownie",
-    "oldest": "2026-08-14T12:34:00Z",
-    "edits": 2,
-    "users": [
-      "Jacana114"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 71,
-    "links": 5,
-    "oldid": 74333969,
-    "revid": 80437764
-  },
-  {
     "title": "Szymon Godziemba-Trytek",
     "oldest": "2026-08-14T12:40:11Z",
     "edits": 2,
@@ -103821,21 +103686,6 @@
     "revid": 80803495
   },
   {
-    "title": "Aya Kōda",
-    "oldest": "2026-09-23T12:52:23Z",
-    "edits": 3,
-    "users": [
-      "Ch0r800",
-      "MalarzBOT"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": 493,
-    "links": 9,
-    "oldid": 65422246,
-    "revid": 80812106
-  },
-  {
     "title": "Język chorwacki",
     "oldest": "2026-09-23T12:56:43Z",
     "edits": 1,
@@ -106018,20 +105868,6 @@
     "links": 5,
     "oldid": 79128972,
     "revid": 80827270
-  },
-  {
-    "title": "Kościół św. Wojciecha w Nasielsku",
-    "oldest": "2026-09-26T07:03:44Z",
-    "edits": 1,
-    "users": [
-      "Olowirnik"
-    ],
-    "diff": 17,
-    "diff_html": "",
-    "byte_diff": 3116,
-    "links": 4,
-    "oldid": 80823627,
-    "revid": 80826487
   },
   {
     "title": "Stanisław Barzi",
@@ -126884,20 +126720,6 @@
     "revid": 80989669
   },
   {
-    "title": "Daleko od noszy",
-    "oldest": "2026-10-16T22:20:21Z",
-    "edits": 1,
-    "users": [
-      "Orbtra"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 0,
-    "links": 264,
-    "oldid": 78179360,
-    "revid": 80989671
-  },
-  {
     "title": "Gmina Koigi",
     "oldest": "2026-10-16T22:20:53Z",
     "edits": 1,
@@ -132999,21 +132821,6 @@
     "links": 114,
     "oldid": 79658082,
     "revid": 81023146
-  },
-  {
-    "title": "Derby Pomorza na żużlu",
-    "oldest": "2026-07-05T19:37:20Z",
-    "edits": 2,
-    "users": [
-      "Kg7676",
-      "Qvaxy"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 24,
-    "links": 11,
-    "oldid": 80125990,
-    "revid": 81023149
   },
   {
     "title": "AZS UMCS Lublin",
@@ -140068,21 +139875,6 @@
     "revid": 81055832
   },
   {
-    "title": "Republika Chińska",
-    "oldest": "2026-10-25T19:42:54Z",
-    "edits": 3,
-    "users": [
-      "MalarzBOT",
-      "MazurTutejszy"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": -98,
-    "links": 3956,
-    "oldid": 80665581,
-    "revid": 81352134
-  },
-  {
     "title": "DAB 15-1200C",
     "oldest": "2026-10-25T20:04:17Z",
     "edits": 3,
@@ -141430,20 +141222,6 @@
     "links": 5,
     "oldid": 80657494,
     "revid": 81065316
-  },
-  {
-    "title": "Czarna sobota",
-    "oldest": "2026-10-27T04:30:41Z",
-    "edits": 3,
-    "users": [
-      "Kukukakadumba"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 146,
-    "links": 0,
-    "oldid": 51095336,
-    "revid": 81065434
   },
   {
     "title": "Żary (stacja kolejowa)",
@@ -145088,20 +144866,6 @@
     "links": 3,
     "oldid": 74126477,
     "revid": 81394857
-  },
-  {
-    "title": "Lista organów piszczałkowych",
-    "oldest": "2026-10-29T06:52:22Z",
-    "edits": 1,
-    "users": [
-      "Kent Wang"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 11,
-    "links": 33,
-    "oldid": 80829863,
-    "revid": 81079312
   },
   {
     "title": "Metropolia Évory",
@@ -182759,20 +182523,6 @@
     "revid": 81448598
   },
   {
-    "title": "Powstanie wielkopolskie (1806)",
-    "oldest": "2026-11-19T15:11:14Z",
-    "edits": 1,
-    "users": [
-      "~2026-61087-36"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": 2489,
-    "links": 182,
-    "oldid": 80778124,
-    "revid": 81273077
-  },
-  {
     "title": "Historia Żydów w Bóbrce",
     "oldest": "2026-11-19T15:11:33Z",
     "edits": 1,
@@ -211759,20 +211509,6 @@
     "revid": 81414100
   },
   {
-    "title": "Daniela Żuk",
-    "oldest": "2026-12-01T10:36:58Z",
-    "edits": 1,
-    "users": [
-      "~2026-63009-72"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 212,
-    "links": 3,
-    "oldid": 79124305,
-    "revid": 81414130
-  },
-  {
     "title": "Wirtualna kasa fiskalna",
     "oldest": "2026-12-01T10:42:58Z",
     "edits": 1,
@@ -214366,20 +214102,6 @@
     "revid": 81423739
   },
   {
-    "title": "Tadeusz Baird",
-    "oldest": "2026-12-02T14:40:47Z",
-    "edits": 1,
-    "users": [
-      "Hrdinský"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 103,
-    "links": 127,
-    "oldid": 80620175,
-    "revid": 81423740
-  },
-  {
     "title": "Jaćmierz",
     "oldest": "2026-12-02T14:45:01Z",
     "edits": 1,
@@ -215454,22 +215176,6 @@
     "links": 250,
     "oldid": 77430320,
     "revid": 81428879
-  },
-  {
-    "title": "Klasterowy ból głowy",
-    "oldest": "2026-12-03T09:45:07Z",
-    "edits": 42,
-    "users": [
-      "Knaf49",
-      "MalarzBOT",
-      "~2026-63626-49"
-    ],
-    "diff": 99,
-    "diff_html": "",
-    "byte_diff": 6426,
-    "links": 19,
-    "oldid": 81423033,
-    "revid": 81482776
   },
   {
     "title": "Obnażenie z szat",
@@ -228532,20 +228238,6 @@
     "revid": 81482778
   },
   {
-    "title": "Oblężenie Akki (1189–1191)",
-    "oldest": "2026-12-09T18:03:07Z",
-    "edits": 1,
-    "users": [
-      "Marthorn612"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 66,
-    "links": 28,
-    "oldid": 80562415,
-    "revid": 81477568
-  },
-  {
     "title": "Sytuacja prawna i społeczna osób LGBT w Europie",
     "oldest": "2026-12-09T18:04:43Z",
     "edits": 3,
@@ -228586,20 +228278,6 @@
     "links": 4,
     "oldid": 79892884,
     "revid": 81477635
-  },
-  {
-    "title": "Mistrz Graduału łęczyckiego",
-    "oldest": "2026-12-09T18:14:22Z",
-    "edits": 1,
-    "users": [
-      "Marthorn612"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 86,
-    "links": 2,
-    "oldid": 72156428,
-    "revid": 81477662
   },
   {
     "title": "Maciej Zdanowicz",
@@ -231259,20 +230937,6 @@
     "links": 310,
     "oldid": 81345647,
     "revid": 81486477
-  },
-  {
-    "title": "The Simpsons Hit & Run",
-    "oldest": "2026-12-11T03:26:02Z",
-    "edits": 1,
-    "users": [
-      "Yungbonooo"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 163,
-    "links": 5,
-    "oldid": 80926849,
-    "revid": 81486788
   },
   {
     "title": "Juliusz Erazm Bolek",
