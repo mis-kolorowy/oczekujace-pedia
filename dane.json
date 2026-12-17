@@ -1,91 +1,5 @@
 [
   {
-    "title": "41 dni nadziei",
-    "oldest": "2026-05-25T21:39:18Z",
-    "edits": 4,
-    "users": [
-      "AkaruiHikari",
-      "~2026-24330-82"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 373,
-    "links": 10,
-    "oldid": 78070224,
-    "revid": 80420690
-  },
-  {
-    "title": "Przemysław Kapsa",
-    "oldest": "2026-05-26T07:49:45Z",
-    "edits": 2,
-    "users": [
-      "Al20s3k",
-      "MalarzBOT"
-    ],
-    "diff": 25,
-    "diff_html": "",
-    "byte_diff": 1804,
-    "links": 7,
-    "oldid": 79039724,
-    "revid": 79854378
-  },
-  {
-    "title": "Kościół ewangelicki w Lwówku Śląskim",
-    "oldest": "2026-05-26T08:04:38Z",
-    "edits": 2,
-    "users": [
-      "Cogskyoto"
-    ],
-    "diff": 40,
-    "diff_html": "",
-    "byte_diff": -4383,
-    "links": 48,
-    "oldid": 76231844,
-    "revid": 79848896
-  },
-  {
-    "title": "Federacja Wschodnioafrykańska",
-    "oldest": "2026-05-26T09:09:39Z",
-    "edits": 1,
-    "users": [
-      "~2026-31373-54"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -46,
-    "links": 1,
-    "oldid": 76783522,
-    "revid": 79849178
-  },
-  {
-    "title": "Omeka",
-    "oldest": "2026-05-26T11:44:33Z",
-    "edits": 1,
-    "users": [
-      "DP (UMK BU)"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 335,
-    "links": 1,
-    "oldid": 77581514,
-    "revid": 79850123
-  },
-  {
-    "title": "Koincydencja",
-    "oldest": "2026-05-26T11:49:05Z",
-    "edits": 1,
-    "users": [
-      "JK UMK"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 302,
-    "links": 172,
-    "oldid": 77098256,
-    "revid": 79850163
-  },
-  {
     "title": "Anima i animus",
     "oldest": "2026-05-26T12:05:46Z",
     "edits": 2,
@@ -98,93 +12,6 @@
     "links": 16,
     "oldid": 73151283,
     "revid": 79850354
-  },
-  {
-    "title": "Wikipedia w języku białoruskim (taraszkiewicy)",
-    "oldest": "2026-05-26T13:33:26Z",
-    "edits": 2,
-    "users": [
-      "Banana22100"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": 728,
-    "links": 92,
-    "oldid": 78887566,
-    "revid": 79858970
-  },
-  {
-    "title": "Narcopolo",
-    "oldest": "2026-05-26T15:00:04Z",
-    "edits": 2,
-    "users": [
-      "Janek Baleron"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": -44,
-    "links": 5,
-    "oldid": 75892556,
-    "revid": 79851981
-  },
-  {
-    "title": "Artur Dela",
-    "oldest": "2026-05-26T15:32:07Z",
-    "edits": 3,
-    "users": [
-      "25kosztelka"
-    ],
-    "diff": 14,
-    "diff_html": "",
-    "byte_diff": 815,
-    "links": 1,
-    "oldid": 79417590,
-    "revid": 80718865
-  },
-  {
-    "title": "Folia Morphologica",
-    "oldest": "2026-05-26T16:22:17Z",
-    "edits": 1,
-    "users": [
-      "~2026-31356-50"
-    ],
-    "diff": 33,
-    "diff_html": "",
-    "byte_diff": 43,
-    "links": 5,
-    "oldid": 65110484,
-    "revid": 79852255
-  },
-  {
-    "title": "Nowowołyńsk",
-    "oldest": "2026-05-26T17:00:14Z",
-    "edits": 2,
-    "users": [
-      "VitaliyEUR"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 285,
-    "links": 60,
-    "oldid": 77489577,
-    "revid": 79852421
-  },
-  {
-    "title": "Status prawny związków osób tej samej płci w Europie",
-    "oldest": "2026-05-26T18:55:03Z",
-    "edits": 4,
-    "users": [
-      "Ba7200",
-      "Bartek1234678",
-      "NiktWażny",
-      "~2026-60075-60"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": 4495,
-    "links": 5,
-    "oldid": 79518088,
-    "revid": 81217092
   },
   {
     "title": "BP Tour",
@@ -2150,48 +1977,6 @@
     "revid": 79938971
   },
   {
-    "title": "Brilliance BS2",
-    "oldest": "2026-06-05T18:17:15Z",
-    "edits": 1,
-    "users": [
-      "K2025"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 40,
-    "links": 4,
-    "oldid": 76362274,
-    "revid": 79939015
-  },
-  {
-    "title": "Jurij Iwanow (morderca)",
-    "oldest": "2026-06-05T18:41:25Z",
-    "edits": 1,
-    "users": [
-      "Kacperski04"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -41,
-    "links": 2,
-    "oldid": 79834451,
-    "revid": 79939166
-  },
-  {
-    "title": "Zwartberg",
-    "oldest": "2026-06-05T18:53:21Z",
-    "edits": 2,
-    "users": [
-      "Sknerus MacKwacz"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 627,
-    "links": 4,
-    "oldid": 73826400,
-    "revid": 79939234
-  },
-  {
     "title": "Martin Smolinski",
     "oldest": "2026-06-05T20:42:12Z",
     "edits": 2,
@@ -2205,21 +1990,6 @@
     "links": 268,
     "oldid": 79871790,
     "revid": 79942160
-  },
-  {
-    "title": "Lech Bafia",
-    "oldest": "2026-02-04T14:21:57Z",
-    "edits": 2,
-    "users": [
-      "Katisago",
-      "~2026-33532-17"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 805,
-    "links": 15,
-    "oldid": 78984886,
-    "revid": 79939906
   },
   {
     "title": "Czesław Michałowski",
@@ -2250,106 +2020,6 @@
     "links": 1,
     "oldid": 59231829,
     "revid": 79940209
-  },
-  {
-    "title": "Linda (struga)",
-    "oldest": "2026-06-05T22:41:25Z",
-    "edits": 2,
-    "users": [
-      "Maczolmat"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 185,
-    "links": 5,
-    "oldid": 78614812,
-    "revid": 79940240
-  },
-  {
-    "title": "Port lotniczy Yogyakarta-Adisucipto",
-    "oldest": "2026-06-06T03:07:21Z",
-    "edits": 3,
-    "users": [
-      "CommonsDelinker",
-      "Vanguard Man"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 109,
-    "links": 7,
-    "oldid": 65186972,
-    "revid": 81200770
-  },
-  {
-    "title": "Eyehategod",
-    "oldest": "2026-06-06T08:15:13Z",
-    "edits": 1,
-    "users": [
-      "~2026-33497-53"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 62,
-    "links": 10,
-    "oldid": 77666292,
-    "revid": 79941238
-  },
-  {
-    "title": "Samuel Mohylewer",
-    "oldest": "2026-06-06T08:45:02Z",
-    "edits": 2,
-    "users": [
-      "Andrzei111",
-      "K.shytal"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 107,
-    "links": 91,
-    "oldid": 79112677,
-    "revid": 81106394
-  },
-  {
-    "title": "Men I Trust",
-    "oldest": "2026-06-06T08:55:54Z",
-    "edits": 1,
-    "users": [
-      "~2026-33296-41"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": 64,
-    "links": 1,
-    "oldid": 79792736,
-    "revid": 79941380
-  },
-  {
-    "title": "Reforma walutowa Władysława Grabskiego",
-    "oldest": "2026-06-06T11:43:15Z",
-    "edits": 2,
-    "users": [
-      "Dwunastaplaneta"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 26,
-    "links": 60,
-    "oldid": 78116338,
-    "revid": 79974440
-  },
-  {
-    "title": "Joanna Orzeszkowska",
-    "oldest": "2026-06-06T11:55:19Z",
-    "edits": 1,
-    "users": [
-      "~2026-29380-13"
-    ],
-    "diff": 14,
-    "diff_html": "",
-    "byte_diff": 14,
-    "links": 43,
-    "oldid": 71410026,
-    "revid": 79942053
   },
   {
     "title": "III liga polska w piłce nożnej (grupa III)",
@@ -2409,34 +2079,6 @@
     "links": 21,
     "oldid": 79765965,
     "revid": 80042831
-  },
-  {
-    "title": "Darkthrone",
-    "oldest": "2026-06-06T14:43:24Z",
-    "edits": 1,
-    "users": [
-      "~2026-29267-06"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -15,
-    "links": 128,
-    "oldid": 78071376,
-    "revid": 79942657
-  },
-  {
-    "title": "Paweł Janeczek",
-    "oldest": "2026-06-06T16:08:03Z",
-    "edits": 1,
-    "users": [
-      "~2026-33531-37"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 508,
-    "links": 10,
-    "oldid": 78334838,
-    "revid": 79942923
   },
   {
     "title": "Język kurdyjski",
@@ -44465,21 +44107,6 @@
     "revid": 81178461
   },
   {
-    "title": "Reprezentacja Łotwy w piłce nożnej mężczyzn",
-    "oldest": "2026-07-28T23:41:34Z",
-    "edits": 4,
-    "users": [
-      "Arek1632",
-      "~2026-42039-69"
-    ],
-    "diff": 101,
-    "diff_html": "",
-    "byte_diff": 1859,
-    "links": 942,
-    "oldid": 80224692,
-    "revid": 81354191
-  },
-  {
     "title": "Nathalie Thill",
     "oldest": "2026-07-29T00:44:59Z",
     "edits": 1,
@@ -76799,23 +76426,6 @@
     "links": 40,
     "oldid": 79815556,
     "revid": 80600686
-  },
-  {
-    "title": "Matka Boża z Akita",
-    "oldest": "2026-08-31T12:28:40Z",
-    "edits": 7,
-    "users": [
-      "FoolforJesus",
-      "Yann Lukas",
-      "~2026-47257-63",
-      "~2026-48110-81"
-    ],
-    "diff": 203,
-    "diff_html": "",
-    "byte_diff": 20684,
-    "links": 5,
-    "oldid": 76360769,
-    "revid": 81143971
   },
   {
     "title": "Waszeta",
@@ -174845,20 +174455,6 @@
     "revid": 81241838
   },
   {
-    "title": "Antoni Gralak",
-    "oldest": "2026-11-16T14:01:05Z",
-    "edits": 1,
-    "users": [
-      "~2026-60722-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 54,
-    "links": 102,
-    "oldid": 80909144,
-    "revid": 81238849
-  },
-  {
     "title": "Antoni Stawarz",
     "oldest": "2026-11-16T14:02:15Z",
     "edits": 1,
@@ -215541,21 +215137,6 @@
     "links": 438,
     "oldid": 81223253,
     "revid": 81437576
-  },
-  {
-    "title": "Henryk Gulbinowicz",
-    "oldest": "2026-12-04T13:03:05Z",
-    "edits": 2,
-    "users": [
-      "MastiBot",
-      "~2026-63425-06"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": -79,
-    "links": 552,
-    "oldid": 81356905,
-    "revid": 81440958
   },
   {
     "title": "Bokser roku według czasopisma The Ring",
