@@ -1,197 +1,5 @@
 [
   {
-    "title": "Anima i animus",
-    "oldest": "2026-05-26T12:05:46Z",
-    "edits": 2,
-    "users": [
-      "JK UMK"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 442,
-    "links": 16,
-    "oldid": 73151283,
-    "revid": 79850354
-  },
-  {
-    "title": "BP Tour",
-    "oldest": "2026-05-26T19:23:37Z",
-    "edits": 6,
-    "users": [
-      "~2026-31496-01",
-      "~2026-45731-91"
-    ],
-    "diff": 70,
-    "diff_html": "",
-    "byte_diff": 581,
-    "links": 36,
-    "oldid": 78738294,
-    "revid": 80489046
-  },
-  {
-    "title": "Adam Łożyński",
-    "oldest": "2026-05-26T21:42:23Z",
-    "edits": 3,
-    "users": [
-      "~2026-31313-10"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 2401,
-    "links": 2,
-    "oldid": 79311426,
-    "revid": 80306463
-  },
-  {
-    "title": "Wspólnota Buddyjska Triratna",
-    "oldest": "2026-05-27T07:44:38Z",
-    "edits": 2,
-    "users": [
-      "Umysł Poprzedza Zjawiska"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": 2593,
-    "links": 11,
-    "oldid": 79574949,
-    "revid": 79855052
-  },
-  {
-    "title": "Castle Party",
-    "oldest": "2026-05-27T10:39:09Z",
-    "edits": 7,
-    "users": [
-      "Andrzei111",
-      "Milet72"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": 4741,
-    "links": 96,
-    "oldid": 76083521,
-    "revid": 81012390
-  },
-  {
-    "title": "Paweł Kowalewski",
-    "oldest": "2026-05-27T12:28:45Z",
-    "edits": 3,
-    "users": [
-      "MastiBot",
-      "Ojdobrzejuz",
-      "~2026-31699-42"
-    ],
-    "diff": 13,
-    "diff_html": "",
-    "byte_diff": 1047,
-    "links": 10,
-    "oldid": 79347700,
-    "revid": 81441723
-  },
-  {
-    "title": "Kazimierz Ruciński",
-    "oldest": "2026-05-27T12:32:27Z",
-    "edits": 1,
-    "users": [
-      "Karwas27"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 1595,
-    "links": 25,
-    "oldid": 75128871,
-    "revid": 79856195
-  },
-  {
-    "title": "Bitwa pod Jedlińskiem",
-    "oldest": "2026-05-27T12:52:51Z",
-    "edits": 1,
-    "users": [
-      "~2026-31727-73"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 3462,
-    "links": 117,
-    "oldid": 67016227,
-    "revid": 79856297
-  },
-  {
-    "title": "Marsz alergiczny",
-    "oldest": "2026-05-27T13:35:55Z",
-    "edits": 1,
-    "users": [
-      "MirkaWaj"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 512,
-    "links": 2,
-    "oldid": 79856043,
-    "revid": 79856504
-  },
-  {
-    "title": "Mącznik młynarek",
-    "oldest": "2026-05-27T13:43:36Z",
-    "edits": 4,
-    "users": [
-      "Carabus",
-      "MirkaWaj",
-      "WTM",
-      "~2026-61744-84"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 1523,
-    "links": 45,
-    "oldid": 77316488,
-    "revid": 81352946
-  },
-  {
-    "title": "Pałac Wilhelma Lürkensa w Łodzi",
-    "oldest": "2026-05-27T14:21:29Z",
-    "edits": 1,
-    "users": [
-      "~2026-26533-96"
-    ],
-    "diff": 15,
-    "diff_html": "",
-    "byte_diff": 265,
-    "links": 7,
-    "oldid": 78967513,
-    "revid": 79856743
-  },
-  {
-    "title": "Vaidutis Laurėnas",
-    "oldest": "2026-05-27T15:14:18Z",
-    "edits": 4,
-    "users": [
-      "EmptyBot",
-      "~2026-31638-07",
-      "~2026-32023-76"
-    ],
-    "diff": 37,
-    "diff_html": "",
-    "byte_diff": 6142,
-    "links": 3,
-    "oldid": 78306788,
-    "revid": 79964859
-  },
-  {
-    "title": "Podegrodzie (gmina)",
-    "oldest": "2026-05-27T15:31:42Z",
-    "edits": 3,
-    "users": [
-      "Pacynka malarza",
-      "~2026-26351-41"
-    ],
-    "diff": 25,
-    "diff_html": "",
-    "byte_diff": 149,
-    "links": 188,
-    "oldid": 78193702,
-    "revid": 79861356
-  },
-  {
     "title": "RON Radom",
     "oldest": "2026-05-27T15:41:19Z",
     "edits": 1,
@@ -237,20 +45,6 @@
     "revid": 81216147
   },
   {
-    "title": "Mirosław Szewczyk",
-    "oldest": "2026-05-27T16:59:49Z",
-    "edits": 1,
-    "users": [
-      "XnX1234"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 327,
-    "links": 17,
-    "oldid": 72156315,
-    "revid": 79857457
-  },
-  {
     "title": "Słotwiny Arena Ski & Bike w Krynicy-Zdroju",
     "oldest": "2026-05-28T07:56:05Z",
     "edits": 5,
@@ -277,106 +71,6 @@
     "links": 31,
     "oldid": 78209853,
     "revid": 79864051
-  },
-  {
-    "title": "Wiktoria Iljin",
-    "oldest": "2026-05-28T14:21:06Z",
-    "edits": 4,
-    "users": [
-      "Digger.sniff"
-    ],
-    "diff": 26,
-    "diff_html": "",
-    "byte_diff": 2911,
-    "links": 2,
-    "oldid": 78163965,
-    "revid": 79869427
-  },
-  {
-    "title": "Punkt apteczny",
-    "oldest": "2026-05-28T15:13:46Z",
-    "edits": 2,
-    "users": [
-      "MalarzBOT",
-      "~2026-31830-54"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": 45,
-    "links": 9,
-    "oldid": 65066548,
-    "revid": 79894629
-  },
-  {
-    "title": "Wydział Inżynierii Środowiska Politechniki Wrocławskiej",
-    "oldest": "2026-05-28T15:47:07Z",
-    "edits": 2,
-    "users": [
-      "EmptyBot",
-      "~2026-31832-04"
-    ],
-    "diff": 45,
-    "diff_html": "",
-    "byte_diff": 1487,
-    "links": 30,
-    "oldid": 77852951,
-    "revid": 80218517
-  },
-  {
-    "title": "Kuniów",
-    "oldest": "2026-05-28T18:07:17Z",
-    "edits": 1,
-    "users": [
-      "~2026-32028-95"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -19,
-    "links": 75,
-    "oldid": 79308038,
-    "revid": 79865724
-  },
-  {
-    "title": "Great Western Railway (2015)",
-    "oldest": "2026-05-28T19:14:42Z",
-    "edits": 1,
-    "users": [
-      "Kubsamboll"
-    ],
-    "diff": 27,
-    "diff_html": "",
-    "byte_diff": 2585,
-    "links": 139,
-    "oldid": 79259740,
-    "revid": 79866094
-  },
-  {
-    "title": "Chmielnik (województwo świętokrzyskie)",
-    "oldest": "2026-05-28T20:59:19Z",
-    "edits": 1,
-    "users": [
-      "~2026-31873-24"
-    ],
-    "diff": 8,
-    "diff_html": "",
-    "byte_diff": -419,
-    "links": 422,
-    "oldid": 79510609,
-    "revid": 79866562
-  },
-  {
-    "title": "Lukas Graham",
-    "oldest": "2026-05-29T01:24:54Z",
-    "edits": 4,
-    "users": [
-      "Jibblesnark86"
-    ],
-    "diff": 270,
-    "diff_html": "",
-    "byte_diff": 7865,
-    "links": 17,
-    "oldid": 78472164,
-    "revid": 80840870
   },
   {
     "title": "Rzeki Europy",
@@ -1358,20 +1052,6 @@
     "revid": 79937658
   },
   {
-    "title": "Budynek Towarzystwa Gimnastycznego „Sokół” w Krakowie",
-    "oldest": "2026-06-05T15:09:36Z",
-    "edits": 1,
-    "users": [
-      "442do"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 154,
-    "links": 9,
-    "oldid": 79264884,
-    "revid": 79937886
-  },
-  {
     "title": "Jeremi Wiśniowiecki",
     "oldest": "2026-06-05T15:19:13Z",
     "edits": 9,
@@ -1436,21 +1116,6 @@
     "links": 83,
     "oldid": 78701305,
     "revid": 81237130
-  },
-  {
-    "title": "Łysonżi",
-    "oldest": "2026-06-05T16:38:44Z",
-    "edits": 2,
-    "users": [
-      "Berceuse57",
-      "Dżony2026"
-    ],
-    "diff": 44,
-    "diff_html": "",
-    "byte_diff": 2270,
-    "links": 10,
-    "oldid": 79917880,
-    "revid": 81083532
   },
   {
     "title": "Adolf Rudnicki",
@@ -1541,21 +1206,6 @@
     "revid": 80172375
   },
   {
-    "title": "Zielińscy",
-    "oldest": "2020-03-29T07:40:24Z",
-    "edits": 3,
-    "users": [
-      "NamEtsi",
-      "PawełMM"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 57,
-    "links": 1,
-    "oldid": 59231829,
-    "revid": 79940209
-  },
-  {
     "title": "III liga polska w piłce nożnej (grupa III)",
     "oldest": "2026-06-06T12:22:44Z",
     "edits": 3,
@@ -1584,21 +1234,6 @@
     "links": 35,
     "oldid": 78129350,
     "revid": 81423386
-  },
-  {
-    "title": "William Faulkner",
-    "oldest": "2026-06-06T13:49:48Z",
-    "edits": 4,
-    "users": [
-      "Pietia",
-      "Rumcajschr"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 287,
-    "links": 272,
-    "oldid": 79485843,
-    "revid": 81119655
   },
   {
     "title": "Język kurdyjski",
@@ -1722,21 +1357,6 @@
     "revid": 80740360
   },
   {
-    "title": "Sarbia (powiat czarnkowsko-trzcianecki)",
-    "oldest": "2026-06-07T15:24:28Z",
-    "edits": 2,
-    "users": [
-      "Gabriel r3mviu",
-      "~2026-33710-46"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 538,
-    "links": 53,
-    "oldid": 79255025,
-    "revid": 81051244
-  },
-  {
     "title": "Heroinizm",
     "oldest": "2026-06-07T16:15:32Z",
     "edits": 2,
@@ -1793,20 +1413,6 @@
     "links": 58,
     "oldid": 78353586,
     "revid": 81208765
-  },
-  {
-    "title": "Język lingala",
-    "oldest": "2026-06-07T22:33:36Z",
-    "edits": 1,
-    "users": [
-      "~2026-33749-91"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 3,
-    "links": 208,
-    "oldid": 68284477,
-    "revid": 79949827
   },
   {
     "title": "Kościół św. Stanisława w Żytowiecku",
@@ -1936,90 +1542,6 @@
     "revid": 81425866
   },
   {
-    "title": "Emilia Walczak",
-    "oldest": "2026-06-08T09:17:35Z",
-    "edits": 1,
-    "users": [
-      "~2026-33867-56"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 281,
-    "links": 4,
-    "oldid": 79477098,
-    "revid": 79952180
-  },
-  {
-    "title": "Aleksandra Fijał",
-    "oldest": "2026-06-08T09:37:16Z",
-    "edits": 1,
-    "users": [
-      "Włodzimierz Taboryski"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 304,
-    "links": 2,
-    "oldid": 76775077,
-    "revid": 79952341
-  },
-  {
-    "title": "MPTech",
-    "oldest": "2026-06-08T09:47:12Z",
-    "edits": 1,
-    "users": [
-      "~2026-33951-38"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 0,
-    "links": 2,
-    "oldid": 77441118,
-    "revid": 79952403
-  },
-  {
-    "title": "Karol Śliwowski",
-    "oldest": "2026-06-08T10:35:26Z",
-    "edits": 1,
-    "users": [
-      "~2026-33758-50"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 33,
-    "links": 7,
-    "oldid": 79841472,
-    "revid": 79952614
-  },
-  {
-    "title": "Bezwola (przystanek kolejowy)",
-    "oldest": "2026-06-08T11:00:51Z",
-    "edits": 1,
-    "users": [
-      "Cukrzyk2000"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": -302,
-    "links": 10,
-    "oldid": 78888354,
-    "revid": 79952752
-  },
-  {
-    "title": "Nabój 12,7 × 99 mm NATO",
-    "oldest": "2026-06-08T12:20:01Z",
-    "edits": 1,
-    "users": [
-      "NotNiko13"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 108,
-    "links": 60,
-    "oldid": 77218947,
-    "revid": 79953036
-  },
-  {
     "title": "Kalina (województwo śląskie)",
     "oldest": "2026-06-08T14:29:22Z",
     "edits": 2,
@@ -2051,64 +1573,6 @@
     "revid": 80678692
   },
   {
-    "title": "Ulica Oleandry w Krakowie",
-    "oldest": "2026-06-08T15:19:51Z",
-    "edits": 1,
-    "users": [
-      "~2026-33849-62"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 0,
-    "links": 49,
-    "oldid": 79890073,
-    "revid": 79953725
-  },
-  {
-    "title": "Piotr Dmochowski-Lipski",
-    "oldest": "2026-06-08T15:38:46Z",
-    "edits": 2,
-    "users": [
-      "MalarzBOT",
-      "~2026-33836-63"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 14,
-    "links": 10,
-    "oldid": 79457032,
-    "revid": 80397531
-  },
-  {
-    "title": "Zbigniew Rogowski",
-    "oldest": "2026-06-08T16:02:53Z",
-    "edits": 1,
-    "users": [
-      "Piobarx"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 361,
-    "links": 16,
-    "oldid": 79542338,
-    "revid": 79953911
-  },
-  {
-    "title": "Fundacja Przestrzeń Kobiet",
-    "oldest": "2026-06-08T16:09:46Z",
-    "edits": 2,
-    "users": [
-      "Peter12333",
-      "~2026-33933-79"
-    ],
-    "diff": 28,
-    "diff_html": "",
-    "byte_diff": 341,
-    "links": 2,
-    "oldid": 78211516,
-    "revid": 80045851
-  },
-  {
     "title": "Jarosław Porazinski",
     "oldest": "2026-06-08T16:30:26Z",
     "edits": 2,
@@ -2121,21 +1585,6 @@
     "links": 12,
     "oldid": 79045060,
     "revid": 80085115
-  },
-  {
-    "title": "Historia Ostrowa Wielkopolskiego",
-    "oldest": "2026-06-08T17:05:13Z",
-    "edits": 2,
-    "users": [
-      "Mała Wikipedystka",
-      "~2026-30481-62"
-    ],
-    "diff": 69,
-    "diff_html": "",
-    "byte_diff": -48,
-    "links": 9,
-    "oldid": 79492178,
-    "revid": 81335517
   },
   {
     "title": "PT-94",
@@ -2152,21 +1601,6 @@
     "links": 172,
     "oldid": 76956802,
     "revid": 80354135
-  },
-  {
-    "title": "Sokół Ostróda",
-    "oldest": "2026-06-08T17:41:40Z",
-    "edits": 2,
-    "users": [
-      "~2026-34024-88",
-      "~2026-43326-01"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 186,
-    "links": 232,
-    "oldid": 79899843,
-    "revid": 80359543
   },
   {
     "title": "Piasek (wyspa)",
@@ -2198,36 +1632,6 @@
     "revid": 80837409
   },
   {
-    "title": "Lewart Lubartów",
-    "oldest": "2026-06-08T18:32:55Z",
-    "edits": 1,
-    "users": [
-      "~2026-33933-14"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 58,
-    "links": 87,
-    "oldid": 77375263,
-    "revid": 79954751
-  },
-  {
-    "title": "Bartłomiej Paszylk",
-    "oldest": "2026-06-08T19:57:13Z",
-    "edits": 3,
-    "users": [
-      "Userski",
-      "~2026-33974-22",
-      "~2026-59914-07"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 77,
-    "links": 1,
-    "oldid": 78043988,
-    "revid": 81197962
-  },
-  {
     "title": "Pogodno (zajezdnia tramwajowa)",
     "oldest": "2026-06-08T20:18:26Z",
     "edits": 3,
@@ -2242,64 +1646,6 @@
     "revid": 81083282
   },
   {
-    "title": "Muzeum w Brodnicy",
-    "oldest": "2026-06-08T20:41:03Z",
-    "edits": 1,
-    "users": [
-      "~2026-33738-61"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 207,
-    "links": 10,
-    "oldid": 77356675,
-    "revid": 79955549
-  },
-  {
-    "title": "Łowca (film 1986)",
-    "oldest": "2026-06-08T21:11:33Z",
-    "edits": 2,
-    "users": [
-      "ImHarmless",
-      "~2026-57351-49"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": -98,
-    "links": 39,
-    "oldid": 78229596,
-    "revid": 81139623
-  },
-  {
-    "title": "Vito Genovese",
-    "oldest": "2026-06-08T21:22:16Z",
-    "edits": 1,
-    "users": [
-      "~2026-33910-54"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 18,
-    "links": 38,
-    "oldid": 78169243,
-    "revid": 79955734
-  },
-  {
-    "title": "Witów (powiat tatrzański)",
-    "oldest": "2026-06-08T22:16:10Z",
-    "edits": 2,
-    "users": [
-      "MalarzBOT",
-      "~2026-33750-61"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": 157,
-    "links": 191,
-    "oldid": 79688222,
-    "revid": 80867049
-  },
-  {
     "title": "Gallipoli (miasto w Turcji)",
     "oldest": "2026-06-08T22:23:53Z",
     "edits": 1,
@@ -2312,52 +1658,6 @@
     "links": 40,
     "oldid": 66581660,
     "revid": 79955955
-  },
-  {
-    "title": "Strzelcy bramek dla reprezentacji Polski w piłce nożnej mężczyzn",
-    "oldest": "2026-06-08T22:54:59Z",
-    "edits": 5,
-    "users": [
-      "Carolito1995",
-      "~2026-33995-52",
-      "~2026-53089-87",
-      "~2026-53290-45"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 23,
-    "links": 213,
-    "oldid": 79761726,
-    "revid": 80884656
-  },
-  {
-    "title": "Pomorze Nadwiślańskie",
-    "oldest": "2026-06-08T23:01:12Z",
-    "edits": 2,
-    "users": [
-      "Domen von Wielkopolska"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 451,
-    "links": 137,
-    "oldid": 79930045,
-    "revid": 79956076
-  },
-  {
-    "title": "Despotat Epiru",
-    "oldest": "2026-06-08T23:13:32Z",
-    "edits": 3,
-    "users": [
-      "Blackamadeo",
-      "MalarzBOT"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 373,
-    "links": 220,
-    "oldid": 79673297,
-    "revid": 79959595
   },
   {
     "title": "Kebnekaise",
@@ -2375,21 +1675,6 @@
     "links": 13,
     "oldid": 73451099,
     "revid": 81000919
-  },
-  {
-    "title": "Warrington",
-    "oldest": "2026-06-09T05:22:41Z",
-    "edits": 2,
-    "users": [
-      "Bobiniu",
-      "~2026-51611-24"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 146,
-    "links": 111,
-    "oldid": 77944813,
-    "revid": 80816895
   },
   {
     "title": "Mistrzynie French Open w grze podwójnej",
@@ -2452,20 +1737,6 @@
     "links": 963,
     "oldid": 77499589,
     "revid": 79958790
-  },
-  {
-    "title": "Wykształcenie",
-    "oldest": "2026-06-09T09:40:11Z",
-    "edits": 1,
-    "users": [
-      "Tonhar"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 207,
-    "links": 112,
-    "oldid": 79897401,
-    "revid": 79958822
   },
   {
     "title": "Alexander Megos",
@@ -2568,20 +1839,6 @@
     "revid": 79959481
   },
   {
-    "title": "Polidaktylia",
-    "oldest": "2026-06-09T12:57:40Z",
-    "edits": 1,
-    "users": [
-      "~2026-34107-09"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 70,
-    "links": 45,
-    "oldid": 78810884,
-    "revid": 79959848
-  },
-  {
     "title": "Parafia Trójcy Świętej w Gorzowie Wielkopolskim",
     "oldest": "2026-06-09T13:00:07Z",
     "edits": 3,
@@ -2657,20 +1914,6 @@
     "links": 152,
     "oldid": 71249761,
     "revid": 80830874
-  },
-  {
-    "title": "Southburn",
-    "oldest": "2026-06-09T15:07:19Z",
-    "edits": 2,
-    "users": [
-      "Lantuszka"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 449,
-    "links": 0,
-    "oldid": 70156397,
-    "revid": 79960428
   },
   {
     "title": "Bornio da Sala",
@@ -2755,21 +1998,6 @@
     "revid": 81478614
   },
   {
-    "title": "Lay Low (singel Roksany Węgiel)",
-    "oldest": "2026-06-09T18:08:25Z",
-    "edits": 3,
-    "users": [
-      "MalarzBOT",
-      "Mikolaj 2012"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 256,
-    "links": 6,
-    "oldid": 77218806,
-    "revid": 79961615
-  },
-  {
     "title": "Samsung Galaxy S III",
     "oldest": "2026-06-09T18:32:47Z",
     "edits": 1,
@@ -2782,34 +2010,6 @@
     "links": 99,
     "oldid": 79933480,
     "revid": 79961478
-  },
-  {
-    "title": "Ireneusz Maciej Zmora",
-    "oldest": "2026-06-09T18:37:00Z",
-    "edits": 1,
-    "users": [
-      "~2026-34036-73"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 471,
-    "links": 11,
-    "oldid": 77858995,
-    "revid": 79961501
-  },
-  {
-    "title": "Tomasz Zarycki",
-    "oldest": "2026-06-09T19:07:44Z",
-    "edits": 1,
-    "users": [
-      "~2026-33979-05"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 355,
-    "links": 6,
-    "oldid": 77149483,
-    "revid": 79961657
   },
   {
     "title": "Miejskie Przedsiębiorstwo Komunikacyjne w Łomży",
@@ -2861,21 +2061,6 @@
     "revid": 79967124
   },
   {
-    "title": "Ulica prof. Michała Bobrzyńskiego w Krakowie",
-    "oldest": "2026-06-09T19:53:45Z",
-    "edits": 2,
-    "users": [
-      "KrzysiekR2",
-      "~2026-34089-62"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 312,
-    "links": 6,
-    "oldid": 76045940,
-    "revid": 80148102
-  },
-  {
     "title": "Dorota Gawron",
     "oldest": "2026-06-09T20:50:42Z",
     "edits": 5,
@@ -2890,34 +2075,6 @@
     "links": 7,
     "oldid": 78845249,
     "revid": 81440793
-  },
-  {
-    "title": "Bitwa pod Termopilami (191 p.n.e.)",
-    "oldest": "2026-06-09T21:14:17Z",
-    "edits": 1,
-    "users": [
-      "~2026-34206-63"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -11,
-    "links": 16,
-    "oldid": 76274454,
-    "revid": 79962319
-  },
-  {
-    "title": "Akcent 1",
-    "oldest": "2026-06-09T21:17:03Z",
-    "edits": 1,
-    "users": [
-      "~2026-34040-20"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": 209,
-    "links": 3,
-    "oldid": 78286568,
-    "revid": 79962338
   },
   {
     "title": "Rezerwat przyrody Bukowa Góra (województwo śląskie)",
@@ -2993,20 +2150,6 @@
     "revid": 79962534
   },
   {
-    "title": "Alpine Valley Music Theatre",
-    "oldest": "2026-06-09T22:57:40Z",
-    "edits": 1,
-    "users": [
-      "Michael Kmita"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 37,
-    "oldid": 78649604,
-    "revid": 79962625
-  },
-  {
     "title": "Wrzosowa",
     "oldest": "2026-06-09T23:02:32Z",
     "edits": 1,
@@ -3061,20 +2204,6 @@
     "links": 64,
     "oldid": 77474309,
     "revid": 79962755
-  },
-  {
-    "title": "Duchesse de Bourgogne",
-    "oldest": "2026-06-10T02:16:05Z",
-    "edits": 1,
-    "users": [
-      "~2026-33799-06"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -52,
-    "links": 1,
-    "oldid": 79299494,
-    "revid": 79962809
   },
   {
     "title": "Henry Lee Lucas",
@@ -40717,20 +39846,6 @@
     "links": 7,
     "oldid": 78103487,
     "revid": 80671583
-  },
-  {
-    "title": "I wojna peloponeska",
-    "oldest": "2026-07-26T18:57:49Z",
-    "edits": 1,
-    "users": [
-      "~2026-41665-11"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": 85,
-    "links": 27,
-    "oldid": 77663702,
-    "revid": 80272104
   },
   {
     "title": "Genetyka kliniczna",
@@ -91846,20 +90961,6 @@
     "revid": 80873350
   },
   {
-    "title": "T’way Air",
-    "oldest": "2026-09-14T18:42:28Z",
-    "edits": 1,
-    "users": [
-      "~2026-49791-10"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 2,
-    "links": 49,
-    "oldid": 79609774,
-    "revid": 80728044
-  },
-  {
     "title": "Międzynarodowy System Sędziowania ISU",
     "oldest": "2026-09-14T19:18:55Z",
     "edits": 1,
@@ -111741,20 +110842,6 @@
     "revid": 80896903
   },
   {
-    "title": "Port lotniczy Wiedeń-Schwechat",
-    "oldest": "2026-10-04T17:56:41Z",
-    "edits": 9,
-    "users": [
-      "Yamnik"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": -179,
-    "links": 279,
-    "oldid": 78981503,
-    "revid": 80896957
-  },
-  {
     "title": "Hyun Bin",
     "oldest": "2026-10-04T17:58:11Z",
     "edits": 1,
@@ -113798,20 +112885,6 @@
     "links": 70,
     "oldid": 79996296,
     "revid": 80912619
-  },
-  {
-    "title": "Nagroda Literacka im. Kornela Makuszyńskiego",
-    "oldest": "2026-10-06T12:25:53Z",
-    "edits": 1,
-    "users": [
-      "MFP87"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 310,
-    "links": 85,
-    "oldid": 80904045,
-    "revid": 80912700
   },
   {
     "title": "Hwang Sun-hong",
@@ -131415,20 +130488,6 @@
     "revid": 81032880
   },
   {
-    "title": "Klatka bezpieczeństwa",
-    "oldest": "2026-10-22T17:55:03Z",
-    "edits": 1,
-    "users": [
-      "La197"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 32,
-    "links": 24,
-    "oldid": 80699480,
-    "revid": 81032973
-  },
-  {
     "title": "Traktat w Verdun",
     "oldest": "2026-10-22T18:01:03Z",
     "edits": 6,
@@ -131445,20 +130504,6 @@
     "links": 215,
     "oldid": 77502550,
     "revid": 81169453
-  },
-  {
-    "title": "Orfeusz",
-    "oldest": "2026-10-22T18:02:01Z",
-    "edits": 1,
-    "users": [
-      "~2026-56557-64"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 70,
-    "links": 160,
-    "oldid": 79171273,
-    "revid": 81033016
   },
   {
     "title": "Światowa Rada Kościołów",
@@ -144736,34 +143781,6 @@
     "revid": 81088673
   },
   {
-    "title": "Parafia św. Apostołów Szymona i Judy Tadeusza w Raszczycach",
-    "oldest": "2026-10-30T17:49:10Z",
-    "edits": 1,
-    "users": [
-      "Balmina"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 10,
-    "links": 13,
-    "oldid": 72171221,
-    "revid": 81088676
-  },
-  {
-    "title": "Nová Role (stacja kolejowa)",
-    "oldest": "2026-10-30T17:50:35Z",
-    "edits": 1,
-    "users": [
-      "La197"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 2,
-    "links": 4,
-    "oldid": 80667197,
-    "revid": 81088689
-  },
-  {
     "title": "Comet Lake",
     "oldest": "2026-10-30T17:54:36Z",
     "edits": 1,
@@ -150694,20 +149711,6 @@
     "revid": 81133120
   },
   {
-    "title": "1. SK Prostějov",
-    "oldest": "2026-11-05T10:06:52Z",
-    "edits": 1,
-    "users": [
-      "La197"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 90,
-    "links": 61,
-    "oldid": 73181765,
-    "revid": 81131874
-  },
-  {
     "title": "Premierzy Polski",
     "oldest": "2026-11-05T10:36:30Z",
     "edits": 1,
@@ -150862,20 +149865,6 @@
     "links": 7,
     "oldid": 79929105,
     "revid": 81132821
-  },
-  {
-    "title": ".za",
-    "oldest": "2026-11-05T12:28:30Z",
-    "edits": 1,
-    "users": [
-      "La197"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 92,
-    "links": 268,
-    "oldid": 81054066,
-    "revid": 81132878
   },
   {
     "title": "Nokia 6230i",
@@ -151144,20 +150133,6 @@
     "links": 8,
     "oldid": 78742898,
     "revid": 81133501
-  },
-  {
-    "title": "Feniks",
-    "oldest": "2026-11-05T14:22:13Z",
-    "edits": 1,
-    "users": [
-      "Superkwęk"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 347,
-    "links": 121,
-    "oldid": 77314981,
-    "revid": 81133549
   },
   {
     "title": "Ekstraklasa (przedsiębiorstwo)",
@@ -201464,20 +200439,6 @@
     "revid": 81386924
   },
   {
-    "title": "Sedewakantyzm",
-    "oldest": "2026-11-27T21:16:29Z",
-    "edits": 2,
-    "users": [
-      "~2026-57629-63"
-    ],
-    "diff": 10,
-    "diff_html": "",
-    "byte_diff": 733,
-    "links": 130,
-    "oldid": 81386921,
-    "revid": 81386959
-  },
-  {
     "title": "Wincenty Ściegienny",
     "oldest": "2026-11-27T21:25:21Z",
     "edits": 1,
@@ -207806,20 +206767,6 @@
     "revid": 81415131
   },
   {
-    "title": "Facebook",
-    "oldest": "2026-12-01T12:33:54Z",
-    "edits": 1,
-    "users": [
-      "La197"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 165,
-    "links": 1975,
-    "oldid": 80302410,
-    "revid": 81415208
-  },
-  {
     "title": "Nadchodzi lato",
     "oldest": "2026-12-01T12:37:58Z",
     "edits": 1,
@@ -209617,20 +208564,6 @@
     "revid": 81421808
   },
   {
-    "title": "Samsung Galaxy Mini",
-    "oldest": "2026-12-02T10:11:45Z",
-    "edits": 1,
-    "users": [
-      "La197"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -88,
-    "links": 93,
-    "oldid": 71250609,
-    "revid": 81421831
-  },
-  {
     "title": "Wiera Słucka",
     "oldest": "2026-12-02T10:12:44Z",
     "edits": 1,
@@ -211047,20 +209980,6 @@
     "links": 238,
     "oldid": 81244646,
     "revid": 81427691
-  },
-  {
-    "title": "Łódzkie Zakłady Radiowe Fonica",
-    "oldest": "2026-12-03T06:20:43Z",
-    "edits": 1,
-    "users": [
-      "~2026-63199-65"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 16,
-    "links": 68,
-    "oldid": 74233525,
-    "revid": 81427711
   },
   {
     "title": "Ulica Nakielska w Bydgoszczy",
@@ -216274,20 +215193,6 @@
     "revid": 81447391
   },
   {
-    "title": "1917",
-    "oldest": "2026-12-06T13:23:19Z",
-    "edits": 1,
-    "users": [
-      "MalarzBOT"
-    ],
-    "diff": 19,
-    "diff_html": "",
-    "byte_diff": -43,
-    "links": 4056,
-    "oldid": 81447416,
-    "revid": 81453471
-  },
-  {
     "title": "National Basketball Association",
     "oldest": "2026-12-05T18:02:40Z",
     "edits": 1,
@@ -220566,34 +219471,6 @@
     "revid": 81470965
   },
   {
-    "title": "Izba Deputowanych (Luksemburg)",
-    "oldest": "2026-12-08T16:24:55Z",
-    "edits": 1,
-    "users": [
-      "La197"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 1,
-    "links": 203,
-    "oldid": 78849809,
-    "revid": 81470981
-  },
-  {
-    "title": "Józef Blass",
-    "oldest": "2026-12-08T16:32:32Z",
-    "edits": 1,
-    "users": [
-      "La197"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -1,
-    "links": 3,
-    "oldid": 79449185,
-    "revid": 81471010
-  },
-  {
     "title": "Oscar Wilde",
     "oldest": "2026-12-08T16:34:48Z",
     "edits": 1,
@@ -220718,21 +219595,6 @@
     "links": 54,
     "oldid": 81162817,
     "revid": 81471261
-  },
-  {
-    "title": "Polski Czerwony Krzyż",
-    "oldest": "2026-12-08T17:24:40Z",
-    "edits": 2,
-    "users": [
-      "MalarzBOT",
-      "Wujaszek Sknerus"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 26,
-    "links": 1335,
-    "oldid": 81382934,
-    "revid": 81471520
   },
   {
     "title": "Bitwa o Czarnobyl (2022)",
@@ -223454,20 +222316,6 @@
     "revid": 81476308
   },
   {
-    "title": "B36 Tórshavn",
-    "oldest": "2026-12-09T14:13:33Z",
-    "edits": 1,
-    "users": [
-      "La197"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 46,
-    "links": 423,
-    "oldid": 79866312,
-    "revid": 81476316
-  },
-  {
     "title": "Port lotniczy Agra",
     "oldest": "2026-12-09T14:15:43Z",
     "edits": 1,
@@ -224243,20 +223091,6 @@
     "links": 187,
     "oldid": 79116577,
     "revid": 81478155
-  },
-  {
-    "title": "Port lotniczy Daniel Z. Romualdez",
-    "oldest": "2026-12-09T19:13:36Z",
-    "edits": 1,
-    "users": [
-      "La197"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 397,
-    "links": 4,
-    "oldid": 76133099,
-    "revid": 81478103
   },
   {
     "title": "Port lotniczy Pekin-Daxing",
@@ -226101,20 +224935,6 @@
     "links": 8,
     "oldid": 80434753,
     "revid": 81484480
-  },
-  {
-    "title": "Eduskunta",
-    "oldest": "2026-12-10T18:41:17Z",
-    "edits": 1,
-    "users": [
-      "Amherst99"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 0,
-    "links": 412,
-    "oldid": 81434434,
-    "revid": 81484479
   },
   {
     "title": "Danuta Liszewska-Pfejfer",
