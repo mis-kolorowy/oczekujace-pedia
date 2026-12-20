@@ -746,20 +746,6 @@
     "revid": 81015799
   },
   {
-    "title": "Archeion",
-    "oldest": "2026-06-04T05:32:47Z",
-    "edits": 1,
-    "users": [
-      "~2026-33165-79"
-    ],
-    "diff": 14,
-    "diff_html": "",
-    "byte_diff": 279,
-    "links": 46,
-    "oldid": 78133605,
-    "revid": 79929334
-  },
-  {
     "title": "Parafia Podwyższenia Krzyża Świętego w Ogorzelinach",
     "oldest": "2026-06-04T07:23:21Z",
     "edits": 1,
@@ -1668,35 +1654,6 @@
     "revid": 80830874
   },
   {
-    "title": "Bornio da Sala",
-    "oldest": "2026-06-09T15:17:44Z",
-    "edits": 3,
-    "users": [
-      "Lantuszka",
-      "Malarz pl"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 239,
-    "links": 2,
-    "oldid": 54220504,
-    "revid": 79972543
-  },
-  {
-    "title": "Fedra (dramat Jeana Baptiste’a Racine’a)",
-    "oldest": "2026-06-09T15:40:49Z",
-    "edits": 1,
-    "users": [
-      "~2026-34194-98"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 127,
-    "links": 40,
-    "oldid": 76530262,
-    "revid": 79960564
-  },
-  {
     "title": "Miejskie Przedsiębiorstwo Komunikacyjne w Częstochowie",
     "oldest": "2026-06-09T16:26:14Z",
     "edits": 6,
@@ -1882,20 +1839,6 @@
     "links": 52,
     "oldid": 79161894,
     "revid": 79962534
-  },
-  {
-    "title": "Wrzosowa",
-    "oldest": "2026-06-09T23:02:32Z",
-    "edits": 1,
-    "users": [
-      "RS.0703"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 333,
-    "links": 36,
-    "oldid": 74575372,
-    "revid": 79962635
   },
   {
     "title": "Wyssogota",
@@ -209108,20 +209051,6 @@
     "revid": 81437161
   },
   {
-    "title": "Hugo Kapet",
-    "oldest": "2026-12-04T11:36:29Z",
-    "edits": 1,
-    "users": [
-      "~2026-61077-85"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 34,
-    "links": 116,
-    "oldid": 77937077,
-    "revid": 81437200
-  },
-  {
     "title": "Marisol Malaret",
     "oldest": "2026-12-04T11:36:38Z",
     "edits": 1,
@@ -216252,21 +216181,6 @@
     "links": 20,
     "oldid": 80155204,
     "revid": 81470921
-  },
-  {
-    "title": "Mszaniec (obwód lwowski)",
-    "oldest": "2026-12-08T15:50:52Z",
-    "edits": 2,
-    "users": [
-      "Arogancki",
-      "DaftArtem"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": 25,
-    "links": 131,
-    "oldid": 81446472,
-    "revid": 81481138
   },
   {
     "title": "Synagoga w Sofii",
