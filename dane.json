@@ -1,80 +1,5 @@
 [
   {
-    "title": "Wojskowe Służby Informacyjne",
-    "oldest": "2026-05-30T09:59:45Z",
-    "edits": 12,
-    "users": [
-      "Buldos13",
-      "Masti",
-      "Sopot 56",
-      "~2026-32980-42"
-    ],
-    "diff": 10,
-    "diff_html": "",
-    "byte_diff": 17,
-    "links": 257,
-    "oldid": 79721368,
-    "revid": 80887807
-  },
-  {
-    "title": "Lavina (zespół muzyczny)",
-    "oldest": "2026-05-30T12:45:59Z",
-    "edits": 3,
-    "users": [
-      "HostGradeData",
-      "Spinka103",
-      "~2026-48493-12"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": 2792,
-    "links": 21,
-    "oldid": 79750064,
-    "revid": 80647791
-  },
-  {
-    "title": "Niepowodzenia szkolne",
-    "oldest": "2026-05-30T18:33:19Z",
-    "edits": 1,
-    "users": [
-      "BrokenGazetter"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -194,
-    "links": 8,
-    "oldid": 78133169,
-    "revid": 79876133
-  },
-  {
-    "title": "Edyta Piasecka",
-    "oldest": "2026-05-30T19:13:37Z",
-    "edits": 1,
-    "users": [
-      "~2026-32284-02"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 1005,
-    "links": 7,
-    "oldid": 77185551,
-    "revid": 79876307
-  },
-  {
-    "title": "MAN Lion’s City GXL",
-    "oldest": "2026-05-30T23:23:29Z",
-    "edits": 2,
-    "users": [
-      "Bilgisevermakineci"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 60,
-    "links": 5,
-    "oldid": 70813976,
-    "revid": 79877488
-  },
-  {
     "title": "Mieczysław Pazderski",
     "oldest": "2026-05-31T00:45:46Z",
     "edits": 4,
@@ -751,20 +676,6 @@
     "links": 83,
     "oldid": 78701305,
     "revid": 81237130
-  },
-  {
-    "title": "Adolf Rudnicki",
-    "oldest": "2026-06-05T16:41:45Z",
-    "edits": 1,
-    "users": [
-      "Bambaryla2"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 145,
-    "links": 55,
-    "oldid": 79746692,
-    "revid": 79938455
   },
   {
     "title": "Józef Zielonka",
@@ -1500,20 +1411,6 @@
     "revid": 80344158
   },
   {
-    "title": "Samsung Galaxy S III",
-    "oldest": "2026-06-09T18:32:47Z",
-    "edits": 1,
-    "users": [
-      "~2026-34079-47"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 33,
-    "links": 99,
-    "oldid": 79933480,
-    "revid": 79961478
-  },
-  {
     "title": "Miejskie Przedsiębiorstwo Komunikacyjne w Łomży",
     "oldest": "2026-06-09T19:24:19Z",
     "edits": 2,
@@ -1594,35 +1491,6 @@
     "revid": 80349804
   },
   {
-    "title": "Centrum Techniki i Rozwoju Regionu „Muzeum Nowoczesności” w Olsztynie",
-    "oldest": "2026-06-09T21:42:05Z",
-    "edits": 1,
-    "users": [
-      "~2026-34097-74"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 210,
-    "links": 6,
-    "oldid": 78370925,
-    "revid": 79962385
-  },
-  {
-    "title": "Kontrakt Obywatelski",
-    "oldest": "2026-06-09T22:02:34Z",
-    "edits": 3,
-    "users": [
-      "Franz JosepI",
-      "Morcius"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 226,
-    "links": 18,
-    "oldid": 79952642,
-    "revid": 80683345
-  },
-  {
     "title": "Rezerwat przyrody Góra Grojec",
     "oldest": "2026-06-09T22:08:21Z",
     "edits": 2,
@@ -1636,20 +1504,6 @@
     "links": 5,
     "oldid": 78500600,
     "revid": 80350087
-  },
-  {
-    "title": "Anna Komnena",
-    "oldest": "2026-06-09T22:30:47Z",
-    "edits": 1,
-    "users": [
-      "Blackamadeo"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 505,
-    "links": 52,
-    "oldid": 79161894,
-    "revid": 79962534
   },
   {
     "title": "Wyssogota",
@@ -1680,36 +1534,6 @@
     "revid": 79962744
   },
   {
-    "title": "Rozmowy w Magdalence",
-    "oldest": "2026-06-10T00:50:50Z",
-    "edits": 1,
-    "users": [
-      "~2026-34169-24"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -7,
-    "links": 64,
-    "oldid": 77474309,
-    "revid": 79962755
-  },
-  {
-    "title": "Henry Lee Lucas",
-    "oldest": "2026-06-10T05:31:05Z",
-    "edits": 4,
-    "users": [
-      "ImHarmless",
-      "Matt1950",
-      "~2026-63802-27"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": 541,
-    "links": 10,
-    "oldid": 79023959,
-    "revid": 81452717
-  },
-  {
     "title": "Stowarzyszenie im. Ludwiga van Beethovena",
     "oldest": "2026-06-10T05:50:33Z",
     "edits": 2,
@@ -1723,121 +1547,6 @@
     "links": 13,
     "oldid": 79420084,
     "revid": 80061837
-  },
-  {
-    "title": "Katarzyna Sowińska",
-    "oldest": "2026-06-10T06:05:41Z",
-    "edits": 6,
-    "users": [
-      "~2026-34229-21",
-      "~2026-42537-86",
-      "~2026-44046-63"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 86,
-    "links": 19,
-    "oldid": 78402180,
-    "revid": 80530928
-  },
-  {
-    "title": "Anna Janocha",
-    "oldest": "2026-06-10T06:07:41Z",
-    "edits": 1,
-    "users": [
-      "~2026-34229-21"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 113,
-    "links": 8,
-    "oldid": 77016529,
-    "revid": 79963174
-  },
-  {
-    "title": "Tight",
-    "oldest": "2026-06-10T06:24:20Z",
-    "edits": 2,
-    "users": [
-      "ImHarmless"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 437,
-    "links": 2,
-    "oldid": 72206518,
-    "revid": 79963264
-  },
-  {
-    "title": "Triumph Rocket III",
-    "oldest": "2026-06-10T06:29:19Z",
-    "edits": 1,
-    "users": [
-      "~2026-34108-73"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 11,
-    "links": 2,
-    "oldid": 73101474,
-    "revid": 79963257
-  },
-  {
-    "title": "Frankenstein Girls Will Seem Strangely Sexy",
-    "oldest": "2026-06-10T06:30:02Z",
-    "edits": 2,
-    "users": [
-      "ImHarmless"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 180,
-    "links": 5,
-    "oldid": 72105484,
-    "revid": 79963272
-  },
-  {
-    "title": "You’ll Rebel to Anything",
-    "oldest": "2026-06-10T06:37:21Z",
-    "edits": 2,
-    "users": [
-      "ImHarmless"
-    ],
-    "diff": 22,
-    "diff_html": "",
-    "byte_diff": 63,
-    "links": 4,
-    "oldid": 74458863,
-    "revid": 79963292
-  },
-  {
-    "title": "Sukcesja w zarządzaniu kapitałem ludzkim",
-    "oldest": "2026-06-10T06:54:58Z",
-    "edits": 1,
-    "users": [
-      "Izabela Skil"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -7,
-    "links": 2,
-    "oldid": 75019901,
-    "revid": 79963366
-  },
-  {
-    "title": "Wanda Mossakowska",
-    "oldest": "2026-02-20T00:24:45Z",
-    "edits": 5,
-    "users": [
-      "Chris de Vvert",
-      "Politicus"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 393,
-    "links": 14,
-    "oldid": 79118430,
-    "revid": 79963664
   },
   {
     "title": "Powiat sokólski",
@@ -1871,49 +1580,6 @@
     "links": 76,
     "oldid": 79464959,
     "revid": 81130359
-  },
-  {
-    "title": "Hadi Saei",
-    "oldest": "2026-06-10T08:24:20Z",
-    "edits": 2,
-    "users": [
-      "Hamid Hassani",
-      "PBbot"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 39,
-    "links": 11,
-    "oldid": 79001179,
-    "revid": 80542379
-  },
-  {
-    "title": "Lolita (moda)",
-    "oldest": "2026-06-10T08:46:23Z",
-    "edits": 1,
-    "users": [
-      "ImHarmless"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": -111,
-    "links": 14,
-    "oldid": 79562736,
-    "revid": 79963840
-  },
-  {
-    "title": "Japońska moda uliczna",
-    "oldest": "2026-06-10T09:02:35Z",
-    "edits": 2,
-    "users": [
-      "ImHarmless"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": -24,
-    "links": 3,
-    "oldid": 79609816,
-    "revid": 79963911
   },
   {
     "title": "Ararat (prowincja)",
@@ -1984,21 +1650,6 @@
     "links": 1,
     "oldid": 79092733,
     "revid": 81149680
-  },
-  {
-    "title": "Bydgoszcz Wschód (osiedle)",
-    "oldest": "2026-06-10T11:56:43Z",
-    "edits": 2,
-    "users": [
-      "MalarzBOT",
-      "~2026-34207-57"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 7,
-    "links": 96,
-    "oldid": 78968295,
-    "revid": 79978124
   },
   {
     "title": "Ludolf (książę Saksonii)",
@@ -10703,21 +10354,6 @@
     "revid": 80065877
   },
   {
-    "title": "Ludwik II brzeski",
-    "oldest": "2026-06-25T23:24:42Z",
-    "edits": 2,
-    "users": [
-      "NiktWażny",
-      "~2026-36964-75"
-    ],
-    "diff": 16,
-    "diff_html": "",
-    "byte_diff": 808,
-    "links": 139,
-    "oldid": 76883198,
-    "revid": 80166649
-  },
-  {
     "title": "Big Mouth (serial telewizyjny)",
     "oldest": "2026-06-25T23:37:25Z",
     "edits": 2,
@@ -10896,20 +10532,6 @@
     "links": 5,
     "oldid": 78051087,
     "revid": 81446906
-  },
-  {
-    "title": "Jan Latosz",
-    "oldest": "2026-06-26T08:59:10Z",
-    "edits": 1,
-    "users": [
-      "Gulosus"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 2736,
-    "links": 3,
-    "oldid": 79093767,
-    "revid": 80067049
   },
   {
     "title": "Swissquote",
@@ -11205,20 +10827,6 @@
     "links": 29,
     "oldid": 78470614,
     "revid": 80409192
-  },
-  {
-    "title": "Wacław Radecki (psycholog)",
-    "oldest": "2026-06-26T18:02:07Z",
-    "edits": 1,
-    "users": [
-      "~2026-36775-80"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 7,
-    "links": 4,
-    "oldid": 79140556,
-    "revid": 80069708
   },
   {
     "title": "Linia kolejowa nr 338",
@@ -13494,20 +13102,6 @@
     "revid": 80265429
   },
   {
-    "title": "Bogdan Solnica",
-    "oldest": "2026-06-30T07:43:18Z",
-    "edits": 1,
-    "users": [
-      "Anna Nikt"
-    ],
-    "diff": 130,
-    "diff_html": "",
-    "byte_diff": 13849,
-    "links": 1,
-    "oldid": 79092744,
-    "revid": 80091680
-  },
-  {
     "title": "Maszewo Lęborskie (stacja kolejowa)",
     "oldest": "2026-06-30T08:25:20Z",
     "edits": 4,
@@ -14748,20 +14342,6 @@
     "links": 0,
     "oldid": 78442577,
     "revid": 80927523
-  },
-  {
-    "title": "Marcin Roszkowski (neurochirurg)",
-    "oldest": "2026-07-02T07:23:51Z",
-    "edits": 1,
-    "users": [
-      "Alexiosgl"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 6,
-    "links": 4,
-    "oldid": 79951467,
-    "revid": 80103190
   },
   {
     "title": "34 Dywizjon Rakietowy Obrony Powietrznej",
@@ -29632,21 +29212,6 @@
     "links": 15,
     "oldid": 69286822,
     "revid": 80215666
-  },
-  {
-    "title": "Józef Szamborski",
-    "oldest": "2026-07-19T14:28:54Z",
-    "edits": 2,
-    "users": [
-      "MalarzBOT",
-      "~2026-39974-46"
-    ],
-    "diff": 46,
-    "diff_html": "",
-    "byte_diff": 1582,
-    "links": 3,
-    "oldid": 79122829,
-    "revid": 80223740
   },
   {
     "title": "Labrador retriever",
@@ -44838,20 +44403,6 @@
     "revid": 80312413
   },
   {
-    "title": "Karol Radek",
-    "oldest": "2026-08-01T17:09:43Z",
-    "edits": 1,
-    "users": [
-      "~2026-41377-10"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 242,
-    "links": 54,
-    "oldid": 79454635,
-    "revid": 80312502
-  },
-  {
     "title": "Maksymilian Horwitz",
     "oldest": "2026-08-01T17:19:25Z",
     "edits": 1,
@@ -46795,21 +46346,6 @@
     "links": 2,
     "oldid": 65483179,
     "revid": 80323074
-  },
-  {
-    "title": "Kacper Olszewski",
-    "oldest": "2026-08-03T09:00:59Z",
-    "edits": 2,
-    "users": [
-      "~2026-42655-65",
-      "~2026-48040-34"
-    ],
-    "diff": 14,
-    "diff_html": "",
-    "byte_diff": 388,
-    "links": 9,
-    "oldid": 79962181,
-    "revid": 80694616
   },
   {
     "title": "Kościół św. Marii Magdaleny w Radomsku",
@@ -58702,21 +58238,6 @@
     "revid": 80457484
   },
   {
-    "title": "Ulica Łochowska w Warszawie",
-    "oldest": "2026-08-17T00:35:45Z",
-    "edits": 2,
-    "users": [
-      "Kamilkacioui",
-      "XIKITECH"
-    ],
-    "diff": 431,
-    "diff_html": "",
-    "byte_diff": 26574,
-    "links": 3,
-    "oldid": 75024816,
-    "revid": 80974912
-  },
-  {
     "title": "Dworszowice Pakoszowe",
     "oldest": "2026-08-17T01:43:13Z",
     "edits": 2,
@@ -61678,20 +61199,6 @@
     "links": 1,
     "oldid": 73736502,
     "revid": 80479260
-  },
-  {
-    "title": "Smok wawelski",
-    "oldest": "2026-08-20T08:16:17Z",
-    "edits": 1,
-    "users": [
-      "~2026-45450-94"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -191,
-    "links": 91,
-    "oldid": 79992048,
-    "revid": 80479377
   },
   {
     "title": "Yair Rodríguez",
@@ -68022,20 +67529,6 @@
     "links": 359,
     "oldid": 79045806,
     "revid": 80543359
-  },
-  {
-    "title": "Subaru BRZ",
-    "oldest": "2026-08-27T01:29:07Z",
-    "edits": 1,
-    "users": [
-      "~2026-46632-70"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 0,
-    "links": 11,
-    "oldid": 75579291,
-    "revid": 80543944
   },
   {
     "title": "UIC",
@@ -82726,20 +82219,6 @@
     "revid": 80671566
   },
   {
-    "title": "Stanisław Jabłoński",
-    "oldest": "2026-09-09T07:38:41Z",
-    "edits": 1,
-    "users": [
-      "~2026-48964-23"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 17,
-    "links": 58,
-    "oldid": 79884150,
-    "revid": 80671601
-  },
-  {
     "title": "Bund (partia)",
     "oldest": "2026-09-09T07:40:58Z",
     "edits": 2,
@@ -88089,20 +87568,6 @@
     "revid": 81216159
   },
   {
-    "title": "Europejskie Stowarzyszenie Studentów Prawa ELSA Poland",
-    "oldest": "2026-09-13T13:57:55Z",
-    "edits": 1,
-    "users": [
-      "~2026-49572-74"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 1,
-    "links": 9,
-    "oldid": 77834110,
-    "revid": 80713897
-  },
-  {
     "title": "Antoni Dobry",
     "oldest": "2026-09-13T13:58:25Z",
     "edits": 1,
@@ -89160,20 +88625,6 @@
     "links": 2,
     "oldid": 80101205,
     "revid": 80725553
-  },
-  {
-    "title": "Bartłomiej Krysiuk",
-    "oldest": "2026-09-14T14:39:49Z",
-    "edits": 1,
-    "users": [
-      "~2026-49737-65"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 1,
-    "links": 18,
-    "oldid": 76870124,
-    "revid": 80725591
   },
   {
     "title": "Dragonlance",
@@ -92616,22 +92067,6 @@
     "revid": 81404514
   },
   {
-    "title": "Gubin",
-    "oldest": "2026-09-18T11:36:49Z",
-    "edits": 3,
-    "users": [
-      "Lesnydzban",
-      "Szturnek",
-      "~2026-50481-79"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 288,
-    "links": 517,
-    "oldid": 80629749,
-    "revid": 81071538
-  },
-  {
     "title": "Harry Nilsson",
     "oldest": "2026-09-18T11:41:15Z",
     "edits": 1,
@@ -93272,20 +92707,6 @@
     "links": 288,
     "oldid": 78904234,
     "revid": 80803755
-  },
-  {
-    "title": "Kurzelów (gromada)",
-    "oldest": "2026-09-19T15:44:10Z",
-    "edits": 1,
-    "users": [
-      "Blackamadeo"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 0,
-    "links": 78,
-    "oldid": 78362602,
-    "revid": 80773549
   },
   {
     "title": "Kwashiorkor",
@@ -94360,21 +93781,6 @@
     "links": 1,
     "oldid": 76786399,
     "revid": 80782393
-  },
-  {
-    "title": "OnlyOffice",
-    "oldest": "2026-09-20T18:37:11Z",
-    "edits": 2,
-    "users": [
-      "Bartekmp",
-      "MichielN"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 1,
-    "links": 3,
-    "oldid": 79508615,
-    "revid": 80963567
   },
   {
     "title": "Południowo-Wschodni Hufiec Harcerzy",
@@ -105659,20 +105065,6 @@
     "revid": 80878000
   },
   {
-    "title": "Maciej Kupczyk",
-    "oldest": "2026-10-01T20:44:46Z",
-    "edits": 2,
-    "users": [
-      "~2026-52732-05"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 75,
-    "links": 1,
-    "oldid": 78785564,
-    "revid": 81066901
-  },
-  {
     "title": "Życie konsekrowane",
     "oldest": "2026-10-01T21:12:41Z",
     "edits": 1,
@@ -111876,20 +111268,6 @@
     "revid": 80917045
   },
   {
-    "title": "Pałacyk Kancelsona w Bobrujsku",
-    "oldest": "2026-10-06T22:26:09Z",
-    "edits": 1,
-    "users": [
-      "Emeryt1946"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 0,
-    "links": 77,
-    "oldid": 73452051,
-    "revid": 80917334
-  },
-  {
     "title": "Tkanki okołowierzchołkowe",
     "oldest": "2026-10-06T22:34:06Z",
     "edits": 1,
@@ -113452,20 +112830,6 @@
     "revid": 80929614
   },
   {
-    "title": "Strefa Tajemnic",
-    "oldest": "2026-10-08T14:59:26Z",
-    "edits": 1,
-    "users": [
-      "Maciekd4231"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 1,
-    "links": 2,
-    "oldid": 74831284,
-    "revid": 80929750
-  },
-  {
     "title": "Patrycja Zawadzka",
     "oldest": "2026-10-08T15:08:05Z",
     "edits": 2,
@@ -113707,20 +113071,6 @@
     "links": 3,
     "oldid": 77978145,
     "revid": 80932668
-  },
-  {
-    "title": "Sarcze (jezioro na Pojezierzu Wałeckim)",
-    "oldest": "2026-10-09T02:16:18Z",
-    "edits": 1,
-    "users": [
-      "~2026-54299-89"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -1,
-    "links": 10,
-    "oldid": 80806585,
-    "revid": 80932698
   },
   {
     "title": "Hanna Lachert",
@@ -116318,20 +115668,6 @@
     "links": 0,
     "oldid": 80338590,
     "revid": 80957155
-  },
-  {
-    "title": "Puszcza Czerwona",
-    "oldest": "2026-10-12T12:28:02Z",
-    "edits": 2,
-    "users": [
-      "~2026-54566-03"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 1,
-    "links": 3,
-    "oldid": 71096557,
-    "revid": 80957329
   },
   {
     "title": "Elżbieta Banecka",
@@ -127560,20 +126896,6 @@
     "revid": 81028617
   },
   {
-    "title": "Wanda Stryła",
-    "oldest": "2026-10-22T07:45:02Z",
-    "edits": 1,
-    "users": [
-      "~2026-56386-81"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 744,
-    "links": 1,
-    "oldid": 79949368,
-    "revid": 81028639
-  },
-  {
     "title": "Przerzutnia średniówkowa",
     "oldest": "2026-10-22T07:45:56Z",
     "edits": 1,
@@ -137065,23 +136387,6 @@
     "revid": 81077198
   },
   {
-    "title": "Firefox",
-    "oldest": "2026-10-28T18:47:45Z",
-    "edits": 4,
-    "users": [
-      "AngelaBukowska",
-      "Gordon2007",
-      "Krzesimir04",
-      "MalarzBOT"
-    ],
-    "diff": 449,
-    "diff_html": "",
-    "byte_diff": -50451,
-    "links": 243,
-    "oldid": 79846299,
-    "revid": 81216158
-  },
-  {
     "title": "Góry Betyckie",
     "oldest": "2026-10-28T18:47:48Z",
     "edits": 1,
@@ -141578,20 +140883,6 @@
     "links": 112,
     "oldid": 81010742,
     "revid": 81091479
-  },
-  {
-    "title": "Dekanat Częstochowa – Podwyższenia Krzyża Świętego",
-    "oldest": "2026-10-31T08:35:25Z",
-    "edits": 2,
-    "users": [
-      "~2026-57881-46"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 7,
-    "links": 58,
-    "oldid": 77246602,
-    "revid": 81092290
   },
   {
     "title": "Dekanat Częstochowa – św. Wojciecha",
@@ -154635,20 +153926,6 @@
     "revid": 81160053
   },
   {
-    "title": "Marek Kochmański",
-    "oldest": "2026-11-09T13:46:44Z",
-    "edits": 1,
-    "users": [
-      "~2026-59621-37"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": 527,
-    "links": 2,
-    "oldid": 80330226,
-    "revid": 81160056
-  },
-  {
     "title": "Krystyna Królówna",
     "oldest": "2026-11-09T13:54:46Z",
     "edits": 1,
@@ -160235,20 +159512,6 @@
     "links": 443,
     "oldid": 80613526,
     "revid": 81477845
-  },
-  {
-    "title": "Zbigniew Rusin (trener)",
-    "oldest": "2026-11-12T20:21:28Z",
-    "edits": 1,
-    "users": [
-      "Grj76"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -85,
-    "links": 55,
-    "oldid": 78691711,
-    "revid": 81196480
   },
   {
     "title": "Nawiasem mówiąc",
@@ -186803,20 +186066,6 @@
     "revid": 81359670
   },
   {
-    "title": "Adam Kwieciński",
-    "oldest": "2026-11-24T07:47:52Z",
-    "edits": 1,
-    "users": [
-      "J9391177"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 16,
-    "links": 0,
-    "oldid": 79153006,
-    "revid": 81359782
-  },
-  {
     "title": "Ekstensjonalność",
     "oldest": "2026-11-24T07:55:44Z",
     "edits": 2,
@@ -188580,20 +187829,6 @@
     "links": 14,
     "oldid": 81079360,
     "revid": 81363901
-  },
-  {
-    "title": "Protesty przeciwko zaostrzeniu przepisów dotyczących aborcji w Polsce (2020–2021)",
-    "oldest": "2026-11-24T18:27:08Z",
-    "edits": 1,
-    "users": [
-      "Rzeszolog"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 23,
-    "links": 101,
-    "oldid": 81022692,
-    "revid": 81364017
   },
   {
     "title": "Łagów",
@@ -193869,20 +193104,6 @@
     "links": 10,
     "oldid": 77911823,
     "revid": 81379320
-  },
-  {
-    "title": "Krynica-Zdrój",
-    "oldest": "2026-11-26T19:28:18Z",
-    "edits": 1,
-    "users": [
-      "~2026-62677-12"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -11,
-    "links": 1100,
-    "oldid": 80997803,
-    "revid": 81379407
   },
   {
     "title": "Deepfake",
@@ -218698,20 +217919,6 @@
     "links": 424,
     "oldid": 80779873,
     "revid": 81482512
-  },
-  {
-    "title": "Kair",
-    "oldest": "2026-12-10T12:57:35Z",
-    "edits": 1,
-    "users": [
-      "Sofi Abul Ela"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -18,
-    "links": 2701,
-    "oldid": 81467860,
-    "revid": 81482610
   },
   {
     "title": "46 Dywizja Piechoty Obrony Krajowej",
