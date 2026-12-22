@@ -1,20 +1,5 @@
 [
   {
-    "title": "Zajączki (powiat ostrzeszowski)",
-    "oldest": "2026-06-01T15:23:21Z",
-    "edits": 2,
-    "users": [
-      "Malarz pl",
-      "~2026-32777-35"
-    ],
-    "diff": 21,
-    "diff_html": "",
-    "byte_diff": 4045,
-    "links": 38,
-    "oldid": 72576170,
-    "revid": 79912530
-  },
-  {
     "title": "Everglow",
     "oldest": "2026-06-01T20:32:31Z",
     "edits": 3,
@@ -44,34 +29,6 @@
     "links": 162,
     "oldid": 79260747,
     "revid": 80639865
-  },
-  {
-    "title": "Rodzaje pozwoleń w krótkofalarstwie",
-    "oldest": "2026-06-02T10:01:37Z",
-    "edits": 1,
-    "users": [
-      "~2026-32704-13"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 62,
-    "links": 8,
-    "oldid": 79653145,
-    "revid": 79912902
-  },
-  {
-    "title": "Migotania",
-    "oldest": "2026-06-02T10:58:01Z",
-    "edits": 2,
-    "users": [
-      "BROMBERGUS27"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 534,
-    "links": 11,
-    "oldid": 77528917,
-    "revid": 79913265
   },
   {
     "title": "Cmentarz na Mani w Łodzi",
@@ -1566,107 +1523,6 @@
     "revid": 79968158
   },
   {
-    "title": "Ludowa Armia Boricua",
-    "oldest": "2026-06-10T22:23:23Z",
-    "edits": 1,
-    "users": [
-      "~2026-34371-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 17,
-    "links": 3,
-    "oldid": 78227893,
-    "revid": 79968324
-  },
-  {
-    "title": "Dr. Luke",
-    "oldest": "2026-06-10T23:04:10Z",
-    "edits": 1,
-    "users": [
-      "~2026-34378-32"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 15,
-    "links": 194,
-    "oldid": 79769667,
-    "revid": 79968418
-  },
-  {
-    "title": "Deževa",
-    "oldest": "2026-06-11T04:54:29Z",
-    "edits": 1,
-    "users": [
-      "Ванилица"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 42,
-    "links": 99,
-    "oldid": 78641787,
-    "revid": 79968883
-  },
-  {
-    "title": "Młyn w Bogucinie",
-    "oldest": "2026-06-11T05:19:45Z",
-    "edits": 1,
-    "users": [
-      "JacekBura"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 79,
-    "links": 1,
-    "oldid": 77193153,
-    "revid": 79968922
-  },
-  {
-    "title": "Alef (zbiór opowiadań)",
-    "oldest": "2026-06-11T07:56:17Z",
-    "edits": 2,
-    "users": [
-      "BubaButeyko",
-      "Odplewiacz"
-    ],
-    "diff": 8,
-    "diff_html": "",
-    "byte_diff": 133,
-    "links": 6,
-    "oldid": 79969451,
-    "revid": 81102711
-  },
-  {
-    "title": "Slawistyka",
-    "oldest": "2026-06-11T08:51:06Z",
-    "edits": 1,
-    "users": [
-      "~2026-34519-42"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 17,
-    "links": 474,
-    "oldid": 79586223,
-    "revid": 79969766
-  },
-  {
-    "title": "Frantz Fanon",
-    "oldest": "2026-06-11T09:55:19Z",
-    "edits": 3,
-    "users": [
-      "Helena.augustyna",
-      "MalarzBOT",
-      "PBbot"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 114,
-    "links": 21,
-    "oldid": 76463762,
-    "revid": 80060036
-  },
-  {
     "title": "Orłowo (powiat inowrocławski)",
     "oldest": "2026-06-11T10:56:27Z",
     "edits": 2,
@@ -1711,36 +1567,6 @@
     "revid": 79970500
   },
   {
-    "title": "Kazimierz Górecki",
-    "oldest": "2026-06-11T11:34:27Z",
-    "edits": 2,
-    "users": [
-      "PBbot",
-      "~2026-34239-15"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": -226,
-    "links": 11,
-    "oldid": 73983396,
-    "revid": 80550483
-  },
-  {
-    "title": "Henryk Szlązak",
-    "oldest": "2026-06-11T11:45:50Z",
-    "edits": 3,
-    "users": [
-      "PBbot",
-      "~2026-34239-15"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 222,
-    "links": 14,
-    "oldid": 79835002,
-    "revid": 80543478
-  },
-  {
     "title": "Shōichi Hirose",
     "oldest": "2026-06-11T12:13:00Z",
     "edits": 2,
@@ -1754,20 +1580,6 @@
     "links": 8,
     "oldid": 71798807,
     "revid": 80571817
-  },
-  {
-    "title": "Malwina Kusior",
-    "oldest": "2026-06-11T12:21:08Z",
-    "edits": 1,
-    "users": [
-      "Bartek chemik"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 33,
-    "links": 15,
-    "oldid": 79508545,
-    "revid": 79970931
   },
   {
     "title": "Krzysztof Jóźwik",
@@ -1786,63 +1598,6 @@
     "revid": 80697096
   },
   {
-    "title": "OdSiebie.com",
-    "oldest": "2026-06-11T12:39:17Z",
-    "edits": 1,
-    "users": [
-      "Ireun"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 177,
-    "links": 6,
-    "oldid": 77748386,
-    "revid": 79971007
-  },
-  {
-    "title": "Obwód drohobycki",
-    "oldest": "2026-06-11T12:47:00Z",
-    "edits": 1,
-    "users": [
-      "~2026-34469-21"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 8,
-    "links": 156,
-    "oldid": 79893223,
-    "revid": 79971040
-  },
-  {
-    "title": "Róg skórny",
-    "oldest": "2026-06-11T13:18:49Z",
-    "edits": 1,
-    "users": [
-      "Ulamaur"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 64,
-    "links": 4,
-    "oldid": 72983023,
-    "revid": 79971164
-  },
-  {
-    "title": "Litewskie monety euro",
-    "oldest": "2026-06-11T13:27:52Z",
-    "edits": 2,
-    "users": [
-      "~2026-34201-81",
-      "~2026-37524-73"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": -37,
-    "links": 46,
-    "oldid": 68188266,
-    "revid": 80093018
-  },
-  {
     "title": "Kołaczyce (gmina)",
     "oldest": "2026-06-11T13:43:09Z",
     "edits": 2,
@@ -1856,20 +1611,6 @@
     "links": 139,
     "oldid": 78097030,
     "revid": 81203403
-  },
-  {
-    "title": "Bohdan Mazurek",
-    "oldest": "2026-06-11T13:47:25Z",
-    "edits": 1,
-    "users": [
-      "MusicLover15000"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 5,
-    "links": 9,
-    "oldid": 79755260,
-    "revid": 79971350
   },
   {
     "title": "Mastermedia",
@@ -1915,38 +1656,6 @@
     "revid": 79971983
   },
   {
-    "title": "Willa „Aida”",
-    "oldest": "2026-06-11T15:37:04Z",
-    "edits": 2,
-    "users": [
-      "Pauliwina",
-      "~2026-34488-19"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 136,
-    "links": 3,
-    "oldid": 77128378,
-    "revid": 79971976
-  },
-  {
-    "title": "Dick Barbour",
-    "oldest": "2026-06-11T15:47:55Z",
-    "edits": 4,
-    "users": [
-      "Kamilx2x2",
-      "MalarzBOT",
-      "MastiBot",
-      "~2026-34324-57"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": 324,
-    "links": 13,
-    "oldid": 66125595,
-    "revid": 80767429
-  },
-  {
     "title": "Kannapolis",
     "oldest": "2026-06-11T15:50:36Z",
     "edits": 3,
@@ -1962,71 +1671,6 @@
     "revid": 80147134
   },
   {
-    "title": "Paweł Kontny",
-    "oldest": "2026-06-11T15:59:08Z",
-    "edits": 3,
-    "users": [
-      "Maioris Poloniae",
-      "~2026-34298-88",
-      "~2026-35080-17"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 275,
-    "links": 3,
-    "oldid": 79823353,
-    "revid": 80006847
-  },
-  {
-    "title": "Lover (singel)",
-    "oldest": "2026-06-11T16:26:28Z",
-    "edits": 7,
-    "users": [
-      "Andrzei111",
-      "Edycja1989",
-      "Malarz pl",
-      "MalarzBOT",
-      "PBbot"
-    ],
-    "diff": 19,
-    "diff_html": "",
-    "byte_diff": -158,
-    "links": 42,
-    "oldid": 79972097,
-    "revid": 81354431
-  },
-  {
-    "title": "Polsat 1",
-    "oldest": "2026-06-11T16:41:35Z",
-    "edits": 3,
-    "users": [
-      "GaMibro553",
-      "~2026-34535-43",
-      "~2026-59983-32"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 24,
-    "links": 8,
-    "oldid": 79097481,
-    "revid": 81195265
-  },
-  {
-    "title": "Heinz Guderian",
-    "oldest": "2026-06-11T16:52:21Z",
-    "edits": 2,
-    "users": [
-      "K.e.coffman",
-      "MalarzBOT"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": -103,
-    "links": 169,
-    "oldid": 79686094,
-    "revid": 80433003
-  },
-  {
     "title": "Bombardowanie Scarborough, Hartlepool i Whitby",
     "oldest": "2026-06-11T18:31:11Z",
     "edits": 1,
@@ -2039,51 +1683,6 @@
     "links": 55,
     "oldid": 78498933,
     "revid": 79973970
-  },
-  {
-    "title": "Ludmiła Roszko",
-    "oldest": "2026-06-11T18:47:04Z",
-    "edits": 1,
-    "users": [
-      "Kamilii07"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 373,
-    "links": 6,
-    "oldid": 79044651,
-    "revid": 79974254
-  },
-  {
-    "title": "Magiczny Miecz",
-    "oldest": "2026-06-11T18:55:32Z",
-    "edits": 2,
-    "users": [
-      "Piotrus",
-      "~2026-34432-67"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 557,
-    "links": 4,
-    "oldid": 78856507,
-    "revid": 81268664
-  },
-  {
-    "title": "Doktor Jekyll i pan Hyde (nowela)",
-    "oldest": "2026-06-11T19:08:46Z",
-    "edits": 3,
-    "users": [
-      "Sidevar",
-      "~2026-34436-44",
-      "~2026-40511-05"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 244,
-    "links": 91,
-    "oldid": 79161840,
-    "revid": 81275241
   },
   {
     "title": "Motorola Solutions",
@@ -28664,20 +28263,6 @@
     "revid": 80773585
   },
   {
-    "title": "Kongens Nytorv (stacja metra)",
-    "oldest": "2026-07-19T12:32:14Z",
-    "edits": 1,
-    "users": [
-      "~2026-40639-83"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -31,
-    "links": 2,
-    "oldid": 53023183,
-    "revid": 80215024
-  },
-  {
     "title": "Chorzele",
     "oldest": "2026-07-19T12:54:51Z",
     "edits": 2,
@@ -39789,20 +39374,6 @@
     "revid": 80287373
   },
   {
-    "title": "Sławomir Sikora (ur. 1964)",
-    "oldest": "2026-07-28T14:39:48Z",
-    "edits": 1,
-    "users": [
-      "Wyjetyspodprawa2007"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 22,
-    "links": 16,
-    "oldid": 78244847,
-    "revid": 80287382
-  },
-  {
     "title": "Kamper",
     "oldest": "2026-07-28T14:41:39Z",
     "edits": 1,
@@ -50187,21 +49758,6 @@
     "revid": 80381370
   },
   {
-    "title": "The Grand Tour",
-    "oldest": "2026-08-07T20:47:48Z",
-    "edits": 2,
-    "users": [
-      "Spiegel90",
-      "~2026-43686-63"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 727,
-    "links": 14,
-    "oldid": 79919306,
-    "revid": 80875456
-  },
-  {
     "title": "Weverton (ur. 1987)",
     "oldest": "2026-08-07T20:48:54Z",
     "edits": 2,
@@ -57485,20 +57041,6 @@
     "revid": 80676658
   },
   {
-    "title": "Lubogoszcz (województwo zachodniopomorskie)",
-    "oldest": "2026-08-16T18:06:16Z",
-    "edits": 1,
-    "users": [
-      "~2026-44937-96"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 25,
-    "links": 38,
-    "oldid": 72562169,
-    "revid": 80455847
-  },
-  {
     "title": "Federalna Komisja Handlu",
     "oldest": "2026-08-16T18:14:39Z",
     "edits": 1,
@@ -62429,22 +61971,6 @@
     "links": 2,
     "oldid": 77836654,
     "revid": 80489198
-  },
-  {
-    "title": "Rage-baiting",
-    "oldest": "2026-08-21T17:27:31Z",
-    "edits": 3,
-    "users": [
-      "EmptyBot",
-      "KotBartek",
-      "MalarzBOT"
-    ],
-    "diff": 55,
-    "diff_html": "",
-    "byte_diff": 9115,
-    "links": 1,
-    "oldid": 80030995,
-    "revid": 80853902
   },
   {
     "title": "Langue a parole",
@@ -70694,22 +70220,6 @@
     "revid": 80590448
   },
   {
-    "title": "Toyota Corolla",
-    "oldest": "2026-08-30T08:17:14Z",
-    "edits": 4,
-    "users": [
-      "NiktWażny",
-      "~2026-47134-71",
-      "~2026-47282-05"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 42,
-    "links": 385,
-    "oldid": 80511951,
-    "revid": 80761797
-  },
-  {
     "title": "Lepidozaury",
     "oldest": "2026-08-30T08:26:27Z",
     "edits": 2,
@@ -75338,20 +74848,6 @@
     "links": 25,
     "oldid": 80218497,
     "revid": 80623946
-  },
-  {
-    "title": "Toyota C-HR",
-    "oldest": "2026-09-03T11:58:13Z",
-    "edits": 1,
-    "users": [
-      "~2026-47834-68"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 11,
-    "links": 151,
-    "oldid": 80511986,
-    "revid": 80624184
   },
   {
     "title": "Remy Sylado",
@@ -84803,22 +84299,6 @@
     "revid": 80695066
   },
   {
-    "title": "Taylor Lapilus",
-    "oldest": "2026-09-11T14:14:43Z",
-    "edits": 3,
-    "users": [
-      "Koftra",
-      "MastiBot",
-      "RafaEl030794"
-    ],
-    "diff": 15,
-    "diff_html": "",
-    "byte_diff": 954,
-    "links": 8,
-    "oldid": 79890220,
-    "revid": 81442071
-  },
-  {
     "title": "Harper’s Bazaar",
     "oldest": "2026-09-11T15:30:11Z",
     "edits": 3,
@@ -84875,20 +84355,6 @@
     "links": 9,
     "oldid": 79278013,
     "revid": 80696136
-  },
-  {
-    "title": "Sergio Pettis",
-    "oldest": "2026-09-11T16:29:25Z",
-    "edits": 2,
-    "users": [
-      "RafaEl030794"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 125,
-    "links": 7,
-    "oldid": 80341197,
-    "revid": 80696468
   },
   {
     "title": "Witold Mystkowski",
@@ -87055,20 +86521,6 @@
     "links": 6,
     "oldid": 71727980,
     "revid": 80715733
-  },
-  {
-    "title": "Kiriłł Korniłow",
-    "oldest": "2026-09-13T16:56:38Z",
-    "edits": 2,
-    "users": [
-      "RafaEl030794"
-    ],
-    "diff": 13,
-    "diff_html": "",
-    "byte_diff": 90,
-    "links": 3,
-    "oldid": 80443787,
-    "revid": 80715739
   },
   {
     "title": "Jan Jerzy Deskur",
@@ -95127,20 +94579,6 @@
     "links": 33,
     "oldid": 79888015,
     "revid": 80819356
-  },
-  {
-    "title": "Patrick Habirora",
-    "oldest": "2026-09-22T09:47:24Z",
-    "edits": 1,
-    "users": [
-      "RafaEl030794"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 129,
-    "links": 3,
-    "oldid": 79836370,
-    "revid": 80795406
   },
   {
     "title": "Linia kolejowa nr 74",
@@ -107884,20 +107322,6 @@
     "links": 49,
     "oldid": 76429793,
     "revid": 80897009
-  },
-  {
-    "title": "Kozacy zaporoscy",
-    "oldest": "2026-10-04T18:27:07Z",
-    "edits": 1,
-    "users": [
-      "~2026-53493-29"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 877,
-    "links": 1948,
-    "oldid": 79439434,
-    "revid": 80897094
   },
   {
     "title": "Sicz Zaporoska",
@@ -122707,20 +122131,6 @@
     "links": 2,
     "oldid": 80879836,
     "revid": 81011632
-  },
-  {
-    "title": "Barbara Buczek-Płachtowa",
-    "oldest": "2026-10-19T21:19:55Z",
-    "edits": 1,
-    "users": [
-      "~2026-56073-49"
-    ],
-    "diff": 17,
-    "diff_html": "",
-    "byte_diff": 65,
-    "links": 2,
-    "oldid": 75249831,
-    "revid": 81011645
   },
   {
     "title": "Dekanat Polkowice",
@@ -144083,20 +143493,6 @@
     "revid": 81120057
   },
   {
-    "title": "Andrzej Kokowski",
-    "oldest": "2026-11-03T18:41:31Z",
-    "edits": 1,
-    "users": [
-      "~2026-58467-46"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 72,
-    "links": 31,
-    "oldid": 78931497,
-    "revid": 81120164
-  },
-  {
     "title": "Aleksandre Mamukelaszwili",
     "oldest": "2026-11-03T18:49:18Z",
     "edits": 1,
@@ -148465,20 +147861,6 @@
     "revid": 81141146
   },
   {
-    "title": "Offshore balancing",
-    "oldest": "2026-11-06T19:48:39Z",
-    "edits": 1,
-    "users": [
-      "Lowersilesian"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 184,
-    "links": 2,
-    "oldid": 81138751,
-    "revid": 81141155
-  },
-  {
     "title": "Yann LeCun",
     "oldest": "2026-11-06T19:56:20Z",
     "edits": 1,
@@ -152167,20 +151549,6 @@
     "revid": 81264414
   },
   {
-    "title": "Historia Krakowa",
-    "oldest": "2026-11-08T22:56:26Z",
-    "edits": 1,
-    "users": [
-      "WojTacz"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 204,
-    "links": 14,
-    "oldid": 79585584,
-    "revid": 81155561
-  },
-  {
     "title": "Aleksiejewka",
     "oldest": "2026-11-08T23:04:05Z",
     "edits": 1,
@@ -154294,20 +153662,6 @@
     "links": 43,
     "oldid": 80773968,
     "revid": 81171480
-  },
-  {
-    "title": "Jerzy Owczarek",
-    "oldest": "2026-11-10T15:14:12Z",
-    "edits": 1,
-    "users": [
-      "~2026-59638-33"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 19,
-    "links": 0,
-    "oldid": 80933801,
-    "revid": 81171598
   },
   {
     "title": "Nowyj Podił",
@@ -166713,21 +166067,6 @@
     "revid": 81249288
   },
   {
-    "title": "Tramwaje w Polsce",
-    "oldest": "2026-11-16T08:44:48Z",
-    "edits": 2,
-    "users": [
-      "~2026-60822-38",
-      "~2026-63613-50"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": 73,
-    "links": 77,
-    "oldid": 80967661,
-    "revid": 81456915
-  },
-  {
     "title": "Adalbert Kuhn",
     "oldest": "2026-11-16T08:47:06Z",
     "edits": 1,
@@ -174919,20 +174258,6 @@
     "revid": 81278185
   },
   {
-    "title": "Wojciech Borkowski",
-    "oldest": "2026-11-20T10:11:54Z",
-    "edits": 1,
-    "users": [
-      "~2026-61208-56"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 14,
-    "links": 10,
-    "oldid": 80672501,
-    "revid": 81278196
-  },
-  {
     "title": "Browar Saskich w Radomiu",
     "oldest": "2026-11-20T10:14:24Z",
     "edits": 1,
@@ -176066,23 +175391,6 @@
     "links": 93,
     "oldid": 81048342,
     "revid": 81295505
-  },
-  {
-    "title": "Droga ekspresowa S11 (Polska)",
-    "oldest": "2026-11-20T19:13:57Z",
-    "edits": 4,
-    "users": [
-      "Malarz pl",
-      "Niedomek",
-      "~2026-56476-56",
-      "~2026-61664-25"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 661,
-    "links": 227,
-    "oldid": 81164068,
-    "revid": 81423193
   },
   {
     "title": "Kathleen E. Woodiwiss",
@@ -186241,20 +185549,6 @@
     "revid": 81362785
   },
   {
-    "title": "Zaburzenia odżywiania",
-    "oldest": "2026-11-24T15:10:18Z",
-    "edits": 1,
-    "users": [
-      "~2026-62156-07"
-    ],
-    "diff": 13,
-    "diff_html": "",
-    "byte_diff": 3287,
-    "links": 91,
-    "oldid": 78618792,
-    "revid": 81362825
-  },
-  {
     "title": "Kościół Nawiedzenia Najświętszej Maryi Panny w Pińczowie",
     "oldest": "2026-11-24T15:13:19Z",
     "edits": 1,
@@ -188009,20 +187303,6 @@
     "links": 47,
     "oldid": 77473013,
     "revid": 81366690
-  },
-  {
-    "title": "Katie McCabe",
-    "oldest": "2026-11-25T03:16:58Z",
-    "edits": 1,
-    "users": [
-      "~2026-62017-92"
-    ],
-    "diff": 16,
-    "diff_html": "",
-    "byte_diff": 95,
-    "links": 41,
-    "oldid": 79843316,
-    "revid": 81366703
   },
   {
     "title": "(20495) Rimavská Sobota",
@@ -195172,20 +194452,6 @@
     "links": 2,
     "oldid": 75379333,
     "revid": 81389187
-  },
-  {
-    "title": "Dżawad Mahdżub",
-    "oldest": "2026-11-28T08:51:33Z",
-    "edits": 1,
-    "users": [
-      "Anonimowy42"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 180,
-    "links": 24,
-    "oldid": 81002725,
-    "revid": 81389289
   },
   {
     "title": "Cmentarz żydowski w Słubicach",
@@ -215858,20 +215124,6 @@
     "links": 37,
     "oldid": 79447575,
     "revid": 81478703
-  },
-  {
-    "title": "Xiu Xiu (zespół muzyczny)",
-    "oldest": "2026-12-09T20:43:21Z",
-    "edits": 2,
-    "users": [
-      "Titanedaughter"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 1112,
-    "links": 10,
-    "oldid": 80915486,
-    "revid": 81478974
   },
   {
     "title": "Wierzbięta z Paniewic",
