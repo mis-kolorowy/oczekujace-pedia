@@ -1,20 +1,5 @@
 [
   {
-    "title": "Mieczysław Pazderski",
-    "oldest": "2026-05-31T00:45:46Z",
-    "edits": 4,
-    "users": [
-      "Lacanforever",
-      "~2026-33760-55"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": 28,
-    "links": 11,
-    "oldid": 79626773,
-    "revid": 79946218
-  },
-  {
     "title": "Trofeum TIM",
     "oldest": "2026-05-31T09:50:10Z",
     "edits": 1,
@@ -27,50 +12,6 @@
     "links": 179,
     "oldid": 68127616,
     "revid": 79879188
-  },
-  {
-    "title": "Tadeusz Krzyżowski",
-    "oldest": "2024-08-29T09:38:04Z",
-    "edits": 3,
-    "users": [
-      "MarcinWie123",
-      "~2026-29297-84"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 235,
-    "links": 1,
-    "oldid": 74641149,
-    "revid": 79884156
-  },
-  {
-    "title": "Józef Trepka",
-    "oldest": "2026-05-31T14:54:54Z",
-    "edits": 4,
-    "users": [
-      "~2026-32279-85"
-    ],
-    "diff": 32,
-    "diff_html": "",
-    "byte_diff": 997,
-    "links": 98,
-    "oldid": 79709223,
-    "revid": 79898651
-  },
-  {
-    "title": "Operacja Wieczna Ciemność",
-    "oldest": "2026-05-31T18:18:06Z",
-    "edits": 3,
-    "users": [
-      "NiktWażny",
-      "~2026-19978-87"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 430,
-    "links": 4,
-    "oldid": 79537041,
-    "revid": 79943625
   },
   {
     "title": "Światopełk-Zawadzcy herbu Lis",
@@ -1582,20 +1523,6 @@
     "revid": 81130359
   },
   {
-    "title": "Ararat (prowincja)",
-    "oldest": "2026-06-10T09:20:24Z",
-    "edits": 2,
-    "users": [
-      "~2026-34131-53"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 116,
-    "links": 123,
-    "oldid": 78500393,
-    "revid": 79963996
-  },
-  {
     "title": "Bitwa o Lwów (1920)",
     "oldest": "2026-06-10T09:43:38Z",
     "edits": 1,
@@ -1608,34 +1535,6 @@
     "links": 670,
     "oldid": 79785061,
     "revid": 79964078
-  },
-  {
-    "title": "Motyw (muzyka)",
-    "oldest": "2026-06-10T09:44:04Z",
-    "edits": 1,
-    "users": [
-      "~2026-34371-55"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 190,
-    "links": 53,
-    "oldid": 67705966,
-    "revid": 79964081
-  },
-  {
-    "title": "Sieć Badawcza Łukasiewicz – Instytut Inżynierii Materiałów Polimerowych i Barwników",
-    "oldest": "2026-06-10T09:59:38Z",
-    "edits": 1,
-    "users": [
-      "~2026-34375-75"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 267,
-    "links": 4,
-    "oldid": 78591046,
-    "revid": 79964161
   },
   {
     "title": "Jacek Sapa",
@@ -1652,92 +1551,6 @@
     "revid": 81149680
   },
   {
-    "title": "Ludolf (książę Saksonii)",
-    "oldest": "2026-06-10T12:35:35Z",
-    "edits": 1,
-    "users": [
-      "~2026-34201-54"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 141,
-    "links": 83,
-    "oldid": 72272354,
-    "revid": 79964892
-  },
-  {
-    "title": "Mieścisko",
-    "oldest": "2026-06-10T12:40:52Z",
-    "edits": 2,
-    "users": [
-      "Emesy",
-      "Stickman1607"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 90,
-    "links": 372,
-    "oldid": 79511004,
-    "revid": 80029312
-  },
-  {
-    "title": "Garaże",
-    "oldest": "2026-06-10T12:43:20Z",
-    "edits": 1,
-    "users": [
-      "~2026-34218-02"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 42,
-    "links": 13,
-    "oldid": 76893567,
-    "revid": 79964942
-  },
-  {
-    "title": "Teresa Chynczewska-Hennel",
-    "oldest": "2026-06-10T14:44:39Z",
-    "edits": 2,
-    "users": [
-      "~2026-23295-42",
-      "~2026-59780-36"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": 846,
-    "links": 11,
-    "oldid": 79135276,
-    "revid": 81180024
-  },
-  {
-    "title": "Roman Czaja",
-    "oldest": "2026-06-10T15:13:51Z",
-    "edits": 1,
-    "users": [
-      "~2026-34366-88"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 19,
-    "links": 16,
-    "oldid": 79045006,
-    "revid": 79965560
-  },
-  {
-    "title": "LVIII Krajowy Festiwal Piosenki Polskiej w Opolu",
-    "oldest": "2026-06-10T15:49:51Z",
-    "edits": 1,
-    "users": [
-      "~2026-34197-53"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 32,
-    "links": 77,
-    "oldid": 71941997,
-    "revid": 79965764
-  },
-  {
     "title": "Marek Stachowski",
     "oldest": "2026-06-10T17:08:01Z",
     "edits": 2,
@@ -1752,77 +1565,6 @@
     "revid": 79966289
   },
   {
-    "title": "Antoni Łazarkiewicz",
-    "oldest": "2026-06-10T17:12:10Z",
-    "edits": 1,
-    "users": [
-      "Wikaymuz"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 181,
-    "links": 60,
-    "oldid": 79489317,
-    "revid": 79966255
-  },
-  {
-    "title": "Fristajł",
-    "oldest": "2026-06-10T17:53:11Z",
-    "edits": 1,
-    "users": [
-      "~2026-34407-87"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -108,
-    "links": 1,
-    "oldid": 71940361,
-    "revid": 79966451
-  },
-  {
-    "title": "Babcię przejechały renifery",
-    "oldest": "2026-06-10T18:01:21Z",
-    "edits": 1,
-    "users": [
-      "~2026-34245-58"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": -251,
-    "links": 9,
-    "oldid": 76893006,
-    "revid": 79966509
-  },
-  {
-    "title": "Haswell (mikroarchitektura)",
-    "oldest": "2026-06-10T18:41:52Z",
-    "edits": 1,
-    "users": [
-      "La197"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 251,
-    "links": 67,
-    "oldid": 60798653,
-    "revid": 79966793
-  },
-  {
-    "title": "Kaby Lake",
-    "oldest": "2026-06-10T18:47:14Z",
-    "edits": 3,
-    "users": [
-      "GrzegorzWykso",
-      "La197"
-    ],
-    "diff": 20,
-    "diff_html": "",
-    "byte_diff": 956,
-    "links": 62,
-    "oldid": 79511204,
-    "revid": 79972843
-  },
-  {
     "title": "Andriej Mieluch",
     "oldest": "2026-06-10T18:51:05Z",
     "edits": 6,
@@ -1835,48 +1577,6 @@
     "links": 2,
     "oldid": 79952668,
     "revid": 81472083
-  },
-  {
-    "title": "Katarzyna Lesing",
-    "oldest": "2026-06-10T18:59:07Z",
-    "edits": 2,
-    "users": [
-      "Kama95"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 64,
-    "links": 13,
-    "oldid": 78436206,
-    "revid": 79966902
-  },
-  {
-    "title": "Monika Banaś",
-    "oldest": "2026-06-10T18:59:53Z",
-    "edits": 1,
-    "users": [
-      "~2026-34399-28"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 376,
-    "links": 0,
-    "oldid": 79093276,
-    "revid": 79966894
-  },
-  {
-    "title": "VW typ 166 Schwimmwagen",
-    "oldest": "2026-06-10T19:10:26Z",
-    "edits": 1,
-    "users": [
-      "Bohdan Stefanos"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 236,
-    "links": 142,
-    "oldid": 79575903,
-    "revid": 79967004
   },
   {
     "title": "Westley Allan Dodd",
@@ -45016,20 +44716,6 @@
     "revid": 80315645
   },
   {
-    "title": "Marzena Świgoń",
-    "oldest": "2026-08-02T08:02:13Z",
-    "edits": 4,
-    "users": [
-      "Profuserka"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": 867,
-    "links": 1,
-    "oldid": 78866562,
-    "revid": 80315830
-  },
-  {
     "title": "Hallstatt",
     "oldest": "2026-08-02T08:10:55Z",
     "edits": 7,
@@ -67571,22 +67257,6 @@
     "links": 4,
     "oldid": 77686265,
     "revid": 80547860
-  },
-  {
-    "title": "Lista Kawalerów Orderu Uśmiechu",
-    "oldest": "2026-08-27T06:41:15Z",
-    "edits": 3,
-    "users": [
-      "Integracja",
-      "~2026-47329-37",
-      "~2026-52908-22"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 84,
-    "links": 12,
-    "oldid": 78831559,
-    "revid": 80869220
   },
   {
     "title": "Halberstam",
@@ -128397,20 +128067,6 @@
     "links": 7,
     "oldid": 79534965,
     "revid": 81045437
-  },
-  {
-    "title": "Tadeusz Miciński",
-    "oldest": "2026-10-23T07:40:29Z",
-    "edits": 1,
-    "users": [
-      "~2026-56567-56"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 301,
-    "links": 143,
-    "oldid": 80738218,
-    "revid": 81036586
   },
   {
     "title": "Baturyn",
@@ -193855,20 +193511,6 @@
     "revid": 81382439
   },
   {
-    "title": "Ksawery",
-    "oldest": "2026-11-27T07:32:45Z",
-    "edits": 1,
-    "users": [
-      "~2026-62374-85"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 41,
-    "links": 10,
-    "oldid": 81343682,
-    "revid": 81382484
-  },
-  {
     "title": "Sterylizacja (mikrobiologia)",
     "oldest": "2026-11-27T07:52:46Z",
     "edits": 1,
@@ -215324,20 +214966,6 @@
     "revid": 81475869
   },
   {
-    "title": "Dach namiotowy",
-    "oldest": "2026-12-09T12:34:57Z",
-    "edits": 2,
-    "users": [
-      "Szymon Staniec"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 306,
-    "links": 536,
-    "oldid": 78431849,
-    "revid": 81475892
-  },
-  {
     "title": "Xiaomi Mi Smart Band",
     "oldest": "2026-12-09T12:35:41Z",
     "edits": 1,
@@ -218689,20 +218317,6 @@
     "links": 2,
     "oldid": 78117364,
     "revid": 81485968
-  },
-  {
-    "title": "Dworzec Centralny im. Stanisława Moniuszki",
-    "oldest": "2026-12-10T22:12:26Z",
-    "edits": 1,
-    "users": [
-      "Tom5551"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 31,
-    "links": 73,
-    "oldid": 80786577,
-    "revid": 81485778
   },
   {
     "title": "Czarodziej z Harlemu",
