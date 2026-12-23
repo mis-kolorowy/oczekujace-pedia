@@ -278,20 +278,6 @@
     "revid": 80070059
   },
   {
-    "title": "Saraj (Złota Orda)",
-    "oldest": "2026-06-03T22:55:26Z",
-    "edits": 1,
-    "users": [
-      "Squik1945"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -2,
-    "links": 82,
-    "oldid": 69286364,
-    "revid": 79928674
-  },
-  {
     "title": "Neoklasycyzm w muzyce",
     "oldest": "2026-06-04T01:52:49Z",
     "edits": 3,
@@ -683,21 +669,6 @@
     "links": 16,
     "oldid": 77565907,
     "revid": 79946208
-  },
-  {
-    "title": "Charlotte",
-    "oldest": "2026-06-07T11:11:58Z",
-    "edits": 9,
-    "users": [
-      "Sebastian Szczepanski",
-      "~2026-56856-68"
-    ],
-    "diff": 10,
-    "diff_html": "",
-    "byte_diff": 147,
-    "links": 478,
-    "oldid": 77408920,
-    "revid": 81038671
   },
   {
     "title": "Brzostek (gmina)",
@@ -3909,20 +3880,6 @@
     "revid": 79997058
   },
   {
-    "title": "Eazy-Duz-It",
-    "oldest": "2026-06-15T10:57:45Z",
-    "edits": 1,
-    "users": [
-      "~2026-35014-97"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 0,
-    "links": 14,
-    "oldid": 78622080,
-    "revid": 79997261
-  },
-  {
     "title": "Kościół Narodzenia Najświętszej Maryi Panny w Pyzdrach",
     "oldest": "2026-06-15T11:08:05Z",
     "edits": 5,
@@ -4084,20 +4041,6 @@
     "links": 301,
     "oldid": 79844491,
     "revid": 79999266
-  },
-  {
-    "title": "Cerkiew Zaśnięcia Najświętszej Maryi Panny w Hrubieszowie",
-    "oldest": "2026-06-15T17:18:02Z",
-    "edits": 1,
-    "users": [
-      "~2026-35184-86"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 1,
-    "links": 36,
-    "oldid": 79714027,
-    "revid": 79999513
   },
   {
     "title": "Antoni C. Mituś",
@@ -86524,20 +86467,6 @@
     "revid": 80715801
   },
   {
-    "title": "Charalambos Kostulas",
-    "oldest": "2026-09-13T17:11:30Z",
-    "edits": 1,
-    "users": [
-      "RafaEl030794"
-    ],
-    "diff": 17,
-    "diff_html": "",
-    "byte_diff": -98,
-    "links": 5,
-    "oldid": 78917461,
-    "revid": 80715877
-  },
-  {
     "title": "Nauki Dua-Khety",
     "oldest": "2026-09-13T17:54:47Z",
     "edits": 1,
@@ -113015,20 +112944,6 @@
     "revid": 80943037
   },
   {
-    "title": "Waryński Grupa Holdingowa",
-    "oldest": "2026-10-10T16:41:10Z",
-    "edits": 1,
-    "users": [
-      "Pediewiki"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 980,
-    "links": 17,
-    "oldid": 80238707,
-    "revid": 80943164
-  },
-  {
     "title": "Sprawa dla reportera",
     "oldest": "2026-10-10T16:43:55Z",
     "edits": 1,
@@ -128385,21 +128300,6 @@
     "revid": 81052995
   },
   {
-    "title": "Świadomy sen",
-    "oldest": "2026-10-24T08:13:05Z",
-    "edits": 2,
-    "users": [
-      "~2026-56829-69",
-      "~2026-62920-89"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 1,
-    "links": 52,
-    "oldid": 79965723,
-    "revid": 81410070
-  },
-  {
     "title": "Przewodnik (stopień instruktorski)",
     "oldest": "2026-10-24T08:23:03Z",
     "edits": 1,
@@ -136705,20 +136605,6 @@
     "revid": 81081411
   },
   {
-    "title": "Krzysztof Goniewicz",
-    "oldest": "2026-10-29T14:32:34Z",
-    "edits": 1,
-    "users": [
-      "Kkk2019"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 3056,
-    "links": 0,
-    "oldid": 80804647,
-    "revid": 81081415
-  },
-  {
     "title": "Wojskowe Centrum Kształcenia Medycznego",
     "oldest": "2026-10-29T14:53:51Z",
     "edits": 1,
@@ -143918,20 +143804,6 @@
     "revid": 81125419
   },
   {
-    "title": "Thomas Picton",
-    "oldest": "2026-11-04T12:11:15Z",
-    "edits": 1,
-    "users": [
-      "~2026-58388-40"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 110,
-    "links": 9,
-    "oldid": 81074563,
-    "revid": 81125465
-  },
-  {
     "title": "Beskid Andrychów",
     "oldest": "2026-11-04T12:24:47Z",
     "edits": 41,
@@ -147038,20 +146910,6 @@
     "links": 55,
     "oldid": 80482328,
     "revid": 81139023
-  },
-  {
-    "title": "Roman Herman (chirurg)",
-    "oldest": "2026-11-06T12:42:38Z",
-    "edits": 1,
-    "users": [
-      "~2026-58928-59"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 417,
-    "links": 1,
-    "oldid": 79092650,
-    "revid": 81139036
   },
   {
     "title": "Schafkopf",
@@ -150241,20 +150099,6 @@
     "revid": 81151832
   },
   {
-    "title": "Wielichowo",
-    "oldest": "2026-11-08T14:18:39Z",
-    "edits": 1,
-    "users": [
-      "Makaron77"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 248,
-    "links": 258,
-    "oldid": 81143300,
-    "revid": 81151849
-  },
-  {
     "title": "Wing Commander (seria)",
     "oldest": "2026-11-08T14:18:44Z",
     "edits": 2,
@@ -152862,20 +152706,6 @@
     "revid": 81168201
   },
   {
-    "title": "Marian Pasko",
-    "oldest": "2026-11-10T08:33:22Z",
-    "edits": 1,
-    "users": [
-      "~2026-59334-53"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": -4,
-    "links": 3,
-    "oldid": 79145699,
-    "revid": 81168198
-  },
-  {
     "title": "Lodołamacze",
     "oldest": "2026-11-10T08:36:18Z",
     "edits": 1,
@@ -153229,20 +153059,6 @@
     "revid": 81169629
   },
   {
-    "title": "Marian Piech",
-    "oldest": "2026-11-10T11:58:52Z",
-    "edits": 1,
-    "users": [
-      "~2026-59594-29"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": -34,
-    "links": 9,
-    "oldid": 80508784,
-    "revid": 81169747
-  },
-  {
     "title": "Szewczenko Persze",
     "oldest": "2026-11-10T12:06:36Z",
     "edits": 1,
@@ -153452,20 +153268,6 @@
     "links": 6,
     "oldid": 80788004,
     "revid": 81170485
-  },
-  {
-    "title": "Krzysztof Prawdzic",
-    "oldest": "2026-11-10T13:14:23Z",
-    "edits": 1,
-    "users": [
-      "~2026-59594-29"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": -34,
-    "links": 1,
-    "oldid": 79770159,
-    "revid": 81170494
   },
   {
     "title": "HAARP",
@@ -153848,20 +153650,6 @@
     "links": 117,
     "oldid": 79506278,
     "revid": 81172441
-  },
-  {
-    "title": "Władysław Ratyński",
-    "oldest": "2026-11-10T16:54:45Z",
-    "edits": 1,
-    "users": [
-      "~2026-59594-29"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": 185,
-    "links": 2,
-    "oldid": 79140735,
-    "revid": 81172463
   },
   {
     "title": "Forum Młodych Ludowców",
@@ -174012,20 +173800,6 @@
     "links": 588,
     "oldid": 81051353,
     "revid": 81440991
-  },
-  {
-    "title": "Opowieść wigilijna",
-    "oldest": "2026-11-20T09:02:37Z",
-    "edits": 1,
-    "users": [
-      "Katkatma"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 82,
-    "links": 114,
-    "oldid": 81208456,
-    "revid": 81277811
   },
   {
     "title": "Jacht Klub Marynarki Wojennej „Kotwica”",
@@ -214759,20 +214533,6 @@
     "revid": 81477836
   },
   {
-    "title": "Liceum Muzyczne im. Karola Szymanowskiego w Warszawie",
-    "oldest": "2026-12-09T18:42:03Z",
-    "edits": 1,
-    "users": [
-      "~2026-64387-18"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": -13,
-    "links": 25,
-    "oldid": 76174170,
-    "revid": 81477866
-  },
-  {
     "title": "Testament życia",
     "oldest": "2026-12-09T18:51:06Z",
     "edits": 1,
@@ -214884,20 +214644,6 @@
     "links": 116,
     "oldid": 78612879,
     "revid": 81478133
-  },
-  {
-    "title": "Tomasz Wojdacz",
-    "oldest": "2026-12-09T19:31:21Z",
-    "edits": 2,
-    "users": [
-      "~2026-64341-34"
-    ],
-    "diff": 54,
-    "diff_html": "",
-    "byte_diff": -48,
-    "links": 1,
-    "oldid": 80195901,
-    "revid": 81478659
   },
   {
     "title": "Franciszek Przybylski (bokser)",
