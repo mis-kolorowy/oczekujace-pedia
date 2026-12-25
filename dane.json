@@ -1,163 +1,5 @@
 [
   {
-    "title": "Kościół św. Stanisława w Żytowiecku",
-    "oldest": "2026-06-07T23:29:17Z",
-    "edits": 3,
-    "users": [
-      "Malarz pl",
-      "~2026-33659-60"
-    ],
-    "diff": 21,
-    "diff_html": "",
-    "byte_diff": 125,
-    "links": 2,
-    "oldid": 76411220,
-    "revid": 79952012
-  },
-  {
-    "title": "Rozgrywki wyższych sfer",
-    "oldest": "2026-06-08T05:28:49Z",
-    "edits": 1,
-    "users": [
-      "Ceccipponalaparruccona"
-    ],
-    "diff": 8,
-    "diff_html": "",
-    "byte_diff": 76,
-    "links": 2,
-    "oldid": 78177209,
-    "revid": 79951102
-  },
-  {
-    "title": "Wielkanocny Festiwal Ludwiga van Beethovena",
-    "oldest": "2026-06-08T06:31:55Z",
-    "edits": 3,
-    "users": [
-      "~2026-33621-00",
-      "~2026-36517-51"
-    ],
-    "diff": 27,
-    "diff_html": "",
-    "byte_diff": 1412,
-    "links": 23,
-    "oldid": 77269337,
-    "revid": 80061843
-  },
-  {
-    "title": "Barbey",
-    "oldest": "2026-06-08T06:43:04Z",
-    "edits": 3,
-    "users": [
-      "MalarzBOT",
-      "MastiBot",
-      "Zeromiwo"
-    ],
-    "diff": 19,
-    "diff_html": "",
-    "byte_diff": 1729,
-    "links": 177,
-    "oldid": 70631623,
-    "revid": 81278926
-  },
-  {
-    "title": "Sparta Kazimierza Wielka",
-    "oldest": "2026-06-08T07:56:57Z",
-    "edits": 3,
-    "users": [
-      "Pacynka malarza",
-      "~2026-33901-23",
-      "~2026-44831-15"
-    ],
-    "diff": 10,
-    "diff_html": "",
-    "byte_diff": 76,
-    "links": 92,
-    "oldid": 79876445,
-    "revid": 80446406
-  },
-  {
-    "title": "Karta praw języka francuskiego w Quebecu",
-    "oldest": "2026-06-08T08:00:26Z",
-    "edits": 5,
-    "users": [
-      "Ignasiak",
-      "MalarzBOT",
-      "Zofashion"
-    ],
-    "diff": 240,
-    "diff_html": "",
-    "byte_diff": 45994,
-    "links": 3,
-    "oldid": 76281183,
-    "revid": 80473101
-  },
-  {
-    "title": "Puentylizm",
-    "oldest": "2026-06-08T08:06:29Z",
-    "edits": 6,
-    "users": [
-      "Malarz pl",
-      "MalarzBOT",
-      "Nataszaz",
-      "PBbot",
-      "Score Beethoven"
-    ],
-    "diff": 72,
-    "diff_html": "",
-    "byte_diff": 11623,
-    "links": 90,
-    "oldid": 79687417,
-    "revid": 80804002
-  },
-  {
-    "title": "École nationale d’administration",
-    "oldest": "2026-06-08T08:10:26Z",
-    "edits": 5,
-    "users": [
-      "EmptyBot",
-      "MalarzBOT",
-      "Pinacotecus",
-      "Zoska5kowska"
-    ],
-    "diff": 86,
-    "diff_html": "",
-    "byte_diff": 10872,
-    "links": 181,
-    "oldid": 77964839,
-    "revid": 81425866
-  },
-  {
-    "title": "Kalina (województwo śląskie)",
-    "oldest": "2026-06-08T14:29:22Z",
-    "edits": 2,
-    "users": [
-      "Laptopowy Kszok89"
-    ],
-    "diff": 25,
-    "diff_html": "",
-    "byte_diff": 2457,
-    "links": 35,
-    "oldid": 79890582,
-    "revid": 80145252
-  },
-  {
-    "title": "Inwazja potworów",
-    "oldest": "2026-06-08T14:44:01Z",
-    "edits": 4,
-    "users": [
-      "MalarzBOT",
-      "OGPawlis",
-      "~2026-33879-42",
-      "~2026-46903-79"
-    ],
-    "diff": 73,
-    "diff_html": "",
-    "byte_diff": 8131,
-    "links": 94,
-    "oldid": 79831806,
-    "revid": 80678692
-  },
-  {
     "title": "Jarosław Porazinski",
     "oldest": "2026-06-08T16:30:26Z",
     "edits": 2,
@@ -170,22 +12,6 @@
     "links": 12,
     "oldid": 79045060,
     "revid": 80085115
-  },
-  {
-    "title": "PT-94",
-    "oldest": "2026-06-08T17:21:07Z",
-    "edits": 6,
-    "users": [
-      "EmptyBot",
-      "Malarz pl",
-      "Pancerniak"
-    ],
-    "diff": 110,
-    "diff_html": "",
-    "byte_diff": 9689,
-    "links": 172,
-    "oldid": 76956802,
-    "revid": 80354135
   },
   {
     "title": "Piasek (wyspa)",
@@ -215,20 +41,6 @@
     "links": 6,
     "oldid": 79953869,
     "revid": 80837409
-  },
-  {
-    "title": "Pogodno (zajezdnia tramwajowa)",
-    "oldest": "2026-06-08T20:18:26Z",
-    "edits": 3,
-    "users": [
-      "Konrad681"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 18,
-    "links": 38,
-    "oldid": 79738251,
-    "revid": 81083282
   },
   {
     "title": "Gallipoli (miasto w Turcji)",
@@ -311,20 +123,6 @@
     "revid": 79959167
   },
   {
-    "title": "The Used",
-    "oldest": "2026-06-09T11:09:55Z",
-    "edits": 1,
-    "users": [
-      "Sroyska"
-    ],
-    "diff": 217,
-    "diff_html": "",
-    "byte_diff": -3073,
-    "links": 41,
-    "oldid": 78420718,
-    "revid": 79959263
-  },
-  {
     "title": "Stanisław Krawczyk (pilot)",
     "oldest": "2026-06-09T11:34:20Z",
     "edits": 4,
@@ -352,20 +150,6 @@
     "links": 222,
     "oldid": 78885840,
     "revid": 79959386
-  },
-  {
-    "title": "Litewskie odrodzenie narodowe",
-    "oldest": "2026-06-09T11:55:26Z",
-    "edits": 2,
-    "users": [
-      "Bartek1234678"
-    ],
-    "diff": 8,
-    "diff_html": "",
-    "byte_diff": -340,
-    "links": 12,
-    "oldid": 78855741,
-    "revid": 79959481
   },
   {
     "title": "Ivar Dominik",
@@ -450,20 +234,6 @@
     "revid": 80344158
   },
   {
-    "title": "Miejskie Przedsiębiorstwo Komunikacyjne w Łomży",
-    "oldest": "2026-06-09T19:24:19Z",
-    "edits": 2,
-    "users": [
-      "PolishBrit"
-    ],
-    "diff": 17,
-    "diff_html": "",
-    "byte_diff": 554,
-    "links": 3,
-    "oldid": 76933151,
-    "revid": 79961789
-  },
-  {
     "title": "Robert Kozielski",
     "oldest": "2026-06-09T19:52:45Z",
     "edits": 8,
@@ -543,20 +313,6 @@
     "links": 5,
     "oldid": 78500600,
     "revid": 80350087
-  },
-  {
-    "title": "Odyniec (herb szlachecki)",
-    "oldest": "2026-06-10T00:39:21Z",
-    "edits": 1,
-    "users": [
-      "~2026-34221-93"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 10,
-    "links": 15,
-    "oldid": 79893261,
-    "revid": 79962744
   },
   {
     "title": "Stowarzyszenie im. Ludwiga van Beethovena",
@@ -945,25 +701,6 @@
     "revid": 80632648
   },
   {
-    "title": "Translation lookaside buffer",
-    "oldest": "2026-06-11T20:40:42Z",
-    "edits": 7,
-    "users": [
-      "Fisher125",
-      "MalarzBOT",
-      "Mkosior",
-      "Polski Andrzejek",
-      "Stokrotka9",
-      "Wawrzec (nowe konto)"
-    ],
-    "diff": 10,
-    "diff_html": "",
-    "byte_diff": 1465,
-    "links": 5,
-    "oldid": 50268749,
-    "revid": 80163217
-  },
-  {
     "title": "Veni, vidi, vici",
     "oldest": "2026-06-11T21:34:32Z",
     "edits": 2,
@@ -993,20 +730,6 @@
     "revid": 80651707
   },
   {
-    "title": "Święta Anna (województwo śląskie)",
-    "oldest": "2026-06-11T21:45:48Z",
-    "edits": 2,
-    "users": [
-      "Blackamadeo"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 391,
-    "links": 52,
-    "oldid": 78386954,
-    "revid": 80510920
-  },
-  {
     "title": "Symulakr",
     "oldest": "2026-06-11T21:47:57Z",
     "edits": 3,
@@ -1021,21 +744,6 @@
     "links": 10,
     "oldid": 79896074,
     "revid": 81399391
-  },
-  {
-    "title": "Destiny (zespół muzyczny)",
-    "oldest": "2026-06-11T22:30:03Z",
-    "edits": 5,
-    "users": [
-      "~2026-34618-88",
-      "~2026-58552-55"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 48,
-    "links": 3,
-    "oldid": 79389508,
-    "revid": 81121498
   },
   {
     "title": "Ulica Lubelska w Chełmie",
@@ -1066,49 +774,6 @@
     "links": 2,
     "oldid": 79353785,
     "revid": 79976722
-  },
-  {
-    "title": "System oznaczeń statków powietrznych USA",
-    "oldest": "2026-06-12T06:47:16Z",
-    "edits": 2,
-    "users": [
-      "~2026-34684-12"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 4,
-    "links": 15,
-    "oldid": 79369421,
-    "revid": 79976754
-  },
-  {
-    "title": "Roman Duszek",
-    "oldest": "2026-06-12T07:14:01Z",
-    "edits": 1,
-    "users": [
-      "Helena.augustyna"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 337,
-    "links": 11,
-    "oldid": 79348033,
-    "revid": 79976826
-  },
-  {
-    "title": "Wanda Węgierska",
-    "oldest": "2026-06-12T07:16:04Z",
-    "edits": 2,
-    "users": [
-      "MPdwa",
-      "Majonez truskawkowy"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 191,
-    "links": 4,
-    "oldid": 77423222,
-    "revid": 80332653
   },
   {
     "title": "Aldona Morawiec",
@@ -1143,20 +808,6 @@
     "revid": 81118868
   },
   {
-    "title": "Osiedle Europejskie",
-    "oldest": "2026-06-12T09:17:22Z",
-    "edits": 1,
-    "users": [
-      "~2026-34703-32"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 348,
-    "links": 23,
-    "oldid": 78542052,
-    "revid": 79977356
-  },
-  {
     "title": "Wyższa Szkoła Administracji Publicznej w Kielcach",
     "oldest": "2026-06-12T09:22:52Z",
     "edits": 1,
@@ -1169,20 +820,6 @@
     "links": 27,
     "oldid": 78830506,
     "revid": 79977376
-  },
-  {
-    "title": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2023/1230",
-    "oldest": "2026-06-12T09:45:04Z",
-    "edits": 1,
-    "users": [
-      "Leszek Gularek"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 292,
-    "links": 1,
-    "oldid": 75452492,
-    "revid": 79977568
   },
   {
     "title": "Perła Wielkiej Wartości",
@@ -1199,21 +836,6 @@
     "revid": 79977695
   },
   {
-    "title": "Project Regeneration Vol. 1",
-    "oldest": "2026-06-12T10:59:52Z",
-    "edits": 2,
-    "users": [
-      "EmptyBot",
-      "~2026-33566-86"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": -131,
-    "links": 25,
-    "oldid": 74363975,
-    "revid": 81368843
-  },
-  {
     "title": "Costantino Belluscio",
     "oldest": "2026-06-12T11:20:08Z",
     "edits": 2,
@@ -1228,20 +850,6 @@
     "revid": 79978653
   },
   {
-    "title": "Parafia św. Mikołaja w Drohiczynie",
-    "oldest": "2026-06-12T11:30:50Z",
-    "edits": 1,
-    "users": [
-      "~2026-34634-29"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -8,
-    "links": 20,
-    "oldid": 79139465,
-    "revid": 79978712
-  },
-  {
     "title": "Oswald Frank",
     "oldest": "2026-06-12T11:50:37Z",
     "edits": 15,
@@ -1254,21 +862,6 @@
     "links": 16,
     "oldid": 79742789,
     "revid": 80139569
-  },
-  {
-    "title": "Przedsiębiorstwo Komunikacji Samochodowej w Elblągu",
-    "oldest": "2026-06-12T11:51:16Z",
-    "edits": 2,
-    "users": [
-      "~2026-34651-59",
-      "~2026-53081-74"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 36,
-    "links": 4,
-    "oldid": 79874634,
-    "revid": 80883106
   },
   {
     "title": "Messier 40",
@@ -1328,20 +921,6 @@
     "revid": 80848856
   },
   {
-    "title": "Claus Jensen",
-    "oldest": "2026-06-12T14:39:08Z",
-    "edits": 1,
-    "users": [
-      "ImHarmless"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -111,
-    "links": 41,
-    "oldid": 79428041,
-    "revid": 79979749
-  },
-  {
     "title": "Monika Dymska",
     "oldest": "2026-06-12T14:43:17Z",
     "edits": 1,
@@ -1354,64 +933,6 @@
     "links": 7,
     "oldid": 79839974,
     "revid": 79979759
-  },
-  {
-    "title": "Konstanty Plisowski",
-    "oldest": "2026-06-12T15:19:22Z",
-    "edits": 2,
-    "users": [
-      "EmptyBot",
-      "~2026-34457-21"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 78,
-    "links": 70,
-    "oldid": 79286333,
-    "revid": 80244214
-  },
-  {
-    "title": "MC88100",
-    "oldest": "2026-06-12T16:50:33Z",
-    "edits": 1,
-    "users": [
-      "~2026-34683-26"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 112,
-    "links": 26,
-    "oldid": 76416901,
-    "revid": 79980338
-  },
-  {
-    "title": "Puchar Karaibów w piłce nożnej",
-    "oldest": "2026-06-12T17:55:45Z",
-    "edits": 2,
-    "users": [
-      "Ksaveriusz",
-      "MalarzBOT"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 192,
-    "links": 172,
-    "oldid": 74894999,
-    "revid": 79984126
-  },
-  {
-    "title": "Łobżonka (rzeka)",
-    "oldest": "2026-06-12T17:59:13Z",
-    "edits": 3,
-    "users": [
-      "~2026-34666-93"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": -4,
-    "links": 29,
-    "oldid": 73323041,
-    "revid": 79980577
   },
   {
     "title": "Lista odcinków serialu The Expanse",
@@ -1443,21 +964,6 @@
     "revid": 81414414
   },
   {
-    "title": "Sojusz Sahry Wagenknecht",
-    "oldest": "2026-06-12T20:05:15Z",
-    "edits": 2,
-    "users": [
-      "~2026-27382-22",
-      "~2026-58688-06"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 23,
-    "links": 48,
-    "oldid": 79007397,
-    "revid": 81127928
-  },
-  {
     "title": "Enterprise Content Management",
     "oldest": "2026-06-12T20:13:17Z",
     "edits": 6,
@@ -1472,20 +978,6 @@
     "links": 8,
     "oldid": 79242747,
     "revid": 80758822
-  },
-  {
-    "title": "Moneybagg Yo",
-    "oldest": "2026-06-12T20:39:48Z",
-    "edits": 1,
-    "users": [
-      "~2026-34594-00"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 14,
-    "links": 10,
-    "oldid": 72950712,
-    "revid": 79981065
   },
   {
     "title": "Rewanż Godzilli",
@@ -1861,21 +1353,6 @@
     "links": 93,
     "oldid": 79981641,
     "revid": 79995614
-  },
-  {
-    "title": "KoLiber",
-    "oldest": "2026-06-13T12:33:33Z",
-    "edits": 2,
-    "users": [
-      "~2026-34728-58",
-      "~2026-35141-45"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 48,
-    "links": 47,
-    "oldid": 77253509,
-    "revid": 79997372
   },
   {
     "title": "Roman Fulneczek",
@@ -2611,21 +2088,6 @@
     "links": 98,
     "oldid": 79324595,
     "revid": 79991665
-  },
-  {
-    "title": "Dawid Bieńkowski",
-    "oldest": "2026-06-14T16:40:47Z",
-    "edits": 3,
-    "users": [
-      "HelenaLena1984",
-      "MalarzBOT"
-    ],
-    "diff": 29,
-    "diff_html": "",
-    "byte_diff": -141,
-    "links": 12,
-    "oldid": 79954606,
-    "revid": 80214207
   },
   {
     "title": "Anna Stanisławska",
@@ -19699,23 +19161,6 @@
     "revid": 81222669
   },
   {
-    "title": "Twaróg",
-    "oldest": "2026-07-09T16:10:48Z",
-    "edits": 4,
-    "users": [
-      "23IVAN",
-      "MalarzBOT",
-      "~2026-26932-19",
-      "~2026-38961-04"
-    ],
-    "diff": 483,
-    "diff_html": "",
-    "byte_diff": 21906,
-    "links": 135,
-    "oldid": 79170321,
-    "revid": 81238504
-  },
-  {
     "title": "Andrzej Lubowski",
     "oldest": "2026-07-09T16:18:11Z",
     "edits": 4,
@@ -25721,20 +25166,6 @@
     "links": 46,
     "oldid": 79984266,
     "revid": 80195894
-  },
-  {
-    "title": "Ryszard Pieńkowski",
-    "oldest": "2026-07-16T14:42:52Z",
-    "edits": 1,
-    "users": [
-      "~2026-39974-46"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 142,
-    "links": 5,
-    "oldid": 77549187,
-    "revid": 80195984
   },
   {
     "title": "Kurier Ostrowski",
@@ -38159,21 +37590,6 @@
     "revid": 80287617
   },
   {
-    "title": "Legnica Północna",
-    "oldest": "2026-07-28T15:26:11Z",
-    "edits": 2,
-    "users": [
-      "Janokolejarz",
-      "~2026-40672-43"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 48,
-    "links": 21,
-    "oldid": 78868663,
-    "revid": 80804367
-  },
-  {
     "title": "Wałbrzych Szczawienko",
     "oldest": "2026-07-28T15:38:53Z",
     "edits": 6,
@@ -41167,34 +40583,6 @@
     "links": 95,
     "oldid": 77250909,
     "revid": 80326548
-  },
-  {
-    "title": "Malinie (województwo podkarpackie)",
-    "oldest": "2026-07-31T13:34:14Z",
-    "edits": 1,
-    "users": [
-      "Fokeuu"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 584,
-    "links": 26,
-    "oldid": 79554214,
-    "revid": 80306425
-  },
-  {
-    "title": "Tuszów Narodowy (gmina)",
-    "oldest": "2026-07-31T14:15:54Z",
-    "edits": 1,
-    "users": [
-      "Fokeuu"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": 140,
-    "links": 111,
-    "oldid": 78428747,
-    "revid": 80306637
   },
   {
     "title": "DJ Kostek",
@@ -44965,21 +44353,6 @@
     "links": 6,
     "oldid": 79829827,
     "revid": 80330099
-  },
-  {
-    "title": "Zadie Smith",
-    "oldest": "2026-08-04T07:01:10Z",
-    "edits": 2,
-    "users": [
-      "Mirabelka4",
-      "Odplewiacz"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 616,
-    "links": 32,
-    "oldid": 74658577,
-    "revid": 80816725
   },
   {
     "title": "Maria Ejchart",
@@ -53128,20 +52501,6 @@
     "links": 9,
     "oldid": 79229393,
     "revid": 81454430
-  },
-  {
-    "title": "Zamiejscowy Wydział Administracji Uniwersytetu Szczecińskiego w Jarocinie",
-    "oldest": "2026-08-13T02:36:02Z",
-    "edits": 2,
-    "users": [
-      "Micga"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 9,
-    "links": 19,
-    "oldid": 74188612,
-    "revid": 80428134
   },
   {
     "title": "Układ z Schengen",
@@ -105849,21 +105208,6 @@
     "revid": 80896937
   },
   {
-    "title": "Podział administracyjny Wrocławia",
-    "oldest": "2026-10-04T18:09:22Z",
-    "edits": 3,
-    "users": [
-      "DDssssssd",
-      "~2026-53362-21"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 7,
-    "links": 131,
-    "oldid": 80144091,
-    "revid": 80897034
-  },
-  {
     "title": "Zemsta Różowej Pantery",
     "oldest": "2026-10-04T18:12:42Z",
     "edits": 1,
@@ -110014,20 +109358,6 @@
     "links": 31,
     "oldid": 79607014,
     "revid": 81446939
-  },
-  {
-    "title": "Paleologowie",
-    "oldest": "2026-10-08T13:08:47Z",
-    "edits": 1,
-    "users": [
-      "Sosnay"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 258,
-    "links": 337,
-    "oldid": 80799212,
-    "revid": 80928995
   },
   {
     "title": "Miecznik (urząd)",
@@ -135695,21 +135025,6 @@
     "links": 240,
     "oldid": 73432285,
     "revid": 81083492
-  },
-  {
-    "title": "Marta Kolendowska-Matejczuk",
-    "oldest": "2026-10-29T21:08:07Z",
-    "edits": 2,
-    "users": [
-      "Pacynka malarza",
-      "~2026-57778-18"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": 2,
-    "links": 0,
-    "oldid": 80471266,
-    "revid": 81085678
   },
   {
     "title": "Wołodijiwci (rejon mohylowski)",
@@ -167808,20 +167123,6 @@
     "revid": 81262490
   },
   {
-    "title": "Maria Paszyńska",
-    "oldest": "2026-11-18T18:44:35Z",
-    "edits": 1,
-    "users": [
-      "RudaLisica"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 219,
-    "links": 4,
-    "oldid": 79785415,
-    "revid": 81262501
-  },
-  {
     "title": "Kot cornish rex",
     "oldest": "2026-11-18T18:51:20Z",
     "edits": 1,
@@ -168830,20 +168131,6 @@
     "links": 68,
     "oldid": 81161322,
     "revid": 81346988
-  },
-  {
-    "title": "Edward III",
-    "oldest": "2026-11-19T03:40:38Z",
-    "edits": 1,
-    "users": [
-      "RicLightning"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -3,
-    "links": 362,
-    "oldid": 80938568,
-    "revid": 81266425
   },
   {
     "title": "Gianni Zuiverloon",
@@ -172597,20 +171884,6 @@
     "links": 8,
     "oldid": 81276139,
     "revid": 81283029
-  },
-  {
-    "title": "Stacja Narciarska Kasina w Kasinie Wielkiej",
-    "oldest": "2026-11-20T13:31:32Z",
-    "edits": 1,
-    "users": [
-      "A2905agii"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 194,
-    "links": 5,
-    "oldid": 79696525,
-    "revid": 81283239
   },
   {
     "title": "Rzeźba organiczna",
@@ -185796,21 +185069,6 @@
     "revid": 81369653
   },
   {
-    "title": "Andrzej Gawliński",
-    "oldest": "2026-11-25T13:59:49Z",
-    "edits": 2,
-    "users": [
-      "MastiBot",
-      "Mateuszmon"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": -35,
-    "links": 14,
-    "oldid": 81369717,
-    "revid": 81440523
-  },
-  {
     "title": "Kosternik leśniak",
     "oldest": "2026-11-25T14:01:51Z",
     "edits": 2,
@@ -196157,21 +195415,6 @@
     "revid": 81406194
   },
   {
-    "title": "María Gabriela Isler",
-    "oldest": "2026-11-30T10:54:46Z",
-    "edits": 4,
-    "users": [
-      "Eremonov",
-      "Malarz pl"
-    ],
-    "diff": 23,
-    "diff_html": "",
-    "byte_diff": 5095,
-    "links": 81,
-    "oldid": 75359008,
-    "revid": 81478571
-  },
-  {
     "title": "Bydgoskie Zakłady Elektromechaniczne „Belma”",
     "oldest": "2026-11-30T10:58:44Z",
     "edits": 2,
@@ -198725,21 +197968,6 @@
     "links": 348,
     "oldid": 81110038,
     "revid": 81417190
-  },
-  {
-    "title": "Tramwaje w Górnośląsko-Zagłębiowskiej Metropolii",
-    "oldest": "2026-12-01T17:56:43Z",
-    "edits": 3,
-    "users": [
-      "KujKuń",
-      "~2026-51864-31"
-    ],
-    "diff": 79,
-    "diff_html": "",
-    "byte_diff": 886,
-    "links": 157,
-    "oldid": 81145893,
-    "revid": 81430918
   },
   {
     "title": "Red Bull (przedsiębiorstwo)",
@@ -206546,20 +205774,6 @@
     "links": 37,
     "oldid": 81074811,
     "revid": 81457230
-  },
-  {
-    "title": "Carrie",
-    "oldest": "2026-12-06T23:39:14Z",
-    "edits": 1,
-    "users": [
-      "Bazzite"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 11,
-    "links": 92,
-    "oldid": 80678742,
-    "revid": 81457260
   },
   {
     "title": "Zbigniew Zagórski (bokser)",
