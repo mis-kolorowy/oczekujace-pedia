@@ -1,167 +1,5 @@
 [
   {
-    "title": "Łódzkie Wiadomości Dnia",
-    "oldest": "2026-06-11T19:46:57Z",
-    "edits": 12,
-    "users": [
-      "Szymondlugi2004",
-      "~2026-31567-47",
-      "~2026-39147-85",
-      "~2026-43395-54"
-    ],
-    "diff": 36,
-    "diff_html": "",
-    "byte_diff": 1066,
-    "links": 59,
-    "oldid": 79747929,
-    "revid": 80632648
-  },
-  {
-    "title": "Symulakr",
-    "oldest": "2026-06-11T21:47:57Z",
-    "edits": 3,
-    "users": [
-      "Admirał Bum",
-      "~2026-34578-63",
-      "~2026-62664-86"
-    ],
-    "diff": 14,
-    "diff_html": "",
-    "byte_diff": 2975,
-    "links": 10,
-    "oldid": 79896074,
-    "revid": 81399391
-  },
-  {
-    "title": "Aldona Morawiec",
-    "oldest": "2026-06-12T08:57:17Z",
-    "edits": 2,
-    "users": [
-      "Pacynka malarza",
-      "~2026-34649-13"
-    ],
-    "diff": 17,
-    "diff_html": "",
-    "byte_diff": -73,
-    "links": 32,
-    "oldid": 79579985,
-    "revid": 79979375
-  },
-  {
-    "title": "Lista odcinków serialu The Expanse",
-    "oldest": "2026-06-12T19:20:11Z",
-    "edits": 1,
-    "users": [
-      "~2026-34495-08"
-    ],
-    "diff": 43,
-    "diff_html": "",
-    "byte_diff": -193,
-    "links": 1,
-    "oldid": 79348680,
-    "revid": 79980807
-  },
-  {
-    "title": "Osiedle Janek",
-    "oldest": "2026-06-13T12:09:48Z",
-    "edits": 1,
-    "users": [
-      "~2026-34765-22"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 307,
-    "links": 31,
-    "oldid": 78966905,
-    "revid": 79984035
-  },
-  {
-    "title": "Hapaks legomenon",
-    "oldest": "2026-06-13T12:12:33Z",
-    "edits": 3,
-    "users": [
-      "FoolforJesus",
-      "MalarzBOT"
-    ],
-    "diff": 21,
-    "diff_html": "",
-    "byte_diff": 1990,
-    "links": 9,
-    "oldid": 72825118,
-    "revid": 80014099
-  },
-  {
-    "title": "Mistrzostwa Europy w Piłce Nożnej 2008 (eliminacje)",
-    "oldest": "2026-06-13T13:16:54Z",
-    "edits": 1,
-    "users": [
-      "Browar2000"
-    ],
-    "diff": 13,
-    "diff_html": "",
-    "byte_diff": 17,
-    "links": 333,
-    "oldid": 79317258,
-    "revid": 79984517
-  },
-  {
-    "title": "Chorzele (stacja kolejowa)",
-    "oldest": "2026-06-13T17:12:15Z",
-    "edits": 1,
-    "users": [
-      "Gravdal1"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 345,
-    "links": 9,
-    "oldid": 79201193,
-    "revid": 79985776
-  },
-  {
-    "title": "Najwyższe dobro",
-    "oldest": "2026-06-13T19:03:09Z",
-    "edits": 1,
-    "users": [
-      "~2026-34884-72"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 1056,
-    "links": 0,
-    "oldid": 78481653,
-    "revid": 79986347
-  },
-  {
-    "title": "Władysław Jóźwicki",
-    "oldest": "2026-06-13T23:21:21Z",
-    "edits": 12,
-    "users": [
-      "Kioous",
-      "Kzm18"
-    ],
-    "diff": 40,
-    "diff_html": "",
-    "byte_diff": 2466,
-    "links": 6,
-    "oldid": 79835615,
-    "revid": 81215601
-  },
-  {
-    "title": "Jan Chruśliński",
-    "oldest": "2026-06-14T08:53:46Z",
-    "edits": 5,
-    "users": [
-      "Paweł Nyczaj"
-    ],
-    "diff": 61,
-    "diff_html": "",
-    "byte_diff": 8350,
-    "links": 1,
-    "oldid": 77630480,
-    "revid": 80758171
-  },
-  {
     "title": "Toczyski Podborne",
     "oldest": "2026-06-14T12:04:53Z",
     "edits": 1,
@@ -188,20 +26,6 @@
     "links": 1,
     "oldid": 72968833,
     "revid": 79990153
-  },
-  {
-    "title": "Bitwa pod Umm Kasr",
-    "oldest": "2026-06-14T13:46:57Z",
-    "edits": 1,
-    "users": [
-      "~2026-34972-25"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -11,
-    "links": 16,
-    "oldid": 71890394,
-    "revid": 79990811
   },
   {
     "title": "K.A.V. Lovania Leuven",
@@ -291,20 +115,6 @@
     "revid": 79993280
   },
   {
-    "title": "Regiony Nepalu",
-    "oldest": "2026-06-14T21:19:27Z",
-    "edits": 1,
-    "users": [
-      "~2026-34828-66"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 15,
-    "links": 57,
-    "oldid": 35538852,
-    "revid": 79993590
-  },
-  {
     "title": "Nagroda im. Witolda Hulewicza",
     "oldest": "2026-06-14T21:56:01Z",
     "edits": 6,
@@ -333,21 +143,6 @@
     "links": 16,
     "oldid": 76232919,
     "revid": 79994371
-  },
-  {
-    "title": "Huragan Emily (2005)",
-    "oldest": "2026-06-15T03:31:27Z",
-    "edits": 2,
-    "users": [
-      "2003 LN6",
-      "CommonsDelinker"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": -7,
-    "links": 2,
-    "oldid": 79961126,
-    "revid": 79997506
   },
   {
     "title": "Paul Tissandier",
@@ -755,21 +550,6 @@
     "revid": 80000778
   },
   {
-    "title": "Et",
-    "oldest": "2026-06-15T20:44:31Z",
-    "edits": 2,
-    "users": [
-      "PBbot",
-      "~2026-35302-58"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 54,
-    "links": 130,
-    "oldid": 78855272,
-    "revid": 80591202
-  },
-  {
     "title": "Voseo",
     "oldest": "2026-06-16T08:38:55Z",
     "edits": 5,
@@ -828,23 +608,6 @@
     "links": 1,
     "oldid": 77443413,
     "revid": 80646747
-  },
-  {
-    "title": "Sonic Boom (serial animowany)",
-    "oldest": "2026-06-16T10:36:09Z",
-    "edits": 6,
-    "users": [
-      "Mafo",
-      "Piotr-34789",
-      "~2026-35171-20",
-      "~2026-56473-12"
-    ],
-    "diff": 73,
-    "diff_html": "",
-    "byte_diff": 275,
-    "links": 89,
-    "oldid": 79740464,
-    "revid": 81017808
   },
   {
     "title": "Andrzej Szymonik",
@@ -1006,21 +769,6 @@
     "links": 3,
     "oldid": 79259458,
     "revid": 80005730
-  },
-  {
-    "title": "Brytyjska rodzina królewska",
-    "oldest": "2026-06-16T14:46:43Z",
-    "edits": 2,
-    "users": [
-      "Andrzei111",
-      "Walduś11"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 55,
-    "links": 141,
-    "oldid": 79102740,
-    "revid": 80652514
   },
   {
     "title": "Rob Mutsaerts",
@@ -68834,20 +68582,6 @@
     "revid": 80794236
   },
   {
-    "title": "Jarosław Dariusz Dąbrowski",
-    "oldest": "2026-09-01T13:44:34Z",
-    "edits": 1,
-    "users": [
-      "~2026-47471-60"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 35,
-    "links": 0,
-    "oldid": 80014171,
-    "revid": 80611310
-  },
-  {
     "title": "Middlesbrough (stacja kolejowa)",
     "oldest": "2026-09-01T13:47:17Z",
     "edits": 1,
@@ -71354,20 +71088,6 @@
     "revid": 80627770
   },
   {
-    "title": "Kryzys messyński",
-    "oldest": "2026-09-04T03:57:10Z",
-    "edits": 1,
-    "users": [
-      "~2026-47977-90"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": -166,
-    "links": 18,
-    "oldid": 78117706,
-    "revid": 80628434
-  },
-  {
     "title": "PZL TS-8 Bies",
     "oldest": "2026-09-04T05:34:28Z",
     "edits": 1,
@@ -73556,20 +73276,6 @@
     "links": 5,
     "oldid": 78337351,
     "revid": 80874932
-  },
-  {
-    "title": "London Waterloo",
-    "oldest": "2026-09-05T20:16:55Z",
-    "edits": 1,
-    "users": [
-      "~2026-48097-68"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 33,
-    "links": 94,
-    "oldid": 69266571,
-    "revid": 80641058
   },
   {
     "title": "Artur Dzigański",
@@ -78999,20 +78705,6 @@
     "links": 46,
     "oldid": 80509313,
     "revid": 80702866
-  },
-  {
-    "title": "(9339) Kimnovak",
-    "oldest": "2026-09-10T14:30:18Z",
-    "edits": 1,
-    "users": [
-      "Ricotta77"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 119,
-    "links": 3,
-    "oldid": 78706360,
-    "revid": 80686716
   },
   {
     "title": "Chagnon",
@@ -90156,21 +89848,6 @@
     "links": 13,
     "oldid": 79703178,
     "revid": 80794652
-  },
-  {
-    "title": "Bartłomiej Nowak (prawnik)",
-    "oldest": "2026-09-22T07:20:43Z",
-    "edits": 3,
-    "users": [
-      "MastiBot",
-      "Sikorskam"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 142,
-    "links": 4,
-    "oldid": 79838781,
-    "revid": 81440614
   },
   {
     "title": "Krzysztof Bilica",
@@ -101519,21 +101196,6 @@
     "links": 3,
     "oldid": 77229324,
     "revid": 80887690
-  },
-  {
-    "title": "Wrocław Zachodni",
-    "oldest": "2026-10-03T12:38:10Z",
-    "edits": 2,
-    "users": [
-      "Janokolejarz",
-      "~2026-60532-46"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 233,
-    "links": 55,
-    "oldid": 80472295,
-    "revid": 81235715
   },
   {
     "title": "Partia Postępowa Vermontu",
@@ -126650,21 +126312,6 @@
     "links": 79,
     "oldid": 70666010,
     "revid": 81055521
-  },
-  {
-    "title": "Polregio",
-    "oldest": "2026-10-25T18:29:32Z",
-    "edits": 2,
-    "users": [
-      "~2026-57058-63",
-      "~2026-61566-14"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 51,
-    "links": 714,
-    "oldid": 80893810,
-    "revid": 81340609
   },
   {
     "title": "Lotar I",
@@ -157258,21 +156905,6 @@
     "revid": 81220596
   },
   {
-    "title": "Pesa 231M",
-    "oldest": "2026-11-14T23:47:25Z",
-    "edits": 3,
-    "users": [
-      "Gabriel Rawszycki",
-      "MastiBot"
-    ],
-    "diff": 8,
-    "diff_html": "",
-    "byte_diff": 729,
-    "links": 37,
-    "oldid": 80938074,
-    "revid": 81441745
-  },
-  {
     "title": "Perdaku",
     "oldest": "2026-11-15T00:02:07Z",
     "edits": 1,
@@ -163165,20 +162797,6 @@
     "links": 22,
     "oldid": 74507129,
     "revid": 81253225
-  },
-  {
-    "title": "Łowicz Przedmieście",
-    "oldest": "2026-11-17T18:47:56Z",
-    "edits": 1,
-    "users": [
-      "Cajp8888"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 483,
-    "links": 14,
-    "oldid": 78868378,
-    "revid": 81253231
   },
   {
     "title": "Paweł Kryszałowicz",
@@ -185519,21 +185137,6 @@
     "revid": 81377335
   },
   {
-    "title": "Wrocławskie krasnale",
-    "oldest": "2026-11-26T14:17:57Z",
-    "edits": 2,
-    "users": [
-      "Olgierd Rudak",
-      "~2026-63233-36"
-    ],
-    "diff": 10,
-    "diff_html": "",
-    "byte_diff": 279,
-    "links": 178,
-    "oldid": 80855537,
-    "revid": 81427861
-  },
-  {
     "title": "Koroniec siodłaty",
     "oldest": "2026-11-26T14:28:38Z",
     "edits": 1,
@@ -202814,20 +202417,6 @@
     "links": 186,
     "oldid": 80811284,
     "revid": 81450399
-  },
-  {
-    "title": "Lista placówek dyplomatycznych i konsularnych Polski na świecie oraz obcych państw w Polsce",
-    "oldest": "2026-12-06T04:46:00Z",
-    "edits": 2,
-    "users": [
-      "Aquintero"
-    ],
-    "diff": 20,
-    "diff_html": "",
-    "byte_diff": -316,
-    "links": 149,
-    "oldid": 81228390,
-    "revid": 81450498
   },
   {
     "title": "Siły Systemów Bezzałogowych Sił Zbrojnych Ukrainy",
