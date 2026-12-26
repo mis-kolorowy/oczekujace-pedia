@@ -162,20 +162,6 @@
     "revid": 80758171
   },
   {
-    "title": "Kobieta i Życie",
-    "oldest": "2026-06-14T10:18:40Z",
-    "edits": 1,
-    "users": [
-      "~2026-31567-47"
-    ],
-    "diff": 31,
-    "diff_html": "",
-    "byte_diff": 25,
-    "links": 80,
-    "oldid": 76765552,
-    "revid": 79989292
-  },
-  {
     "title": "Toczyski Podborne",
     "oldest": "2026-06-14T12:04:53Z",
     "edits": 1,
@@ -204,66 +190,6 @@
     "revid": 79990153
   },
   {
-    "title": "Powiat szprotawski",
-    "oldest": "2026-06-14T12:30:58Z",
-    "edits": 3,
-    "users": [
-      "MalarzBOT",
-      "~2026-34757-58"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 956,
-    "links": 50,
-    "oldid": 78376941,
-    "revid": 79997735
-  },
-  {
-    "title": "Jacek Wolszczak",
-    "oldest": "2026-06-14T12:55:55Z",
-    "edits": 5,
-    "users": [
-      "Karol739",
-      "~2026-34980-44",
-      "~2026-54916-74",
-      "~2026-60172-95"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 340,
-    "links": 127,
-    "oldid": 79769673,
-    "revid": 81218186
-  },
-  {
-    "title": "Antoni Peretiatkowicz",
-    "oldest": "2026-06-14T13:14:26Z",
-    "edits": 1,
-    "users": [
-      "Kzm18"
-    ],
-    "diff": 19,
-    "diff_html": "",
-    "byte_diff": 319,
-    "links": 79,
-    "oldid": 79140727,
-    "revid": 79990542
-  },
-  {
-    "title": "Binge-watching",
-    "oldest": "2026-06-14T13:24:12Z",
-    "edits": 1,
-    "users": [
-      "Sknerus MacKwacz"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 213,
-    "links": 6,
-    "oldid": 78537000,
-    "revid": 79990628
-  },
-  {
     "title": "Bitwa pod Umm Kasr",
     "oldest": "2026-06-14T13:46:57Z",
     "edits": 1,
@@ -278,78 +204,6 @@
     "revid": 79990811
   },
   {
-    "title": "Piotr Kuczinski",
-    "oldest": "2026-06-14T13:49:18Z",
-    "edits": 1,
-    "users": [
-      "~2026-34957-61"
-    ],
-    "diff": 29,
-    "diff_html": "",
-    "byte_diff": 1039,
-    "links": 0,
-    "oldid": 67460659,
-    "revid": 79990829
-  },
-  {
-    "title": "Hiperpoprawność",
-    "oldest": "2026-06-14T14:04:20Z",
-    "edits": 1,
-    "users": [
-      "Banana22100"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 958,
-    "links": 29,
-    "oldid": 79458185,
-    "revid": 79990889
-  },
-  {
-    "title": "Lodovico Obexer",
-    "oldest": "2026-06-14T14:25:34Z",
-    "edits": 2,
-    "users": [
-      "PBbot",
-      "~2026-34957-61"
-    ],
-    "diff": 8,
-    "diff_html": "",
-    "byte_diff": 187,
-    "links": 2,
-    "oldid": 79431914,
-    "revid": 80554067
-  },
-  {
-    "title": "Andrzej Opatowicz",
-    "oldest": "2026-06-14T14:41:00Z",
-    "edits": 1,
-    "users": [
-      "~2026-34957-61"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 33,
-    "links": 2,
-    "oldid": 73603295,
-    "revid": 79991136
-  },
-  {
-    "title": "My Dear Melancholy",
-    "oldest": "2026-06-14T14:48:31Z",
-    "edits": 2,
-    "users": [
-      "Edycja1989",
-      "Stormyflower"
-    ],
-    "diff": 56,
-    "diff_html": "",
-    "byte_diff": 4708,
-    "links": 23,
-    "oldid": 79981288,
-    "revid": 80170271
-  },
-  {
     "title": "K.A.V. Lovania Leuven",
     "oldest": "2026-06-14T15:15:00Z",
     "edits": 1,
@@ -362,66 +216,6 @@
     "links": 2,
     "oldid": 78890139,
     "revid": 79991320
-  },
-  {
-    "title": "Zagłębie Ostrawsko-Karwińskie",
-    "oldest": "2026-06-14T15:30:45Z",
-    "edits": 1,
-    "users": [
-      "Tacinad"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 53,
-    "links": 86,
-    "oldid": 79026989,
-    "revid": 79991389
-  },
-  {
-    "title": "Podlasie Sokołów Podlaski",
-    "oldest": "2026-06-14T15:53:10Z",
-    "edits": 5,
-    "users": [
-      "AnyxPLANTANISE",
-      "~2026-42882-54",
-      "~2026-58815-82",
-      "~2026-62525-91"
-    ],
-    "diff": 10,
-    "diff_html": "",
-    "byte_diff": -459,
-    "links": 44,
-    "oldid": 79877196,
-    "revid": 81393049
-  },
-  {
-    "title": "Chaldejczycy",
-    "oldest": "2026-06-14T16:13:41Z",
-    "edits": 2,
-    "users": [
-      "MalarzBOT",
-      "~2026-35069-62"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 21,
-    "links": 98,
-    "oldid": 79324595,
-    "revid": 79991665
-  },
-  {
-    "title": "Anna Stanisławska",
-    "oldest": "2026-06-14T17:06:52Z",
-    "edits": 1,
-    "users": [
-      "~2026-34957-61"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 109,
-    "links": 4,
-    "oldid": 79991930,
-    "revid": 79991941
   },
   {
     "title": "Lista kodów krajowych używanych w sporcie",
@@ -454,34 +248,6 @@
     "revid": 79992268
   },
   {
-    "title": "Iwan Wowczuk (wojskowy)",
-    "oldest": "2026-06-14T18:03:36Z",
-    "edits": 1,
-    "users": [
-      "Malarz pl"
-    ],
-    "diff": 24,
-    "diff_html": "",
-    "byte_diff": -19,
-    "links": 1,
-    "oldid": 79990874,
-    "revid": 79992275
-  },
-  {
-    "title": "Dobra matka",
-    "oldest": "2026-06-14T18:33:17Z",
-    "edits": 1,
-    "users": [
-      "Bigos gaming"
-    ],
-    "diff": 44,
-    "diff_html": "",
-    "byte_diff": 1152,
-    "links": 12,
-    "oldid": 77695070,
-    "revid": 79992594
-  },
-  {
     "title": "Pantokrator",
     "oldest": "2026-06-14T19:01:53Z",
     "edits": 1,
@@ -494,40 +260,6 @@
     "links": 130,
     "oldid": 78960495,
     "revid": 79992808
-  },
-  {
-    "title": "Kopalnia Węgla Kamiennego „Zofiówka”",
-    "oldest": "2026-06-14T19:31:33Z",
-    "edits": 1,
-    "users": [
-      "Juliauj"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 1747,
-    "links": 181,
-    "oldid": 79533818,
-    "revid": 79992973
-  },
-  {
-    "title": "Fidel Castro",
-    "oldest": "2026-06-14T19:58:11Z",
-    "edits": 10,
-    "users": [
-      "Andros64",
-      "Knaf49",
-      "Nazwa1234",
-      "Newpictures11",
-      "~2026-35102-02",
-      "~2026-44391-26",
-      "~2026-61270-96"
-    ],
-    "diff": 83,
-    "diff_html": "",
-    "byte_diff": 785,
-    "links": 545,
-    "oldid": 79993062,
-    "revid": 81419536
   },
   {
     "title": "Kunice (gmina)",
@@ -559,20 +291,6 @@
     "revid": 79993280
   },
   {
-    "title": "Park Potulickich",
-    "oldest": "2026-06-14T21:13:07Z",
-    "edits": 1,
-    "users": [
-      "~2026-34847-25"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 44,
-    "links": 3,
-    "oldid": 70875083,
-    "revid": 79993539
-  },
-  {
     "title": "Regiony Nepalu",
     "oldest": "2026-06-14T21:19:27Z",
     "edits": 1,
@@ -601,35 +319,6 @@
     "links": 34,
     "oldid": 79179752,
     "revid": 80656744
-  },
-  {
-    "title": "Archiwum Prezydenta Rzeczypospolitej Polskiej",
-    "oldest": "2026-06-14T22:49:03Z",
-    "edits": 1,
-    "users": [
-      "Alexiosgl"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 416,
-    "links": 2,
-    "oldid": 79728593,
-    "revid": 79994138
-  },
-  {
-    "title": "Confédération Africaine de Football",
-    "oldest": "2026-06-14T23:27:28Z",
-    "edits": 3,
-    "users": [
-      "~2026-34844-86",
-      "~2026-56488-40"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": 246,
-    "links": 882,
-    "oldid": 78264526,
-    "revid": 81040767
   },
   {
     "title": "Bitwa pod Himerą",
@@ -1064,21 +753,6 @@
     "links": 56,
     "oldid": 73902442,
     "revid": 80000778
-  },
-  {
-    "title": "Robert Prygiel",
-    "oldest": "2026-06-15T20:41:39Z",
-    "edits": 2,
-    "users": [
-      "NysaPatrzy",
-      "PBbot"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": 598,
-    "links": 107,
-    "oldid": 79790938,
-    "revid": 80567503
   },
   {
     "title": "Et",
@@ -41260,20 +40934,6 @@
     "revid": 80325364
   },
   {
-    "title": "Pan Rossi",
-    "oldest": "2026-08-02T19:31:36Z",
-    "edits": 5,
-    "users": [
-      "AltHorizon"
-    ],
-    "diff": 106,
-    "diff_html": "",
-    "byte_diff": 5461,
-    "links": 0,
-    "oldid": 80319099,
-    "revid": 80319254
-  },
-  {
     "title": "Jan Krzysztofczyk",
     "oldest": "2026-08-02T19:49:59Z",
     "edits": 1,
@@ -65850,20 +65510,6 @@
     "links": 3,
     "oldid": 69964808,
     "revid": 80586114
-  },
-  {
-    "title": "Kazimierz Makarczyk",
-    "oldest": "2026-08-29T14:46:05Z",
-    "edits": 1,
-    "users": [
-      "Adam Dzięgielewski"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 312,
-    "links": 108,
-    "oldid": 79973384,
-    "revid": 80586239
   },
   {
     "title": "Hymn Osetii Południowej",
@@ -123430,20 +123076,6 @@
     "revid": 81041722
   },
   {
-    "title": "Ryszard Parafianowicz",
-    "oldest": "2026-10-23T11:48:43Z",
-    "edits": 1,
-    "users": [
-      "~2026-56682-04"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 85,
-    "links": 11,
-    "oldid": 80957281,
-    "revid": 81038571
-  },
-  {
     "title": "Andrzej II Halicki",
     "oldest": "2026-10-23T12:11:06Z",
     "edits": 1,
@@ -131828,21 +131460,6 @@
     "links": 111,
     "oldid": 77224115,
     "revid": 81078922
-  },
-  {
-    "title": "Olimpiada Informatyczna Juniorów",
-    "oldest": "2026-10-29T01:54:31Z",
-    "edits": 3,
-    "users": [
-      "MalarzBOT",
-      "~2026-57624-05"
-    ],
-    "diff": 377,
-    "diff_html": "",
-    "byte_diff": 19762,
-    "links": 4,
-    "oldid": 77995126,
-    "revid": 81079118
   },
   {
     "title": "Twierdzenie Lindemanna-Weierstrassa",
@@ -143865,20 +143482,6 @@
     "revid": 81142006
   },
   {
-    "title": "Amnestie w Polsce",
-    "oldest": "2026-11-06T22:56:17Z",
-    "edits": 1,
-    "users": [
-      "Lowersilesian"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 194,
-    "links": 92,
-    "oldid": 80796933,
-    "revid": 81142180
-  },
-  {
     "title": "Powiat świecki",
     "oldest": "2026-11-06T22:56:28Z",
     "edits": 1,
@@ -149209,20 +148812,6 @@
     "links": 12,
     "oldid": 77277765,
     "revid": 81170791
-  },
-  {
-    "title": "Archidiecezja Bragi",
-    "oldest": "2026-11-10T13:41:46Z",
-    "edits": 1,
-    "users": [
-      "Kent Wang"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -1,
-    "links": 59,
-    "oldid": 79204587,
-    "revid": 81170793
   },
   {
     "title": "Samuel Grot Słupecki",
@@ -175140,21 +174729,6 @@
     "revid": 81342138
   },
   {
-    "title": "Czerniowce",
-    "oldest": "2026-10-25T21:16:40Z",
-    "edits": 2,
-    "users": [
-      "Scio",
-      "~2026-61063-25"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -7,
-    "links": 996,
-    "oldid": 81056651,
-    "revid": 81342197
-  },
-  {
     "title": "Charles Coon",
     "oldest": "2026-11-22T11:18:44Z",
     "edits": 1,
@@ -187660,20 +187234,6 @@
     "links": 7,
     "oldid": 80677095,
     "revid": 81396319
-  },
-  {
-    "title": "Shabana Mahmood",
-    "oldest": "2026-11-27T08:17:27Z",
-    "edits": 1,
-    "users": [
-      "Settler14"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -7,
-    "links": 196,
-    "oldid": 80848250,
-    "revid": 81382748
   },
   {
     "title": "Romuald Kłos",
