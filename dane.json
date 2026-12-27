@@ -1,237 +1,5 @@
 [
   {
-    "title": "Carvalho Leite",
-    "oldest": "2026-06-23T06:57:37Z",
-    "edits": 1,
-    "users": [
-      "~2026-36310-74"
-    ],
-    "diff": 32,
-    "diff_html": "",
-    "byte_diff": 258,
-    "links": 98,
-    "oldid": 74980361,
-    "revid": 80050847
-  },
-  {
-    "title": "Siergiej Malczenko",
-    "oldest": "2026-06-23T12:59:56Z",
-    "edits": 1,
-    "users": [
-      "WejaAportae"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 487,
-    "links": 6,
-    "oldid": 65511094,
-    "revid": 80052516
-  },
-  {
-    "title": "Firhill Stadium",
-    "oldest": "2026-06-23T13:00:30Z",
-    "edits": 2,
-    "users": [
-      "Czarny kormoran",
-      "MalarzBOT"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 577,
-    "links": 63,
-    "oldid": 61558127,
-    "revid": 80058535
-  },
-  {
-    "title": "Andriej Silnow",
-    "oldest": "2026-06-23T13:07:59Z",
-    "edits": 1,
-    "users": [
-      "WejaAportae"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 133,
-    "links": 152,
-    "oldid": 72825738,
-    "revid": 80052582
-  },
-  {
-    "title": "Jelena Slesarienko",
-    "oldest": "2026-06-23T13:11:03Z",
-    "edits": 1,
-    "users": [
-      "WejaAportae"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 635,
-    "links": 129,
-    "oldid": 77679667,
-    "revid": 80052593
-  },
-  {
-    "title": "Aleksandr Szustow",
-    "oldest": "2026-06-23T13:15:39Z",
-    "edits": 1,
-    "users": [
-      "WejaAportae"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 172,
-    "links": 87,
-    "oldid": 79571377,
-    "revid": 80052613
-  },
-  {
-    "title": "Bair Badionow",
-    "oldest": "2026-06-23T13:24:19Z",
-    "edits": 2,
-    "users": [
-      "PBbot",
-      "WejaAportae"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 164,
-    "links": 14,
-    "oldid": 69823149,
-    "revid": 80526968
-  },
-  {
-    "title": "Irina Awwakumowa",
-    "oldest": "2026-06-23T13:29:51Z",
-    "edits": 2,
-    "users": [
-      "PBbot",
-      "WejaAportae"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 430,
-    "links": 207,
-    "oldid": 79166776,
-    "revid": 80544620
-  },
-  {
-    "title": "Caruaru",
-    "oldest": "2026-06-23T15:10:44Z",
-    "edits": 1,
-    "users": [
-      "~2026-36558-27"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 35,
-    "links": 17,
-    "oldid": 73159525,
-    "revid": 80053307
-  },
-  {
-    "title": "Henryk Młynarczyk (lekkoatleta)",
-    "oldest": "2026-06-23T16:12:54Z",
-    "edits": 1,
-    "users": [
-      "~2026-36461-17"
-    ],
-    "diff": 35,
-    "diff_html": "",
-    "byte_diff": 248,
-    "links": 5,
-    "oldid": 74386535,
-    "revid": 80053618
-  },
-  {
-    "title": "Tarasiwka (rejon kramatorski)",
-    "oldest": "2026-06-23T16:13:22Z",
-    "edits": 1,
-    "users": [
-      "~2026-36567-68"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 476,
-    "links": 1,
-    "oldid": 76308564,
-    "revid": 80053619
-  },
-  {
-    "title": "Puchar Azji w piłce nożnej kobiet",
-    "oldest": "2026-06-23T16:25:40Z",
-    "edits": 2,
-    "users": [
-      "Manager816",
-      "NiktWażny"
-    ],
-    "diff": 29,
-    "diff_html": "",
-    "byte_diff": 148,
-    "links": 84,
-    "oldid": 73145344,
-    "revid": 80107771
-  },
-  {
-    "title": "Ableton Live",
-    "oldest": "2026-06-23T17:55:53Z",
-    "edits": 2,
-    "users": [
-      "PBbot",
-      "~2026-36484-39"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 58,
-    "links": 20,
-    "oldid": 76180534,
-    "revid": 80722321
-  },
-  {
-    "title": "David Ovey",
-    "oldest": "2026-06-23T18:02:50Z",
-    "edits": 2,
-    "users": [
-      "Jpy12",
-      "MastiBot"
-    ],
-    "diff": 20,
-    "diff_html": "",
-    "byte_diff": 68,
-    "links": 2,
-    "oldid": 66125560,
-    "revid": 80767385
-  },
-  {
-    "title": "Cichan Czarniakiewicz",
-    "oldest": "2026-06-23T18:07:05Z",
-    "edits": 4,
-    "users": [
-      "Bahusia"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 470,
-    "links": 0,
-    "oldid": 79907620,
-    "revid": 80054172
-  },
-  {
-    "title": "Uniwersytet Jana Kochanowskiego w Kielcach",
-    "oldest": "2026-06-23T20:56:47Z",
-    "edits": 5,
-    "users": [
-      "Malarz pl",
-      "~2026-24968-53",
-      "~2026-43102-88"
-    ],
-    "diff": 36,
-    "diff_html": "",
-    "byte_diff": 167,
-    "links": 654,
-    "oldid": 80043210,
-    "revid": 80470765
-  },
-  {
     "title": "Uniwersytet Medyczny im. Piastów Śląskich we Wrocławiu",
     "oldest": "2026-06-23T21:07:11Z",
     "edits": 1,
@@ -304,65 +72,6 @@
     "revid": 80231668
   },
   {
-    "title": "Susan Sontag",
-    "oldest": "2026-06-24T07:52:24Z",
-    "edits": 3,
-    "users": [
-      "Helena.augustyna",
-      "MalarzBOT"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": 964,
-    "links": 68,
-    "oldid": 80050717,
-    "revid": 80063229
-  },
-  {
-    "title": "Ulica Włókiennicza w Łodzi",
-    "oldest": "2026-06-24T08:53:11Z",
-    "edits": 5,
-    "users": [
-      "Pełny Półprofesjonalista",
-      "~2026-36572-54"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": 2737,
-    "links": 14,
-    "oldid": 78329860,
-    "revid": 80067603
-  },
-  {
-    "title": "Valide sultan",
-    "oldest": "2026-06-24T09:02:35Z",
-    "edits": 1,
-    "users": [
-      "~2026-36550-22"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 17,
-    "links": 8,
-    "oldid": 79574300,
-    "revid": 80057485
-  },
-  {
-    "title": "Dmitrij Bystrolotow",
-    "oldest": "2026-06-24T09:06:38Z",
-    "edits": 3,
-    "users": [
-      "FAREO67",
-      "~2026-47257-63"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 12,
-    "links": 6,
-    "oldid": 76685353,
-    "revid": 80598900
-  },
-  {
     "title": "Nieidealna",
     "oldest": "2026-06-24T09:20:23Z",
     "edits": 6,
@@ -425,20 +134,6 @@
     "links": 32,
     "oldid": 77431285,
     "revid": 81134779
-  },
-  {
-    "title": "Łaknąć",
-    "oldest": "2026-06-24T11:42:16Z",
-    "edits": 1,
-    "users": [
-      "~2026-36583-57"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 36,
-    "links": 3,
-    "oldid": 79902054,
-    "revid": 80058361
   },
   {
     "title": "Supełek",
@@ -740,20 +435,6 @@
     "revid": 80062620
   },
   {
-    "title": "Léon Zitrone",
-    "oldest": "2026-06-25T11:44:56Z",
-    "edits": 1,
-    "users": [
-      "IvanScrooge98"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 18,
-    "links": 62,
-    "oldid": 74338263,
-    "revid": 80063039
-  },
-  {
     "title": "Trociniarka czerwica",
     "oldest": "2026-06-25T12:17:43Z",
     "edits": 1,
@@ -1024,21 +705,6 @@
     "links": 30,
     "oldid": 76103675,
     "revid": 81114687
-  },
-  {
-    "title": "Warcisław I świecki",
-    "oldest": "2026-06-25T21:32:37Z",
-    "edits": 2,
-    "users": [
-      "Kapitel",
-      "~2026-36964-75"
-    ],
-    "diff": 9,
-    "diff_html": "",
-    "byte_diff": 366,
-    "links": 22,
-    "oldid": 74358590,
-    "revid": 81124708
   },
   {
     "title": "Świętopełk II Wielki",
@@ -7853,20 +7519,6 @@
     "revid": 80519625
   },
   {
-    "title": "Krzysztof Józef Werner",
-    "oldest": "2026-07-05T13:19:02Z",
-    "edits": 3,
-    "users": [
-      "SarnaFis"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": -38,
-    "links": 3,
-    "oldid": 75982975,
-    "revid": 80123480
-  },
-  {
     "title": "Diagnosta laboratoryjny",
     "oldest": "2026-07-05T13:26:15Z",
     "edits": 1,
@@ -7910,22 +7562,6 @@
     "links": 491,
     "oldid": 78493094,
     "revid": 81463784
-  },
-  {
-    "title": "Janusz Sidło",
-    "oldest": "2026-03-23T06:44:18Z",
-    "edits": 3,
-    "users": [
-      "Aw58",
-      "NiktWażny",
-      "~2026-38115-44"
-    ],
-    "diff": 270,
-    "diff_html": "",
-    "byte_diff": 1213,
-    "links": 418,
-    "oldid": 79377071,
-    "revid": 80987866
   },
   {
     "title": "Daniel Dujshebaev",
@@ -80338,20 +79974,6 @@
     "revid": 80754412
   },
   {
-    "title": "Światosław (imię)",
-    "oldest": "2026-09-17T18:36:42Z",
-    "edits": 1,
-    "users": [
-      "~2026-50067-00"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 42,
-    "links": 2,
-    "oldid": 79868233,
-    "revid": 80754469
-  },
-  {
     "title": "Włodzimierz Maciudziński",
     "oldest": "2026-09-17T18:36:47Z",
     "edits": 1,
@@ -96819,20 +96441,6 @@
     "links": 3,
     "oldid": 77700178,
     "revid": 80894875
-  },
-  {
-    "title": "Mistrzostwa Świata w Piłce Ręcznej Mężczyzn 2011",
-    "oldest": "2026-10-04T13:19:54Z",
-    "edits": 1,
-    "users": [
-      "Stanksoo"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 54,
-    "links": 320,
-    "oldid": 80798805,
-    "revid": 80894883
   },
   {
     "title": "II liga polska w piłce nożnej (1955)",
@@ -117281,20 +116889,6 @@
     "revid": 81040003
   },
   {
-    "title": "Polska Liga Hokejowa (1999/2000)",
-    "oldest": "2026-10-23T14:57:22Z",
-    "edits": 1,
-    "users": [
-      "Stalowiec1922"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": -2,
-    "links": 132,
-    "oldid": 77962884,
-    "revid": 81040021
-  },
-  {
     "title": "Kierzanka",
     "oldest": "2026-10-23T15:26:25Z",
     "edits": 1,
@@ -124446,21 +124040,6 @@
     "revid": 81077031
   },
   {
-    "title": "Stamtąd",
-    "oldest": "2026-10-28T18:22:33Z",
-    "edits": 2,
-    "users": [
-      "Arbuz44",
-      "EmptyBot"
-    ],
-    "diff": 8,
-    "diff_html": "",
-    "byte_diff": 26,
-    "links": 4,
-    "oldid": 80159630,
-    "revid": 81216117
-  },
-  {
     "title": "Konrad Jaskóła",
     "oldest": "2026-10-28T18:23:44Z",
     "edits": 1,
@@ -126100,20 +125679,6 @@
     "links": 7,
     "oldid": 78602199,
     "revid": 81082447
-  },
-  {
-    "title": "Polska Hokej Liga (2015/2016)",
-    "oldest": "2026-10-29T13:48:16Z",
-    "edits": 1,
-    "users": [
-      "Stalowiec1922"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 48,
-    "links": 479,
-    "oldid": 80821166,
-    "revid": 81081167
   },
   {
     "title": "Mistrzostwa Ameryki Północnej U-20 w piłce nożnej kobiet",
@@ -131100,20 +130665,6 @@
     "links": 111,
     "oldid": 80001578,
     "revid": 81112929
-  },
-  {
-    "title": "Ustawa o organizacjach niepożądanych",
-    "oldest": "2026-11-02T14:07:29Z",
-    "edits": 11,
-    "users": [
-      "Euwed"
-    ],
-    "diff": 150,
-    "diff_html": "",
-    "byte_diff": 5682,
-    "links": 5,
-    "oldid": 81076032,
-    "revid": 81481762
   },
   {
     "title": "Thomas Urban",
@@ -141867,20 +141418,6 @@
     "links": 65,
     "oldid": 75626439,
     "revid": 81168272
-  },
-  {
-    "title": "Order Odrodzenia Polski",
-    "oldest": "2026-11-09T22:41:46Z",
-    "edits": 1,
-    "users": [
-      "Czarny kormoran"
-    ],
-    "diff": 23,
-    "diff_html": "",
-    "byte_diff": 122,
-    "links": 23882,
-    "oldid": 81160163,
-    "revid": 81164202
   },
   {
     "title": "Trolejbusy w Landskronie",
@@ -158791,34 +158328,6 @@
     "links": 3,
     "oldid": 79912225,
     "revid": 81262719
-  },
-  {
-    "title": "Aleksander Cyprian von Kreutz",
-    "oldest": "2026-11-18T19:13:53Z",
-    "edits": 1,
-    "users": [
-      "~2026-57709-35"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 59,
-    "links": 8,
-    "oldid": 75106820,
-    "revid": 81262731
-  },
-  {
-    "title": "Andrzej Kreütz Majewski",
-    "oldest": "2026-11-18T19:15:08Z",
-    "edits": 1,
-    "users": [
-      "~2026-57709-35"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 49,
-    "links": 18,
-    "oldid": 79692630,
-    "revid": 81262742
   },
   {
     "title": "White 2115",
@@ -178277,21 +177786,6 @@
     "revid": 81375012
   },
   {
-    "title": "Abraham (Garmelia)",
-    "oldest": "2026-11-26T07:53:33Z",
-    "edits": 2,
-    "users": [
-      "MalarzBOT",
-      "~2026-60084-64"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 366,
-    "links": 2,
-    "oldid": 79442034,
-    "revid": 81381710
-  },
-  {
     "title": "Mi-35M",
     "oldest": "2026-11-26T08:05:09Z",
     "edits": 1,
@@ -182992,20 +182486,6 @@
     "links": 33,
     "oldid": 80701957,
     "revid": 81389786
-  },
-  {
-    "title": "Marvel Fresh",
-    "oldest": "2026-11-28T10:37:12Z",
-    "edits": 1,
-    "users": [
-      "~2026-62545-90"
-    ],
-    "diff": 25,
-    "diff_html": "",
-    "byte_diff": 1006,
-    "links": 2,
-    "oldid": 81311240,
-    "revid": 81389789
   },
   {
     "title": "Wypadek autobusu szkolnego w Fox River Grove",
