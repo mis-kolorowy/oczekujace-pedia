@@ -1,284 +1,5 @@
 [
   {
-    "title": "Librantowa (gromada)",
-    "oldest": "2026-06-29T11:55:38Z",
-    "edits": 1,
-    "users": [
-      "Fisher125"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 2,
-    "links": 107,
-    "oldid": 78362826,
-    "revid": 80086567
-  },
-  {
-    "title": "Unia Wąbrzeźno",
-    "oldest": "2026-06-29T12:38:11Z",
-    "edits": 2,
-    "users": [
-      "~2026-37521-85",
-      "~2026-43826-84"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 308,
-    "links": 44,
-    "oldid": 79988870,
-    "revid": 80402141
-  },
-  {
-    "title": "Olimpia Grudziądz",
-    "oldest": "2026-06-29T12:40:03Z",
-    "edits": 2,
-    "users": [
-      "~2026-37521-85",
-      "~2026-41073-38"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 170,
-    "links": 424,
-    "oldid": 80014799,
-    "revid": 80235425
-  },
-  {
-    "title": "Dekanat Osowa Góra",
-    "oldest": "2026-06-29T13:44:03Z",
-    "edits": 2,
-    "users": [
-      "~2026-37213-65"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 6,
-    "links": 27,
-    "oldid": 79340513,
-    "revid": 80087120
-  },
-  {
-    "title": "Godzilla kontra Hedora",
-    "oldest": "2026-06-29T13:58:35Z",
-    "edits": 1,
-    "users": [
-      "OGPawlis"
-    ],
-    "diff": 10,
-    "diff_html": "",
-    "byte_diff": 890,
-    "links": 77,
-    "oldid": 79076036,
-    "revid": 80087177
-  },
-  {
-    "title": "King Kong kontra Godzilla",
-    "oldest": "2026-06-29T13:58:37Z",
-    "edits": 2,
-    "users": [
-      "Piotrus",
-      "~2026-34705-92"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": 1848,
-    "links": 111,
-    "oldid": 79224293,
-    "revid": 81171693
-  },
-  {
-    "title": "Monika Kufel",
-    "oldest": "2026-06-29T14:02:42Z",
-    "edits": 1,
-    "users": [
-      "Zaba97"
-    ],
-    "diff": 8,
-    "diff_html": "",
-    "byte_diff": 1412,
-    "links": 2,
-    "oldid": 79707324,
-    "revid": 80087194
-  },
-  {
-    "title": "Michał Nowicki (reżyser)",
-    "oldest": "2026-06-29T14:08:37Z",
-    "edits": 1,
-    "users": [
-      "Zaba97"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 62,
-    "links": 8,
-    "oldid": 78265939,
-    "revid": 80087218
-  },
-  {
-    "title": "Niebezpieczne związki (film 1988)",
-    "oldest": "2026-06-29T14:22:16Z",
-    "edits": 1,
-    "users": [
-      "Zaba97"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 743,
-    "links": 67,
-    "oldid": 78188796,
-    "revid": 80087273
-  },
-  {
-    "title": "Sytuacja prawna osób transpłciowych",
-    "oldest": "2026-06-29T14:45:20Z",
-    "edits": 2,
-    "users": [
-      "PatrykGawel",
-      "綾絲"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": -55,
-    "links": 4,
-    "oldid": 80054313,
-    "revid": 80313229
-  },
-  {
-    "title": "Pałac Pokoju w Hadze",
-    "oldest": "2026-06-29T14:50:30Z",
-    "edits": 5,
-    "users": [
-      "Boreel24",
-      "~2026-38461-80"
-    ],
-    "diff": 19,
-    "diff_html": "",
-    "byte_diff": 1993,
-    "links": 7,
-    "oldid": 65206914,
-    "revid": 80139081
-  },
-  {
-    "title": "Stały Trybunał Arbitrażowy",
-    "oldest": "2026-06-29T14:58:11Z",
-    "edits": 18,
-    "users": [
-      "Boreel24",
-      "Malarz pl",
-      "Tymbun",
-      "~2026-37929-19"
-    ],
-    "diff": 923,
-    "diff_html": "",
-    "byte_diff": -6879,
-    "links": 161,
-    "oldid": 76536269,
-    "revid": 80135376
-  },
-  {
-    "title": "Hipersomnia idiopatyczna",
-    "oldest": "2026-06-29T15:01:08Z",
-    "edits": 1,
-    "users": [
-      "~2026-37352-31"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 7,
-    "links": 3,
-    "oldid": 79253866,
-    "revid": 80087425
-  },
-  {
-    "title": "Polityka (Arystoteles)",
-    "oldest": "2026-06-29T15:26:55Z",
-    "edits": 1,
-    "users": [
-      "~2026-31305-15"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -87,
-    "links": 49,
-    "oldid": 72834947,
-    "revid": 80087559
-  },
-  {
-    "title": "Przygody chemiczne Sherlocka Holmesa",
-    "oldest": "2026-06-29T15:27:23Z",
-    "edits": 1,
-    "users": [
-      "Mykhal"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -40,
-    "links": 1,
-    "oldid": 75616595,
-    "revid": 80087562
-  },
-  {
-    "title": "Wolna bankowość",
-    "oldest": "2026-06-29T15:31:17Z",
-    "edits": 5,
-    "users": [
-      "MalarzBOT",
-      "NiktWażny",
-      "Stypendysta98"
-    ],
-    "diff": 44,
-    "diff_html": "",
-    "byte_diff": 16702,
-    "links": 30,
-    "oldid": 63737261,
-    "revid": 80847192
-  },
-  {
-    "title": "Nikolaus Gerhaert",
-    "oldest": "2026-06-29T15:39:56Z",
-    "edits": 2,
-    "users": [
-      "~2026-37362-89",
-      "~2026-37515-45"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 201,
-    "links": 10,
-    "oldid": 74800627,
-    "revid": 80097741
-  },
-  {
-    "title": "Mayhem Ball",
-    "oldest": "2026-06-29T17:06:39Z",
-    "edits": 1,
-    "users": [
-      "~2026-37563-25"
-    ],
-    "diff": 37,
-    "diff_html": "",
-    "byte_diff": 1246,
-    "links": 3,
-    "oldid": 79792955,
-    "revid": 80087889
-  },
-  {
-    "title": "Miejska Komunikacja Samochodowa w Mielcu",
-    "oldest": "2026-06-29T17:35:27Z",
-    "edits": 5,
-    "users": [
-      "~2026-37246-05",
-      "~2026-43035-93",
-      "~2026-50732-83"
-    ],
-    "diff": 31,
-    "diff_html": "",
-    "byte_diff": 118,
-    "links": 10,
-    "oldid": 79428470,
-    "revid": 80780408
-  },
-  {
     "title": "Bolesław Jóźwicki",
     "oldest": "2026-06-29T17:40:00Z",
     "edits": 5,
@@ -308,20 +29,6 @@
     "links": 17,
     "oldid": 78939598,
     "revid": 81110130
-  },
-  {
-    "title": "Françafrique",
-    "oldest": "2026-06-29T18:52:47Z",
-    "edits": 1,
-    "users": [
-      "~2026-37461-95"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 9,
-    "links": 4,
-    "oldid": 75222332,
-    "revid": 80088342
   },
   {
     "title": "Janusz Dobieszewski",
@@ -523,20 +230,6 @@
     "revid": 80092576
   },
   {
-    "title": "Godzilla kontra Mechagodzilla II",
-    "oldest": "2026-06-30T12:30:04Z",
-    "edits": 1,
-    "users": [
-      "~2026-37483-86"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 1018,
-    "links": 79,
-    "oldid": 78037412,
-    "revid": 80092982
-  },
-  {
     "title": "Zjednoczenie Łemków",
     "oldest": "2026-06-30T12:30:46Z",
     "edits": 2,
@@ -583,20 +276,6 @@
     "revid": 80093455
   },
   {
-    "title": "Powrót Godzilli (film 1999)",
-    "oldest": "2026-06-30T12:56:04Z",
-    "edits": 1,
-    "users": [
-      "~2026-37483-86"
-    ],
-    "diff": 14,
-    "diff_html": "",
-    "byte_diff": 3773,
-    "links": 80,
-    "oldid": 79424494,
-    "revid": 80093076
-  },
-  {
     "title": "Linux+",
     "oldest": "2026-06-30T13:36:02Z",
     "edits": 1,
@@ -609,20 +288,6 @@
     "links": 0,
     "oldid": 77967254,
     "revid": 80093232
-  },
-  {
-    "title": "Media strumieniowe",
-    "oldest": "2026-06-30T14:03:55Z",
-    "edits": 1,
-    "users": [
-      "Maggallecka"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 1245,
-    "links": 2645,
-    "oldid": 79660468,
-    "revid": 80093343
   },
   {
     "title": "Arbeitsleiter",
@@ -651,23 +316,6 @@
     "links": 3,
     "oldid": 71504849,
     "revid": 80093667
-  },
-  {
-    "title": "Jan Chrzciciel",
-    "oldest": "2026-06-30T16:09:18Z",
-    "edits": 4,
-    "users": [
-      "FoolforJesus",
-      "Galileo01",
-      "MalarzBOT",
-      "NiktWażny"
-    ],
-    "diff": 197,
-    "diff_html": "",
-    "byte_diff": 11784,
-    "links": 1934,
-    "oldid": 80052910,
-    "revid": 80151472
   },
   {
     "title": "Biała (dopływ Wisły)",
@@ -745,22 +393,6 @@
     "links": 14,
     "oldid": 72496608,
     "revid": 80094825
-  },
-  {
-    "title": "Serce Jezusa",
-    "oldest": "2026-06-30T18:41:02Z",
-    "edits": 4,
-    "users": [
-      "Andrzei111",
-      "FoolforJesus",
-      "MalarzBOT"
-    ],
-    "diff": 120,
-    "diff_html": "",
-    "byte_diff": 11091,
-    "links": 1159,
-    "oldid": 76781685,
-    "revid": 80911121
   },
   {
     "title": "Janisławiec (przystanek kolejowy)",
@@ -921,35 +553,6 @@
     "revid": 80097039
   },
   {
-    "title": "Dobowy cykl nabożeństw",
-    "oldest": "2026-07-01T08:43:25Z",
-    "edits": 2,
-    "users": [
-      "Macpach1234",
-      "MalarzBOT"
-    ],
-    "diff": 23,
-    "diff_html": "",
-    "byte_diff": 2299,
-    "links": 33,
-    "oldid": 66879240,
-    "revid": 80097569
-  },
-  {
-    "title": "Tajemnica zaginionej skarbonki",
-    "oldest": "2026-07-01T09:00:09Z",
-    "edits": 1,
-    "users": [
-      "~2026-37646-68"
-    ],
-    "diff": 20,
-    "diff_html": "",
-    "byte_diff": 480,
-    "links": 57,
-    "oldid": 77350953,
-    "revid": 80097503
-  },
-  {
     "title": "Earth (amerykański zespół muzyczny)",
     "oldest": "2026-07-01T09:20:52Z",
     "edits": 2,
@@ -1008,21 +611,6 @@
     "links": 78,
     "oldid": 76731774,
     "revid": 80098311
-  },
-  {
-    "title": "Złoty Mikrofon",
-    "oldest": "2026-07-01T11:28:51Z",
-    "edits": 2,
-    "users": [
-      "EmptyBot",
-      "Maksplus"
-    ],
-    "diff": 19,
-    "diff_html": "",
-    "byte_diff": 4065,
-    "links": 150,
-    "oldid": 79860547,
-    "revid": 80970116
   },
   {
     "title": "Mioduszewski",
@@ -1315,23 +903,6 @@
     "revid": 80138207
   },
   {
-    "title": "Jan Merlini",
-    "oldest": "2026-07-01T18:10:36Z",
-    "edits": 5,
-    "users": [
-      "AkaruiHikari",
-      "FoolforJesus",
-      "MalarzBOT",
-      "NiktWażny"
-    ],
-    "diff": 48,
-    "diff_html": "",
-    "byte_diff": 13603,
-    "links": 4,
-    "oldid": 77851690,
-    "revid": 80299303
-  },
-  {
     "title": "Ludwik Maria Grignion de Montfort",
     "oldest": "2026-07-01T18:11:41Z",
     "edits": 4,
@@ -1434,20 +1005,6 @@
     "revid": 80120567
   },
   {
-    "title": "Wrzeście (stacja kolejowa)",
-    "oldest": "2026-07-01T20:53:13Z",
-    "edits": 1,
-    "users": [
-      "Dżejkob Padskay"
-    ],
-    "diff": 22,
-    "diff_html": "",
-    "byte_diff": 5637,
-    "links": 7,
-    "oldid": 78872878,
-    "revid": 80101669
-  },
-  {
     "title": "Park Zdrojowy w Cieplicach Śląskich-Zdroju",
     "oldest": "2026-07-01T20:59:27Z",
     "edits": 1,
@@ -1474,20 +1031,6 @@
     "links": 904,
     "oldid": 79972709,
     "revid": 80101813
-  },
-  {
-    "title": "Kutno (stacja kolejowa)",
-    "oldest": "2026-07-01T22:13:55Z",
-    "edits": 1,
-    "users": [
-      "~2026-37843-02"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 11,
-    "links": 189,
-    "oldid": 78868074,
-    "revid": 80102074
   },
   {
     "title": "Linia kolejowa Wrzeście – Bargędzino",
@@ -1531,20 +1074,6 @@
     "links": 20,
     "oldid": 78494668,
     "revid": 80102810
-  },
-  {
-    "title": "Wojna na murach",
-    "oldest": "2026-07-02T05:21:24Z",
-    "edits": 1,
-    "users": [
-      "~2026-37820-79"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 1103,
-    "links": 0,
-    "oldid": 79173677,
-    "revid": 80102838
   },
   {
     "title": "Śródmiejska Dzielnica Mieszkaniowa w Łodzi",
@@ -1632,20 +1161,6 @@
     "links": 11,
     "oldid": 72309302,
     "revid": 80111771
-  },
-  {
-    "title": "Parafia Matki Bożej Pocieszenia w Juszczynie",
-    "oldest": "2026-07-02T09:47:08Z",
-    "edits": 3,
-    "users": [
-      "~2026-32461-55"
-    ],
-    "diff": 8,
-    "diff_html": "",
-    "byte_diff": 3146,
-    "links": 12,
-    "oldid": 78262277,
-    "revid": 80109461
   },
   {
     "title": "Wéris",
@@ -1910,20 +1425,6 @@
     "revid": 81245554
   },
   {
-    "title": "Tim Sale",
-    "oldest": "2026-07-02T12:39:35Z",
-    "edits": 1,
-    "users": [
-      "OGPawlis"
-    ],
-    "diff": 17,
-    "diff_html": "",
-    "byte_diff": 2030,
-    "links": 15,
-    "oldid": 77331915,
-    "revid": 80105274
-  },
-  {
     "title": "Bohdan Nowak",
     "oldest": "2026-07-02T12:42:33Z",
     "edits": 3,
@@ -2142,26 +1643,6 @@
     "revid": 81362606
   },
   {
-    "title": "Mielec (stacja kolejowa)",
-    "oldest": "2026-07-02T18:09:31Z",
-    "edits": 14,
-    "users": [
-      "Alan ffm",
-      "Patryk2710",
-      "WikiAccount2312",
-      "~2026-37733-28",
-      "~2026-38847-51",
-      "~2026-47182-34",
-      "~2026-47484-99"
-    ],
-    "diff": 50,
-    "diff_html": "",
-    "byte_diff": 9662,
-    "links": 18,
-    "oldid": 78868349,
-    "revid": 80925065
-  },
-  {
     "title": "Carnelian Bay",
     "oldest": "2026-07-02T18:12:48Z",
     "edits": 1,
@@ -2347,21 +1828,6 @@
     "revid": 80107677
   },
   {
-    "title": "Karta praw podstawowych Unii Europejskiej",
-    "oldest": "2026-07-02T20:51:38Z",
-    "edits": 5,
-    "users": [
-      "MaaarBuk",
-      "Ricotta77"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 143,
-    "links": 57,
-    "oldid": 78659292,
-    "revid": 80743812
-  },
-  {
     "title": "Louis Phélypeaux (1705–1777)",
     "oldest": "2026-07-02T21:05:54Z",
     "edits": 3,
@@ -2542,22 +2008,6 @@
     "revid": 81364715
   },
   {
-    "title": "Jednostka redakcyjna tekstu prawnego",
-    "oldest": "2026-07-03T09:21:35Z",
-    "edits": 3,
-    "users": [
-      "Alan ffm",
-      "Masti",
-      "~2026-37809-61"
-    ],
-    "diff": 36,
-    "diff_html": "",
-    "byte_diff": 2773,
-    "links": 16,
-    "oldid": 72806984,
-    "revid": 80111213
-  },
-  {
     "title": "Leopard 2PL",
     "oldest": "2026-07-03T09:38:09Z",
     "edits": 2,
@@ -2599,29 +2049,6 @@
     "links": 1,
     "oldid": 79752382,
     "revid": 80111000
-  },
-  {
-    "title": "PKP Cargo",
-    "oldest": "2026-07-03T10:33:04Z",
-    "edits": 33,
-    "users": [
-      "Alan ffm",
-      "EmptyBot",
-      "Jaqbpl",
-      "KamilaLuczak",
-      "Malarz pl",
-      "Sebek Adamowicz",
-      "Swd",
-      "~2026-37885-13",
-      "~2026-53027-75",
-      "~2026-53056-25"
-    ],
-    "diff": 290,
-    "diff_html": "",
-    "byte_diff": -12077,
-    "links": 451,
-    "oldid": 80110601,
-    "revid": 80971246
   },
   {
     "title": "Zygmunt Bohusz-Szyszko",
@@ -2782,23 +2209,6 @@
     "links": 0,
     "oldid": 79884453,
     "revid": 80775977
-  },
-  {
-    "title": "Biblioteka Politechniki Lubelskiej",
-    "oldest": "2026-07-03T13:18:08Z",
-    "edits": 9,
-    "users": [
-      "BibliotekaPL",
-      "Blaszko9",
-      "Lukabułka",
-      "Timsidimi"
-    ],
-    "diff": 96,
-    "diff_html": "",
-    "byte_diff": 4815,
-    "links": 2,
-    "oldid": 79428094,
-    "revid": 81240566
   },
   {
     "title": "Zamek w Węgorzewie",
@@ -3209,58 +2619,6 @@
     "revid": 80853347
   },
   {
-    "title": "Teresa z Lisieux",
-    "oldest": "2026-07-03T22:51:50Z",
-    "edits": 3,
-    "users": [
-      "MalarzBOT",
-      "Zan-mir",
-      "~2026-37953-76"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 82,
-    "links": 285,
-    "oldid": 79912460,
-    "revid": 80587337
-  },
-  {
-    "title": "Teatr Wierszalin",
-    "oldest": "2026-07-03T23:24:24Z",
-    "edits": 10,
-    "users": [
-      "EmptyBot",
-      "~2026-37953-53",
-      "~2026-38938-13",
-      "~2026-39841-83",
-      "~2026-40827-95",
-      "~2026-43956-09",
-      "~2026-48054-32",
-      "~2026-57361-48",
-      "~2026-58254-72"
-    ],
-    "diff": 20,
-    "diff_html": "",
-    "byte_diff": 2986,
-    "links": 74,
-    "oldid": 77932420,
-    "revid": 81229710
-  },
-  {
-    "title": "Rossif Sutherland",
-    "oldest": "2026-07-03T23:54:21Z",
-    "edits": 4,
-    "users": [
-      "~2026-38059-94"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 495,
-    "links": 6,
-    "oldid": 78902842,
-    "revid": 80115419
-  },
-  {
     "title": "Julia Stiles",
     "oldest": "2026-07-04T00:05:28Z",
     "edits": 20,
@@ -3363,35 +2721,6 @@
     "revid": 80116641
   },
   {
-    "title": "Nabożeństwo lipcowe",
-    "oldest": "2026-07-04T09:20:00Z",
-    "edits": 1,
-    "users": [
-      "~2026-38127-06"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 101,
-    "links": 44,
-    "oldid": 77456162,
-    "revid": 80116683
-  },
-  {
-    "title": "Waterfox",
-    "oldest": "2026-07-04T09:42:31Z",
-    "edits": 2,
-    "users": [
-      "AngelaBukowska",
-      "~2026-38163-09"
-    ],
-    "diff": 55,
-    "diff_html": "",
-    "byte_diff": 11386,
-    "links": 100,
-    "oldid": 78351999,
-    "revid": 81426954
-  },
-  {
     "title": "Lucjan Szenwald",
     "oldest": "2026-07-04T09:48:15Z",
     "edits": 2,
@@ -3451,20 +2780,6 @@
     "links": 202,
     "oldid": 80025448,
     "revid": 80824247
-  },
-  {
-    "title": "Głos Wielkopolski",
-    "oldest": "2026-07-04T10:33:17Z",
-    "edits": 4,
-    "users": [
-      "StaryDiabeł"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 1064,
-    "links": 807,
-    "oldid": 79791191,
-    "revid": 80218147
   },
   {
     "title": "John Wall",
@@ -3637,20 +2952,6 @@
     "links": 15,
     "oldid": 75009755,
     "revid": 80117922
-  },
-  {
-    "title": "Scott Askham",
-    "oldest": "2026-07-04T14:10:00Z",
-    "edits": 1,
-    "users": [
-      "Igortos"
-    ],
-    "diff": 50,
-    "diff_html": "",
-    "byte_diff": 2288,
-    "links": 55,
-    "oldid": 79702022,
-    "revid": 80118006
   },
   {
     "title": "Kościół św. Wawrzyńca w Zabrzu",
@@ -4039,41 +3340,6 @@
     "revid": 80814299
   },
   {
-    "title": "Orlen Kolej",
-    "oldest": "2026-07-04T18:37:27Z",
-    "edits": 2,
-    "users": [
-      "Pacynka malarza",
-      "Shampoo1112"
-    ],
-    "diff": 173,
-    "diff_html": "",
-    "byte_diff": 1813,
-    "links": 105,
-    "oldid": 79462465,
-    "revid": 80213299
-  },
-  {
-    "title": "Polo TV",
-    "oldest": "2026-07-04T20:04:15Z",
-    "edits": 8,
-    "users": [
-      "Kama95",
-      "~2026-37607-57",
-      "~2026-38893-82",
-      "~2026-43728-16",
-      "~2026-44635-12",
-      "~2026-50883-87",
-      "~2026-62052-63"
-    ],
-    "diff": 21,
-    "diff_html": "",
-    "byte_diff": 333,
-    "links": 204,
-    "oldid": 79744115,
-    "revid": 81384544
-  },
-  {
     "title": "Triple Nine Society",
     "oldest": "2026-07-04T20:05:17Z",
     "edits": 2,
@@ -4205,20 +3471,6 @@
     "revid": 80120751
   },
   {
-    "title": "Marcin Mycielski",
-    "oldest": "2026-07-05T01:56:34Z",
-    "edits": 3,
-    "users": [
-      "Euqy"
-    ],
-    "diff": 47,
-    "diff_html": "",
-    "byte_diff": 7300,
-    "links": 5,
-    "oldid": 77627887,
-    "revid": 80177899
-  },
-  {
     "title": "Józef Lompa",
     "oldest": "2026-07-05T02:43:54Z",
     "edits": 2,
@@ -4260,20 +3512,6 @@
     "links": 45,
     "oldid": 78516373,
     "revid": 80121261
-  },
-  {
-    "title": "Druk wielkoformatowy",
-    "oldest": "2026-07-05T08:05:35Z",
-    "edits": 1,
-    "users": [
-      "Sikor soft"
-    ],
-    "diff": 10,
-    "diff_html": "",
-    "byte_diff": 435,
-    "links": 4,
-    "oldid": 73582376,
-    "revid": 80121457
   },
   {
     "title": "Błahodatiwka (obwód charkowski)",
@@ -4508,35 +3746,6 @@
     "revid": 81463784
   },
   {
-    "title": "Daniel Dujshebaev",
-    "oldest": "2026-07-05T14:40:05Z",
-    "edits": 2,
-    "users": [
-      "PBbot",
-      "~2026-38455-42"
-    ],
-    "diff": 48,
-    "diff_html": "",
-    "byte_diff": 1554,
-    "links": 56,
-    "oldid": 77515824,
-    "revid": 80531209
-  },
-  {
-    "title": "Chrześcijański anarchizm",
-    "oldest": "2026-07-05T15:05:29Z",
-    "edits": 1,
-    "users": [
-      "Lofyy9"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -92,
-    "links": 168,
-    "oldid": 79688266,
-    "revid": 80123968
-  },
-  {
     "title": "Jan Hyjek",
     "oldest": "2026-07-05T15:27:46Z",
     "edits": 1,
@@ -4709,22 +3918,6 @@
     "revid": 80125120
   },
   {
-    "title": "Klara Maria pomorska",
-    "oldest": "2026-07-05T18:20:24Z",
-    "edits": 4,
-    "users": [
-      "Ingvarooo",
-      "Kapitel",
-      "PBbot"
-    ],
-    "diff": 119,
-    "diff_html": "",
-    "byte_diff": -2646,
-    "links": 6,
-    "oldid": 77241156,
-    "revid": 81109221
-  },
-  {
     "title": "Franciszek szczeciński",
     "oldest": "2026-07-05T18:23:08Z",
     "edits": 2,
@@ -4856,21 +4049,6 @@
     "revid": 80125911
   },
   {
-    "title": "Babayaga Ojo",
-    "oldest": "2026-07-05T19:32:23Z",
-    "edits": 8,
-    "users": [
-      "CatoZiut",
-      "Ignasiak"
-    ],
-    "diff": 67,
-    "diff_html": "",
-    "byte_diff": 5238,
-    "links": 1,
-    "oldid": 79652983,
-    "revid": 81102656
-  },
-  {
     "title": "Olimpia Olsztynek",
     "oldest": "2026-07-05T19:39:38Z",
     "edits": 1,
@@ -4970,22 +4148,6 @@
     "revid": 80127256
   },
   {
-    "title": "Poudenx",
-    "oldest": "2026-07-05T21:28:18Z",
-    "edits": 4,
-    "users": [
-      "MalarzBOT",
-      "MastiBot",
-      "Ricotta77"
-    ],
-    "diff": 19,
-    "diff_html": "",
-    "byte_diff": 1939,
-    "links": 180,
-    "oldid": 70610089,
-    "revid": 81315450
-  },
-  {
     "title": "Parafia św. Michała Archanioła w Sopocie",
     "oldest": "2026-07-05T21:30:05Z",
     "edits": 1,
@@ -4998,20 +4160,6 @@
     "links": 20,
     "oldid": 77857314,
     "revid": 80127273
-  },
-  {
-    "title": "Dorchester (Dorset)",
-    "oldest": "2026-07-05T21:35:12Z",
-    "edits": 1,
-    "users": [
-      "Ricotta77"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 786,
-    "links": 383,
-    "oldid": 70701929,
-    "revid": 80127288
   },
   {
     "title": "IZombie",
@@ -5055,53 +4203,6 @@
     "links": 0,
     "oldid": 75686976,
     "revid": 80127409
-  },
-  {
-    "title": "Przeludnienie",
-    "oldest": "2026-07-05T22:11:52Z",
-    "edits": 6,
-    "users": [
-      "AdaCyntia",
-      "EmptyBot",
-      "KujKuń",
-      "~2026-42695-49"
-    ],
-    "diff": 29,
-    "diff_html": "",
-    "byte_diff": 5567,
-    "links": 54,
-    "oldid": 78645942,
-    "revid": 80315214
-  },
-  {
-    "title": "The Dark Side of the Moon",
-    "oldest": "2026-07-05T22:29:44Z",
-    "edits": 1,
-    "users": [
-      "Maciej smol"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 59,
-    "links": 189,
-    "oldid": 79937078,
-    "revid": 80127625
-  },
-  {
-    "title": "Czechosłowacja",
-    "oldest": "2026-07-05T22:38:16Z",
-    "edits": 5,
-    "users": [
-      "Henryk Siuda",
-      "PesKlak",
-      "~2026-38356-56"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 239,
-    "links": 15055,
-    "oldid": 79390115,
-    "revid": 80468250
   },
   {
     "title": "Step (ujednoznacznienie)",
@@ -5303,20 +4404,6 @@
     "links": 128,
     "oldid": 79272381,
     "revid": 81232289
-  },
-  {
-    "title": "Lista odcinków serialu Mad Men",
-    "oldest": "2026-07-06T09:15:07Z",
-    "edits": 1,
-    "users": [
-      "~2026-38569-53"
-    ],
-    "diff": 14,
-    "diff_html": "",
-    "byte_diff": 192,
-    "links": 1,
-    "oldid": 71665224,
-    "revid": 80130558
   },
   {
     "title": "Jaćwież",
@@ -5601,20 +4688,6 @@
     "revid": 81178578
   },
   {
-    "title": "Czy Ty słyszysz mnie?",
-    "oldest": "2026-07-06T12:35:42Z",
-    "edits": 1,
-    "users": [
-      "MatiW97"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 1,
-    "links": 3,
-    "oldid": 79193035,
-    "revid": 80132350
-  },
-  {
     "title": "Jan Fryderyk",
     "oldest": "2026-07-06T12:36:18Z",
     "edits": 2,
@@ -5628,23 +4701,6 @@
     "links": 57,
     "oldid": 77347008,
     "revid": 81099602
-  },
-  {
-    "title": "Terry A. Davis",
-    "oldest": "2026-07-06T12:48:23Z",
-    "edits": 4,
-    "users": [
-      "Gregoostr",
-      "Malarz pl",
-      "~2026-38332-80",
-      "~2026-40312-40"
-    ],
-    "diff": 43,
-    "diff_html": "",
-    "byte_diff": 4363,
-    "links": 3,
-    "oldid": 79411118,
-    "revid": 80487861
   },
   {
     "title": "Vinted",
@@ -14346,20 +13402,6 @@
     "revid": 80195112
   },
   {
-    "title": "Lista odcinków serialu Simpsonowie",
-    "oldest": "2026-07-16T12:47:38Z",
-    "edits": 1,
-    "users": [
-      "~2026-34276-55"
-    ],
-    "diff": 10,
-    "diff_html": "",
-    "byte_diff": 60,
-    "links": 30,
-    "oldid": 78331983,
-    "revid": 80195356
-  },
-  {
     "title": "Polityczna szopka noworoczna",
     "oldest": "2026-07-16T14:03:01Z",
     "edits": 3,
@@ -18173,20 +17215,6 @@
     "links": 129,
     "oldid": 79692914,
     "revid": 81416747
-  },
-  {
-    "title": "Goralenvolk",
-    "oldest": "2026-07-22T07:12:26Z",
-    "edits": 1,
-    "users": [
-      "~2026-40455-15"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 1,
-    "links": 50,
-    "oldid": 78249199,
-    "revid": 80235691
   },
   {
     "title": "Tahar Ben Jelloun",
@@ -29645,23 +28673,6 @@
     "revid": 80307006
   },
   {
-    "title": "Fantastic (stacja telewizyjna)",
-    "oldest": "2026-07-31T16:19:10Z",
-    "edits": 4,
-    "users": [
-      "MalarzBOT",
-      "Wawrzec (nowe konto)",
-      "~2026-42358-07",
-      "~2026-50252-04"
-    ],
-    "diff": 137,
-    "diff_html": "",
-    "byte_diff": 5327,
-    "links": 55,
-    "oldid": 79141804,
-    "revid": 80760377
-  },
-  {
     "title": "Rejencja królewiecka",
     "oldest": "2026-07-31T16:32:17Z",
     "edits": 1,
@@ -39265,21 +38276,6 @@
     "revid": 81226928
   },
   {
-    "title": "Franciszek Morawski (architekt)",
-    "oldest": "2026-08-10T12:52:49Z",
-    "edits": 2,
-    "users": [
-      "Gjakovarus",
-      "~2026-44008-64"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 563,
-    "links": 15,
-    "oldid": 73641946,
-    "revid": 80652305
-  },
-  {
     "title": "Terier australijski",
     "oldest": "2026-08-10T12:56:31Z",
     "edits": 1,
@@ -39321,20 +38317,6 @@
     "links": 115,
     "oldid": 77453484,
     "revid": 80410661
-  },
-  {
-    "title": "Jan Kopydłowski",
-    "oldest": "2026-08-10T13:20:31Z",
-    "edits": 1,
-    "users": [
-      "~2026-44008-64"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 96,
-    "links": 16,
-    "oldid": 77439162,
-    "revid": 80410755
   },
   {
     "title": "Panny z Awinionu",
@@ -52847,20 +51829,6 @@
     "links": 13,
     "oldid": 77240117,
     "revid": 80540661
-  },
-  {
-    "title": "Wiktor Sigalin",
-    "oldest": "2026-08-26T20:02:45Z",
-    "edits": 1,
-    "users": [
-      "~2026-46611-39"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 20,
-    "links": 2,
-    "oldid": 75869044,
-    "revid": 80540760
   },
   {
     "title": "Mezőkeresztes",
@@ -100072,20 +99040,6 @@
     "revid": 80957155
   },
   {
-    "title": "Elżbieta Banecka",
-    "oldest": "2026-10-12T12:28:11Z",
-    "edits": 1,
-    "users": [
-      "AntoninaKonopelska"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 310,
-    "links": 1,
-    "oldid": 79099868,
-    "revid": 80957323
-  },
-  {
     "title": "Choroby cywilizacyjne",
     "oldest": "2026-10-12T12:53:36Z",
     "edits": 1,
@@ -119249,20 +118203,6 @@
     "revid": 81074185
   },
   {
-    "title": "Twierdzenie Wilsona",
-    "oldest": "2026-10-28T10:16:38Z",
-    "edits": 9,
-    "users": [
-      "Knaf49"
-    ],
-    "diff": 28,
-    "diff_html": "",
-    "byte_diff": -61,
-    "links": 5,
-    "oldid": 81036139,
-    "revid": 81346452
-  },
-  {
     "title": "Magix Video deluxe",
     "oldest": "2026-10-28T10:17:37Z",
     "edits": 1,
@@ -121902,22 +120842,6 @@
     "links": 10,
     "oldid": 80877128,
     "revid": 81081809
-  },
-  {
-    "title": "Bernard Tissier de Mallerais",
-    "oldest": "2026-10-29T16:02:24Z",
-    "edits": 4,
-    "users": [
-      "MalarzBOT",
-      "Malevo777",
-      "~2026-58488-39"
-    ],
-    "diff": 5,
-    "diff_html": "",
-    "byte_diff": 9,
-    "links": 96,
-    "oldid": 79193336,
-    "revid": 81121075
   },
   {
     "title": "Gwardiejsk",
@@ -136380,20 +135304,6 @@
     "revid": 81155793
   },
   {
-    "title": "Rozkład według wartości osobliwych",
-    "oldest": "2026-11-09T01:18:47Z",
-    "edits": 9,
-    "users": [
-      "Knaf49"
-    ],
-    "diff": 34,
-    "diff_html": "",
-    "byte_diff": 1206,
-    "links": 19,
-    "oldid": 75664687,
-    "revid": 81159315
-  },
-  {
     "title": "Palestyna (mandat)",
     "oldest": "2026-11-09T01:35:44Z",
     "edits": 1,
@@ -136420,20 +135330,6 @@
     "links": 7,
     "oldid": 70676079,
     "revid": 81156323
-  },
-  {
-    "title": "Twierdzenie Cantora-Bernsteina-Schrödera",
-    "oldest": "2026-11-09T02:19:09Z",
-    "edits": 3,
-    "users": [
-      "Knaf49"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 678,
-    "links": 103,
-    "oldid": 78847917,
-    "revid": 81156388
   },
   {
     "title": "Stanisław Chwalczewski",
@@ -172010,20 +170906,6 @@
     "revid": 81370857
   },
   {
-    "title": "Rafał Niżankowski",
-    "oldest": "2026-11-25T17:14:07Z",
-    "edits": 1,
-    "users": [
-      "~2026-62100-97"
-    ],
-    "diff": 21,
-    "diff_html": "",
-    "byte_diff": 4703,
-    "links": 2,
-    "oldid": 79092711,
-    "revid": 81370897
-  },
-  {
     "title": "Gwiazdozbiór",
     "oldest": "2026-11-25T17:15:12Z",
     "edits": 1,
@@ -191099,21 +189981,6 @@
     "revid": 81451711
   },
   {
-    "title": "Pucz moskiewski",
-    "oldest": "2026-12-06T11:19:43Z",
-    "edits": 3,
-    "users": [
-      "Ignasiak",
-      "Newpictures11"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 634,
-    "links": 265,
-    "oldid": 80640129,
-    "revid": 81478946
-  },
-  {
     "title": "Raymond van Barneveld",
     "oldest": "2026-12-06T11:20:09Z",
     "edits": 1,
@@ -194468,20 +193335,6 @@
     "links": 188,
     "oldid": 73015124,
     "revid": 81471464
-  },
-  {
-    "title": "Baby Shark",
-    "oldest": "2026-12-08T18:05:39Z",
-    "edits": 1,
-    "users": [
-      "Wloczykijek"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 21,
-    "links": 4,
-    "oldid": 78596485,
-    "revid": 81471535
   },
   {
     "title": "Wydawnictwo Bauer",
