@@ -1,176 +1,5 @@
 [
   {
-    "title": "Bolesław Jóźwicki",
-    "oldest": "2026-06-29T17:40:00Z",
-    "edits": 5,
-    "users": [
-      "Kzm18",
-      "MalarzBOT",
-      "~2026-48534-99"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": 607,
-    "links": 5,
-    "oldid": 79989211,
-    "revid": 80881766
-  },
-  {
-    "title": "Marumi Yamazaki",
-    "oldest": "2026-06-29T21:00:06Z",
-    "edits": 1,
-    "users": [
-      "~2026-37482-05"
-    ],
-    "diff": 39,
-    "diff_html": "",
-    "byte_diff": 735,
-    "links": 0,
-    "oldid": 77640219,
-    "revid": 80089098
-  },
-  {
-    "title": "Martin Litchfield West",
-    "oldest": "2026-06-29T22:26:31Z",
-    "edits": 2,
-    "users": [
-      "~2026-37552-23"
-    ],
-    "diff": 27,
-    "diff_html": "",
-    "byte_diff": 829,
-    "links": 9,
-    "oldid": 79487076,
-    "revid": 80089381
-  },
-  {
-    "title": "OIO (album)",
-    "oldest": "2026-06-29T22:40:16Z",
-    "edits": 3,
-    "users": [
-      "HHFan555"
-    ],
-    "diff": 20,
-    "diff_html": "",
-    "byte_diff": 618,
-    "links": 20,
-    "oldid": 79160790,
-    "revid": 81155433
-  },
-  {
-    "title": "Bucniów",
-    "oldest": "2026-06-29T22:41:15Z",
-    "edits": 1,
-    "users": [
-      "~2026-37466-51"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 409,
-    "links": 26,
-    "oldid": 78962350,
-    "revid": 80089413
-  },
-  {
-    "title": "Feśkiwka",
-    "oldest": "2026-06-29T23:12:02Z",
-    "edits": 1,
-    "users": [
-      "~2026-37466-51"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 139,
-    "links": 1,
-    "oldid": 70864638,
-    "revid": 80089504
-  },
-  {
-    "title": "Maszewo Lęborskie (stacja kolejowa)",
-    "oldest": "2026-06-30T08:25:20Z",
-    "edits": 4,
-    "users": [
-      "Dżejkob Padskay"
-    ],
-    "diff": 22,
-    "diff_html": "",
-    "byte_diff": 3065,
-    "links": 7,
-    "oldid": 79974298,
-    "revid": 80102325
-  },
-  {
-    "title": "Oskowo (przystanek kolejowy)",
-    "oldest": "2026-06-30T09:03:33Z",
-    "edits": 4,
-    "users": [
-      "Dżejkob Padskay",
-      "MalarzBOT"
-    ],
-    "diff": 25,
-    "diff_html": "",
-    "byte_diff": 2517,
-    "links": 4,
-    "oldid": 78872303,
-    "revid": 80138162
-  },
-  {
-    "title": "Wola Dobrostańska",
-    "oldest": "2026-06-30T09:04:27Z",
-    "edits": 1,
-    "users": [
-      "~2026-37415-87"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 161,
-    "links": 13,
-    "oldid": 77279559,
-    "revid": 80091965
-  },
-  {
-    "title": "Osowo Lęborskie (przystanek kolejowy)",
-    "oldest": "2026-06-30T09:47:19Z",
-    "edits": 1,
-    "users": [
-      "Dżejkob Padskay"
-    ],
-    "diff": 19,
-    "diff_html": "",
-    "byte_diff": 3468,
-    "links": 4,
-    "oldid": 79974296,
-    "revid": 80092229
-  },
-  {
-    "title": "Połtawka (obwód doniecki)",
-    "oldest": "2026-06-30T10:07:07Z",
-    "edits": 1,
-    "users": [
-      "~2026-37459-74"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 295,
-    "links": 1,
-    "oldid": 76955636,
-    "revid": 80092339
-  },
-  {
-    "title": "Kościół św. Bartłomieja Apostoła w Dębowcu",
-    "oldest": "2026-06-30T10:28:10Z",
-    "edits": 6,
-    "users": [
-      "~2026-37564-92"
-    ],
-    "diff": 102,
-    "diff_html": "",
-    "byte_diff": 9396,
-    "links": 14,
-    "oldid": 68104688,
-    "revid": 80093024
-  },
-  {
     "title": "Kodeks purpurowy",
     "oldest": "2026-06-30T11:05:05Z",
     "edits": 1,
@@ -715,20 +544,6 @@
     "revid": 80764211
   },
   {
-    "title": "Drwęca",
-    "oldest": "2026-07-01T16:42:17Z",
-    "edits": 1,
-    "users": [
-      "Livlandfahrer"
-    ],
-    "diff": 2,
-    "diff_html": "",
-    "byte_diff": 0,
-    "links": 244,
-    "oldid": 77467896,
-    "revid": 80100175
-  },
-  {
     "title": "Tomasz Krzemiński",
     "oldest": "2026-07-01T16:42:36Z",
     "edits": 1,
@@ -887,20 +702,6 @@
     "links": 54,
     "oldid": 78913665,
     "revid": 80120567
-  },
-  {
-    "title": "Park Zdrojowy w Cieplicach Śląskich-Zdroju",
-    "oldest": "2026-07-01T20:59:27Z",
-    "edits": 1,
-    "users": [
-      "JanNaumo"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -27,
-    "links": 27,
-    "oldid": 74043679,
-    "revid": 80101713
   },
   {
     "title": "Linia kolejowa nr 370",
@@ -41968,20 +41769,6 @@
     "links": 11,
     "oldid": 80138449,
     "revid": 80448773
-  },
-  {
-    "title": "Linia kolejowa nr 386",
-    "oldest": "2026-08-15T19:35:04Z",
-    "edits": 1,
-    "users": [
-      "Fortek67"
-    ],
-    "diff": 23,
-    "diff_html": "",
-    "byte_diff": 165,
-    "links": 896,
-    "oldid": 78888506,
-    "revid": 80448813
   },
   {
     "title": "Alik Gerszon",
@@ -100397,21 +100184,6 @@
     "revid": 80973413
   },
   {
-    "title": "Karol Wilhelm (książę Brunszwiku)",
-    "oldest": "2026-10-14T17:49:38Z",
-    "edits": 2,
-    "users": [
-      "Torelli",
-      "~2026-59392-41"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 82,
-    "links": 63,
-    "oldid": 77428278,
-    "revid": 81414990
-  },
-  {
     "title": "Droga wojewódzka nr 439",
     "oldest": "2026-10-14T17:51:04Z",
     "edits": 1,
@@ -116689,20 +116461,6 @@
     "links": 7,
     "oldid": 76375561,
     "revid": 81207727
-  },
-  {
-    "title": "Kościół Świętej Trójcy w Kielcach (katolicki)",
-    "oldest": "2026-10-27T14:34:49Z",
-    "edits": 1,
-    "users": [
-      "~2026-57340-94"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": 148,
-    "links": 12,
-    "oldid": 79453638,
-    "revid": 81069096
   },
   {
     "title": "Jedlicze",
@@ -133942,21 +133700,6 @@
     "links": 0,
     "oldid": 80885944,
     "revid": 81153419
-  },
-  {
-    "title": "Rubel rosyjski",
-    "oldest": "2026-11-08T17:49:02Z",
-    "edits": 4,
-    "users": [
-      "Szombierki2",
-      "~2026-59392-41"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 2077,
-    "links": 219,
-    "oldid": 80416027,
-    "revid": 81416691
   },
   {
     "title": "Zamawianie (zaklęcia)",
@@ -155803,21 +155546,6 @@
     "links": 19,
     "oldid": 80790762,
     "revid": 81275854
-  },
-  {
-    "title": "August Neidhardt von Gneisenau",
-    "oldest": "2026-11-19T21:32:36Z",
-    "edits": 2,
-    "users": [
-      "Blackamadeo",
-      "~2026-59392-41"
-    ],
-    "diff": 4,
-    "diff_html": "",
-    "byte_diff": 533,
-    "links": 55,
-    "oldid": 81063873,
-    "revid": 81415139
   },
   {
     "title": "Wyższa Szkoła Inżynierii",
@@ -178554,21 +178282,6 @@
     "revid": 81478516
   },
   {
-    "title": "Grzegorz Wierczyński",
-    "oldest": "2026-11-29T12:15:21Z",
-    "edits": 2,
-    "users": [
-      "BorysekUwu",
-      "~2026-63374-00"
-    ],
-    "diff": 12,
-    "diff_html": "",
-    "byte_diff": 916,
-    "links": 8,
-    "oldid": 78778408,
-    "revid": 81431485
-  },
-  {
     "title": "13 Śląska Brygada Obrony Terytorialnej",
     "oldest": "2026-11-29T12:32:22Z",
     "edits": 2,
@@ -181578,21 +181291,6 @@
     "links": 9,
     "oldid": 79029548,
     "revid": 81415294
-  },
-  {
-    "title": "Gebhard Leberecht von Blücher",
-    "oldest": "2026-12-01T12:56:21Z",
-    "edits": 3,
-    "users": [
-      "MalarzBOT",
-      "~2026-59392-41"
-    ],
-    "diff": 34,
-    "diff_html": "",
-    "byte_diff": 3105,
-    "links": 131,
-    "oldid": 79996973,
-    "revid": 81423281
   },
   {
     "title": "Nagroda Pritzkera",
@@ -194983,20 +194681,6 @@
     "links": 13,
     "oldid": 79702122,
     "revid": 81477239
-  },
-  {
-    "title": "Zespół pałacowo-parkowy w Łysomicach",
-    "oldest": "2026-12-09T17:24:31Z",
-    "edits": 1,
-    "users": [
-      "Artiomek13"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 1019,
-    "links": 1,
-    "oldid": 78962139,
-    "revid": 81477243
   },
   {
     "title": "Guillermo Ochoa",
