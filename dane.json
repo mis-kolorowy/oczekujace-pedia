@@ -1,65 +1,5 @@
 [
   {
-    "title": "Henryk Bieniok",
-    "oldest": "2026-07-01T07:19:49Z",
-    "edits": 1,
-    "users": [
-      "~2026-37634-08"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 121,
-    "links": 0,
-    "oldid": 78829780,
-    "revid": 80097039
-  },
-  {
-    "title": "Earth (amerykański zespół muzyczny)",
-    "oldest": "2026-07-01T09:20:52Z",
-    "edits": 2,
-    "users": [
-      "4114d",
-      "Andrzei111"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 327,
-    "links": 29,
-    "oldid": 78716672,
-    "revid": 80781979
-  },
-  {
-    "title": "Przestępczość nieletnich",
-    "oldest": "2026-07-01T09:31:46Z",
-    "edits": 4,
-    "users": [
-      "Bukaj",
-      "Horla.le",
-      "~2026-37474-21",
-      "~2026-38735-57"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": -59,
-    "links": 6,
-    "oldid": 79918196,
-    "revid": 80146762
-  },
-  {
-    "title": "Maia Kobabe",
-    "oldest": "2026-07-01T10:01:40Z",
-    "edits": 1,
-    "users": [
-      "~2026-37705-91"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 5,
-    "links": 0,
-    "oldid": 78405981,
-    "revid": 80097774
-  },
-  {
     "title": "Mistrzostwa Świata w Strzelectwie 1962",
     "oldest": "2026-07-01T11:09:36Z",
     "edits": 1,
@@ -72,20 +12,6 @@
     "links": 78,
     "oldid": 76731774,
     "revid": 80098311
-  },
-  {
-    "title": "Mioduszewski",
-    "oldest": "2026-07-01T11:36:08Z",
-    "edits": 2,
-    "users": [
-      "Wi1-ch"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 42,
-    "links": 0,
-    "oldid": 76965898,
-    "revid": 80098520
   },
   {
     "title": "Honich",
@@ -117,35 +43,6 @@
     "links": 2,
     "oldid": 79122417,
     "revid": 81273333
-  },
-  {
-    "title": "Rutgers Stadium (1938)",
-    "oldest": "2026-07-01T12:15:14Z",
-    "edits": 2,
-    "users": [
-      "Fisher125",
-      "Sakomowu"
-    ],
-    "diff": 6,
-    "diff_html": "",
-    "byte_diff": 14,
-    "links": 4,
-    "oldid": 74778949,
-    "revid": 80396011
-  },
-  {
-    "title": "Stadniki (gromada w powiecie siemiatyckim)",
-    "oldest": "2026-07-01T12:20:53Z",
-    "edits": 1,
-    "users": [
-      "Fisher125"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 10,
-    "links": 75,
-    "oldid": 78369552,
-    "revid": 80098848
   },
   {
     "title": "Przemiana",
@@ -191,65 +88,6 @@
     "revid": 81430489
   },
   {
-    "title": "Obliwice (przystanek kolejowy)",
-    "oldest": "2026-07-01T14:08:55Z",
-    "edits": 4,
-    "users": [
-      "Dżejkob Padskay",
-      "MalarzBOT"
-    ],
-    "diff": 25,
-    "diff_html": "",
-    "byte_diff": 2946,
-    "links": 4,
-    "oldid": 78872905,
-    "revid": 80115966
-  },
-  {
-    "title": "Pogorzelice (stacja kolejowa)",
-    "oldest": "2026-07-01T16:04:32Z",
-    "edits": 2,
-    "users": [
-      "Dżejkob Padskay"
-    ],
-    "diff": 25,
-    "diff_html": "",
-    "byte_diff": 2863,
-    "links": 5,
-    "oldid": 78868905,
-    "revid": 80100333
-  },
-  {
-    "title": "Dakota Północna",
-    "oldest": "2026-07-01T16:26:59Z",
-    "edits": 2,
-    "users": [
-      "NiktWażny",
-      "~2026-37535-11"
-    ],
-    "diff": 15,
-    "diff_html": "",
-    "byte_diff": 62,
-    "links": 2101,
-    "oldid": 77462518,
-    "revid": 80764211
-  },
-  {
-    "title": "Rekowo Lęborskie (przystanek kolejowy)",
-    "oldest": "2026-07-01T17:09:44Z",
-    "edits": 2,
-    "users": [
-      "Dżejkob Padskay",
-      "MalarzBOT"
-    ],
-    "diff": 24,
-    "diff_html": "",
-    "byte_diff": 4630,
-    "links": 4,
-    "oldid": 78872904,
-    "revid": 80138184
-  },
-  {
     "title": "Traktat o prawdziwym nabożeństwie do Najświętszej Maryi Panny",
     "oldest": "2026-07-01T17:56:17Z",
     "edits": 1,
@@ -262,51 +100,6 @@
     "links": 6,
     "oldid": 80020407,
     "revid": 80100505
-  },
-  {
-    "title": "Tawęcino (przystanek kolejowy)",
-    "oldest": "2026-07-01T18:08:21Z",
-    "edits": 2,
-    "users": [
-      "Dżejkob Padskay",
-      "MalarzBOT"
-    ],
-    "diff": 28,
-    "diff_html": "",
-    "byte_diff": 4166,
-    "links": 6,
-    "oldid": 78872902,
-    "revid": 80138207
-  },
-  {
-    "title": "Ludwik Maria Grignion de Montfort",
-    "oldest": "2026-07-01T18:11:41Z",
-    "edits": 4,
-    "users": [
-      "AkaruiHikari",
-      "FoolforJesus",
-      "NiktWażny"
-    ],
-    "diff": 11,
-    "diff_html": "",
-    "byte_diff": 118,
-    "links": 84,
-    "oldid": 80029691,
-    "revid": 80299076
-  },
-  {
-    "title": "Steknica (przystanek kolejowy)",
-    "oldest": "2026-07-01T19:24:39Z",
-    "edits": 1,
-    "users": [
-      "Dżejkob Padskay"
-    ],
-    "diff": 19,
-    "diff_html": "",
-    "byte_diff": 4782,
-    "links": 4,
-    "oldid": 78872877,
-    "revid": 80101125
   },
   {
     "title": "Marek Ilnicki",
@@ -2639,21 +2432,6 @@
     "links": 8,
     "oldid": 69689434,
     "revid": 80119635
-  },
-  {
-    "title": "Newsweek Polska",
-    "oldest": "2026-07-04T20:13:47Z",
-    "edits": 2,
-    "users": [
-      "MalarzBOT",
-      "~2026-38073-23"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 331,
-    "links": 523,
-    "oldid": 80048219,
-    "revid": 80866203
   },
   {
     "title": "Szczyt Zwycięstwa",
@@ -70272,22 +70050,6 @@
     "revid": 81419031
   },
   {
-    "title": "Zaburzenia depresyjne",
-    "oldest": "2026-09-13T09:13:41Z",
-    "edits": 6,
-    "users": [
-      "Ehhhsu",
-      "Pn632",
-      "~2026-59893-47"
-    ],
-    "diff": 127,
-    "diff_html": "",
-    "byte_diff": 2058,
-    "links": 1193,
-    "oldid": 80529441,
-    "revid": 81178025
-  },
-  {
     "title": "Herito",
     "oldest": "2026-09-13T09:14:43Z",
     "edits": 1,
@@ -85817,25 +85579,6 @@
     "links": 51,
     "oldid": 77581213,
     "revid": 80857380
-  },
-  {
-    "title": "Bartłomiej Bołądź",
-    "oldest": "2026-09-29T15:46:12Z",
-    "edits": 7,
-    "users": [
-      "Exi 69",
-      "Meteo2000",
-      "~2026-53816-03",
-      "~2026-55705-64",
-      "~2026-61314-66",
-      "~2026-63981-09"
-    ],
-    "diff": 45,
-    "diff_html": "",
-    "byte_diff": 312,
-    "links": 131,
-    "oldid": 80834601,
-    "revid": 81463741
   },
   {
     "title": "Droga krajowa nr 10 (Polska)",
@@ -110383,20 +110126,6 @@
     "revid": 81036945
   },
   {
-    "title": "Dolina Dolnej Wisły",
-    "oldest": "2026-10-23T09:19:55Z",
-    "edits": 1,
-    "users": [
-      "~2026-56521-37"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 9,
-    "links": 112,
-    "oldid": 80091253,
-    "revid": 81036963
-  },
-  {
     "title": "Stanisław Pyrowicz",
     "oldest": "2026-10-23T09:22:14Z",
     "edits": 1,
@@ -122542,20 +122271,6 @@
     "links": 1,
     "oldid": 77644618,
     "revid": 81095577
-  },
-  {
-    "title": "Żory",
-    "oldest": "2026-10-31T17:04:35Z",
-    "edits": 1,
-    "users": [
-      "~2026-58000-87"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": -22,
-    "links": 1045,
-    "oldid": 81074042,
-    "revid": 81095581
   },
   {
     "title": "Rejon homelski",
@@ -139555,20 +139270,6 @@
     "revid": 81194738
   },
   {
-    "title": "Normalsi",
-    "oldest": "2026-11-12T17:10:04Z",
-    "edits": 1,
-    "users": [
-      "Adam Glapiak"
-    ],
-    "diff": 7,
-    "diff_html": "",
-    "byte_diff": 75,
-    "links": 31,
-    "oldid": 77988924,
-    "revid": 81194903
-  },
-  {
     "title": "Puchar Polski Strongman 2002",
     "oldest": "2026-11-12T17:22:20Z",
     "edits": 1,
@@ -148351,20 +148052,6 @@
     "links": 8,
     "oldid": 72410548,
     "revid": 81249361
-  },
-  {
-    "title": "Plac Strażacki w Braniewie",
-    "oldest": "2026-11-16T17:18:58Z",
-    "edits": 1,
-    "users": [
-      "Balmina"
-    ],
-    "diff": 1,
-    "diff_html": "",
-    "byte_diff": 30,
-    "links": 20,
-    "oldid": 80824714,
-    "revid": 81241070
   },
   {
     "title": "Tom i Jerry (film 2021)",
@@ -171061,20 +170748,6 @@
     "revid": 81376667
   },
   {
-    "title": "Ambasada Syrii w Polsce",
-    "oldest": "2026-11-26T12:16:08Z",
-    "edits": 1,
-    "users": [
-      "Yamnik"
-    ],
-    "diff": 26,
-    "diff_html": "",
-    "byte_diff": 77,
-    "links": 3,
-    "oldid": 76666041,
-    "revid": 81376669
-  },
-  {
     "title": "Zgromadzenie Ludowe (Syria)",
     "oldest": "2026-11-26T12:28:32Z",
     "edits": 1,
@@ -182975,20 +182648,6 @@
     "links": 0,
     "oldid": 79137086,
     "revid": 81433779
-  },
-  {
-    "title": "Spolana",
-    "oldest": "2026-12-02T19:32:04Z",
-    "edits": 1,
-    "users": [
-      "JanSuchy"
-    ],
-    "diff": 3,
-    "diff_html": "",
-    "byte_diff": 16,
-    "links": 5,
-    "oldid": 73052786,
-    "revid": 81425598
   },
   {
     "title": "Roger Waters",
